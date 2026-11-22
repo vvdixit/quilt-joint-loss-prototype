@@ -1,7 +1,8 @@
 """
 Paper 1, Section 5.10 (real data): the six-country Central Asian earthquake pool, losses in USD.
 
-Run:  python3 -I usgs_pool.py data/usgs/usgs_centralasia_M5_1973_2025.csv
+Run:  python3 -I usgs_pool.py data/usgs/usgs_centralasia_M5_1973_2025.csv 4.60   (-> usgs_pool.txt, trigger t1 = 4.60)
+      python3 -I usgs_pool.py data/usgs/usgs_centralasia_M5_1973_2025.csv        (-> usgs_pool_t039.txt, calibrated to 3.9%)
 
 Same proxy trigger and annual records as usgs_fit.py.  Dependence is now parametrised by SHARES: a bordering pair
 (a, b) has shock rate kappa_b * min(Lambda_a, Lambda_b), a mutually-bordering triple kappa_t * min over its members,
@@ -97,7 +98,10 @@ def countries_paying(psi):
 
 if __name__ == "__main__":
     ev = load(sys.argv[1]); S = smax(ev)
-    t1 = min(np.arange(3.0, 7.01, 0.05), key=lambda t: abs(annual(ev, steps(S, t))[:, [3, 4]].astype(bool).mean() - 0.039))
+    if len(sys.argv) > 2:                      # fixed trigger, e.g. 4.60 (the proposal's sensitivity case, usgs_pool.txt)
+        t1 = float(sys.argv[2])
+    else:                                      # calibrate to the bond's 3.9% attachment (usgs_pool_t039.txt)
+        t1 = min(np.arange(3.0, 7.01, 0.05), key=lambda t: abs(annual(ev, steps(S, t))[:, [3, 4]].astype(bool).mean() - 0.039))
     K = steps(S, t1); X = annual(ev, K); Y = len(YEARS)
     L = X * STEP
     print("per-country annual attachment frequency at this threshold: " + ", ".join(f"{c[:3]} {f:.3f}" for c, f in zip(COUNTRIES, (X > 0).mean(0))), flush=True)

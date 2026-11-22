@@ -3,7 +3,8 @@ Accuracy per query on all 25 benchmark cells (5 scenarios x 5 targets), with int
 
 Quantum: ideal amplitude estimation on the exact 8-qubit circuits of quantum_per_query.py (statevector-verified there for
 k = 0..3: P(good | Q^k A) = sin^2((2k+1) theta)); for larger k the shots are sampled from that verified law (an emulation
-of the estimator, not a circuit run).  The loader holds the exact three-year distribution, so this tests the ESTIMATION
+of the estimator, not a circuit run; full_depth_circuits.py later reran every shot from the circuit statevector at its
+depth and reproduced every number).  The loader holds the exact three-year distribution, so this tests the ESTIMATION
 step only.  MLAE (Suzuki et al. 2020), schedule k in {0,1,2,4,...,2^m} with m the largest giving >= S shots per k
 (S = 64 in the proposal; 16 and 32 reported as sensitivity).  Query = one oracle call (2k+1 per shot).
 Samplers: the brief's four (adb_model.PathSampler), same budget in paths.  R = 500 repeats on BOTH sides; RMSE with a

@@ -9,7 +9,8 @@ relative error on a' is the same relative error on mu.  lam is chosen from a gri
 loader and the payoff, not on the answer.  Estimation: IQAE (Grinko et al. 2021; the version of quantum_iqae25.py) and MLAE
 (>= 64 shots per depth), emulated from the verified law sin^2((2k+1) theta'), 500 repeats, at 16,384 queries; samplers as in
 quantum_per_query25.py (best of the brief's four, 500 repeats, seeds 10,000 + r).  Also the base scenario at 4,096 / 65,536.
-The weight w and the rotation are NOT built as a circuit; their gate cost is estimated in qae_is_cost (see proposal annex).
+Here the weight w and the rotation are not built as a circuit (their cost is estimated in qae_is_cost); gate_is_weight.py
+later builds the loader and weight from gates for the W' run (quantum_is25_bound.py) and checks them on all 10^6 paths.
 Run: python3 quantum_is25.py > quantum_is25.txt
 """
 import math, itertools, numpy as np, warnings

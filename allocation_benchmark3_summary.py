@@ -11,7 +11,7 @@ three).  Ratio = simulation / exact (above 1: exact faster).  Per cell: median o
 number of pools in which the exact pass is faster, and a 95% bootstrap interval for the median ratio (4,000 resamples).
 Break-even tolerance (for tvar: the TVaR tolerance itself): the tau at which best simulation and the exact pass take the same time (below it exact is faster).
 Second table: time against tolerance, tau from 0.1% to 10% (median over pools), for the figure.
-Usage: python3 allocation_benchmark3_summary.py > allocation_benchmark3.txt     (--json also writes bench3/summary.json)
+Usage: python3 allocation_benchmark3_summary.py > bench3/summary.txt     (--json also writes bench3/summary.json)
 """
 import sys, os, json, glob
 import numpy as np
