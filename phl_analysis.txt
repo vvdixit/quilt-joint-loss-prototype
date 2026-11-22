@@ -1,0 +1,6 @@
+25 units; 1584 vectors (1543 multi-unit, footprint sizes median 6, max 14); paying storms 0.963/yr, multi-unit 0.607/yr; width as listed 96.7, best 82.4 bits (region min-fill), search 1122.6 s
+  ELT tree (plan order) width 4594.8 bits
+  too wide for exact; reference by conditional simulation (200,000 draws): TVaR 256.8m
+  every share within max(1%, USD 0.1m): conditional simulation ~83.7 s (90th-pct unit 52.6 s), plain ~11.4 s  [reference sampled]
+  every share within max(3%, USD 0.1m): conditional simulation ~38.4 s (90th-pct unit 18.4 s), plain ~4.5 s  [reference sampled]
+  every share within max(10%, USD 0.1m): conditional simulation ~3.5 s (90th-pct unit 1.7 s), plain ~0.4 s  [reference sampled]

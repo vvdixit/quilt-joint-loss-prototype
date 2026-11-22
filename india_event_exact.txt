@@ -1,0 +1,2 @@
+A exact event set: 415 shock types; width as listed 65.0, by position 58.0, region min-fill 58.0, best 58.0 bits (by position); search 94.5 s
+B footprint groups: 113 shock types; width as listed 53.4, by position 46.4, region min-fill 48.8, best 46.4 bits (by position); search 36.2 s

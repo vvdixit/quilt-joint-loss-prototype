@@ -1,0 +1,6 @@
+coast strong 100, Poisson: exact 1.4 s (1 pass); plain simulation every share 1% ~232 s (draws 2.01e+07); ratio 166.2
+coast strong 100, frailty CV 0.5: exact 22.5 s (Q = 16); plain simulation every share 1% ~184 s (draws 1.50e+07); ratio 8.2
+coast strong 100, frailty CV 1.0: exact 22.5 s (Q = 16); plain simulation every share 1% ~200 s (draws 1.72e+07); ratio 8.9
+coast weak 100, Poisson: exact 1.4 s (1 pass); plain simulation every share 1% ~252 s (draws 2.19e+07); ratio 184.0
+coast weak 100, frailty CV 0.5: exact 23.5 s (Q = 16); plain simulation every share 1% ~721 s (draws 6.22e+07); ratio 30.7
+coast weak 100, frailty CV 1.0: exact 21.7 s (Q = 16); plain simulation every share 1% ~160 s (draws 1.39e+07); ratio 7.4

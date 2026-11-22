@@ -1,0 +1,7 @@
+USD m; three-year term; exact
+scenario            E[L]  EL/160m  P(both paid)  P(L>80m)  P(both exh.)  P(L>=120m) | TVaR pooled  standalone sum diversif.
+adb-base           10.06    6.29%        0.0441    0.0120      3.16e-05    3.25e-03 |       124.0           147.9     16.2%
+adb-independent    10.06    6.29%        0.0272    0.0072      3.92e-06    1.99e-03 |       111.0           147.9     25.0%
+adb-common-shock   10.06    6.29%        0.0505    0.0161      4.40e-05    4.50e-03 |       131.4           147.9     11.2%
+adb-rain-stress    11.17    6.98%        0.0705    0.0132      6.92e-05    3.29e-03 |       125.2           155.4     19.4%
+adb-rain-cover      9.97    6.23%        0.0441    0.0070      3.16e-05    2.03e-03 |       110.6           137.4     19.5%

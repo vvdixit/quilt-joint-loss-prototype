@@ -1,0 +1,11 @@
+25 units, 274 exposure points; 852 IBTrACS storms 1980-2024 passing 0-25N 110-135E
+  replicate 0: 8 s
+  replicate 50: 125 s
+  replicate 100: 223 s
+  replicate 150: 322 s
+  replicate 200: 421 s
+  replicate 250: 514 s
+  replicate 300: 605 s
+  replicate 350: 713 s
+triggers (kt): 1-in-10 median 109 [43, 131], 1-in-30 median 134; historical attachment 1980-2024: median 8.9%
+event-loss table: 0.963 paying storms/yr, 1584 vectors (1543 multi-unit), 583 footprints, footprint size median 6, 90th pct 10, max 14; (812 s)

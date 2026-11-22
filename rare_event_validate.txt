@@ -1,0 +1,9 @@
+random-network contagion, T = 3 years: rare-event estimators against exact dense values
+n=6 beta=1.0 all : exact 8.5865e-08 | IS 8.6931e-08 (rel.SE 1.5%, z +0.79) relvar 4.77e+01 -> 4.8e+03 paths @10%, 8.0 events/path [CE 1s, IS 3s] | crude MC would need 1.2e+09 paths
+n=6 beta=1.0 half: exact 2.1084e-03 | IS 2.1210e-03 (rel.SE 0.6%, z +0.95) relvar 7.87e+00 -> 7.9e+02 paths @10%, 4.1 events/path [CE 1s, IS 2s] | crude MC would need 4.7e+04 paths
+n=6 beta=3.0 all : exact 4.6767e-06 | IS 4.6334e-06 (rel.SE 1.5%, z -0.63) relvar 4.36e+01 -> 4.4e+03 paths @10%, 8.3 events/path [CE 1s, IS 4s] | crude MC would need 2.1e+07 paths
+n=6 beta=3.0 half: exact 8.4212e-03 | IS 8.3601e-03 (rel.SE 0.7%, z -1.11) relvar 8.65e+00 -> 8.6e+02 paths @10%, 4.2 events/path [CE 1s, IS 2s] | crude MC would need 1.2e+04 paths
+n=8 beta=1.0 all : exact 3.8915e-10 | IS 3.9181e-10 (rel.SE 2.8%, z +0.24) relvar 1.55e+02 -> 1.5e+04 paths @10%, 10.8 events/path [CE 2s, IS 5s] | crude MC would need 2.6e+11 paths
+n=8 beta=1.0 half: exact 3.7669e-04 | IS 3.7201e-04 (rel.SE 0.8%, z -1.62) relvar 1.20e+01 -> 1.2e+03 paths @10%, 5.5 events/path [CE 1s, IS 3s] | crude MC would need 2.7e+05 paths
+n=8 beta=3.0 all : exact 8.4996e-08 | IS 8.7628e-08 (rel.SE 3.7%, z +0.82) relvar 2.67e+02 -> 2.7e+04 paths @10%, 11.2 events/path [CE 2s, IS 6s] | crude MC would need 1.2e+09 paths
+n=8 beta=3.0 half: exact 2.5759e-03 | IS 2.6332e-03 (rel.SE 0.8%, z +2.80) relvar 1.20e+01 -> 1.2e+03 paths @10%, 5.7 events/path [CE 1s, IS 3s] | crude MC would need 3.9e+04 paths

@@ -1,0 +1,11 @@
+n=20, Q=4, annually re-drawn modes, pairwise rate split c/(n-1)
+sigma=0.1 m=0 chi_annual=4 chi_term=5 time=0.6s P(all exh)=2.382e-28
+sigma=0.1 m=1 chi_annual=8 chi_term=10 time=0.6s P(all exh)=2.395e-28
+sigma=0.1 m=2 chi_annual=13 chi_term=17 time=1.2s P(all exh)=2.379e-28
+sigma=0.1 m=3 chi_annual=19 chi_term=24 time=4.2s P(all exh)=2.362e-28
+sigma=0.1 m=4 chi_annual=24 chi_term=32 time=11.2s P(all exh)=2.343e-28
+sigma=0.2 m=0 chi_annual=4 chi_term=5 time=0.5s P(all exh)=2.382e-28
+sigma=0.2 m=1 chi_annual=9 chi_term=12 time=0.8s P(all exh)=2.422e-28
+sigma=0.2 m=2 chi_annual=15 chi_term=20 time=1.8s P(all exh)=2.357e-28
+sigma=0.2 m=3 rates not positive -> skip
+sigma=0.2 m=4 rates not positive -> skip

@@ -1,0 +1,3 @@
+A16, 18 distinct cells
+  against tilted event simulation (qae_scaling_per_query.txt): {'MLAE': {'WIN': 16, 'tie': 1, 'LOSS': 1}, 'IQAE': {'WIN': 17, 'tie': 1, 'LOSS': 0}}
+  against the best of tilted simulation and conditional Monte Carlo (cmc_scaling.txt): {'MLAE': {'WIN': 0, 'tie': 2, 'LOSS': 16}, 'IQAE': {'WIN': 2, 'tie': 6, 'LOSS': 10}}

@@ -1,0 +1,31 @@
+grid_weak_5x5_2.json: chunk=32 cpu 3.24 s -> auto 1.59 s (x2.05); max |dA| 3.3e-14
+grid_weak_5x5_3.json: chunk=32 cpu 0.93 s -> auto 0.54 s (x1.73); max |dA| 7.5e-15
+grid_weak_5x5_1.json: chunk=32 cpu 1.26 s -> auto 0.66 s (x1.92); max |dA| 0.0e+00
+coast_strong_30_32.json: chunk=32 cpu 1.61 s -> auto 0.75 s (x2.15); max |dA| 0.0e+00
+coast_weak_30_31.json: chunk=32 cpu 1.49 s -> auto 0.67 s (x2.24); max |dA| 0.0e+00
+coast_strong_30_31.json: chunk=32 cpu 1.50 s -> auto 0.67 s (x2.26); max |dA| 0.0e+00
+coast_strong_30_30.json: chunk=32 cpu 0.78 s -> auto 0.35 s (x2.26); max |dA| 5.3e-15
+coast_weak_30_30.json: chunk=32 cpu 0.84 s -> auto 0.35 s (x2.43); max |dA| 0.0e+00
+coast_weak_30_32.json: chunk=32 cpu 1.69 s -> auto 0.74 s (x2.27); max |dA| 0.0e+00
+grid_strong_6x6_2.json: chunk=32 cpu 21.92 s -> auto 13.68 s (x1.60); max |dA| 7.8e-15
+grid_strong_6x6_1.json: chunk=32 cpu 30.47 s -> auto 19.40 s (x1.57); max |dA| 2.7e-15
+india_weak_36_1.json: chunk 4 either way, kept
+india_strong_36_1.json: chunk 4 either way, kept
+grid_weak_6x6_1.json: chunk=32 cpu 31.29 s -> auto 19.40 s (x1.61); max |dA| 8.9e-15
+grid_weak_6x6_2.json: chunk=32 cpu 23.02 s -> auto 13.69 s (x1.68); max |dA| 7.1e-15
+grid_strong_6x6_3.json: chunk=32 cpu 15.12 s -> auto 9.38 s (x1.61); max |dA| 2.7e-15
+grid_weak_6x6_3.json: chunk=32 cpu 15.76 s -> auto 9.37 s (x1.68); max |dA| 1.1e-16
+grid_strong_7x7_1.json: chunk 4 either way, kept
+grid_weak_7x7_1.json: chunk 4 either way, kept
+coast_strong_100_100.json: chunk=32 cpu 11.21 s -> auto 4.89 s (x2.29); max |dA| 0.0e+00
+coast_strong_100_102.json: chunk=32 cpu 9.51 s -> auto 4.87 s (x1.95); max |dA| 0.0e+00
+coast_strong_100_101.json: chunk=32 cpu 11.46 s -> auto 4.57 s (x2.51); max |dA| 0.0e+00
+coast_weak_100_1102.json: chunk=32 cpu 11.66 s -> auto 4.83 s (x2.41); max |dA| 0.0e+00
+coast_weak_100_101.json: chunk=32 cpu 11.13 s -> auto 4.59 s (x2.43); max |dA| 0.0e+00
+coast_weak_100_100.json: chunk=32 cpu 11.32 s -> auto 4.88 s (x2.32); max |dA| 0.0e+00
+coast_strong_300_302.json: chunk=32 cpu 127.65 s -> auto 57.03 s (x2.24); max |dA| 0.0e+00
+coast_strong_300_300.json: chunk=32 cpu 127.70 s -> auto 53.62 s (x2.38); max |dA| 0.0e+00
+coast_strong_300_301.json: chunk=32 cpu 140.55 s -> auto 52.03 s (x2.70); max |dA| 0.0e+00
+coast_weak_300_302.json: chunk=32 cpu 137.80 s -> auto 57.06 s (x2.42); max |dA| 0.0e+00
+coast_weak_300_301.json: chunk=32 cpu 125.95 s -> auto 52.09 s (x2.42); max |dA| 0.0e+00
+coast_weak_300_300.json: chunk=32 cpu 127.92 s -> auto 53.54 s (x2.39); max |dA| 0.0e+00

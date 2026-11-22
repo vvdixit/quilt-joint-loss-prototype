@@ -1,0 +1,17 @@
+ADB bond, base scenario, plain QAE to 1%; C = 6.96; physical error 0.001; code cycle 1 us
+
+target                       a  iterates  T/iterate (per-call budget)   T total
+E[L]                    0.0629  2.78e+03   4.03e+04          2.94e+04  1.12e+08
+P(both pay)             0.0441  3.31e+03    4.1e+04          2.99e+04  1.36e+08
+P(L > USD 80m)           0.012  6.34e+03   4.35e+04          3.15e+04  2.76e+08
+E[(L - 80m)+]          0.00353  1.17e+04   4.58e+04          3.31e+04  5.36e+08
+P(both exhausted)     3.16e-05  1.24e+05   5.47e+04           3.9e+04  6.77e+09
+all five                                                               7.83e+09
+
+case                    T/s | wall-clock   d data qubits factories factory qubits physical total | factory
+all five targets      1e+05 |     21.8 h  29    1.65e+05        10       3.91e+05       5.56e+05 | (15-to-1)13,5,5 x (15-to-1)29,11,13
+all five targets      1e+06 |     2.18 h  27    1.43e+05        98       3.83e+06       3.97e+06 | (15-to-1)13,5,5 x (15-to-1)29,11,13
+all five targets      1e+08 |   1.31 min  23    1.04e+05      9750       3.81e+08       3.81e+08 | (15-to-1)13,5,5 x (15-to-1)29,11,13
+P(both exhausted)     1e+05 |     18.8 h  29    1.65e+05        10       3.91e+05       5.56e+05 | (15-to-1)13,5,5 x (15-to-1)29,11,13
+P(both exhausted)     1e+06 |     1.88 h  27    1.43e+05        98       3.83e+06       3.97e+06 | (15-to-1)13,5,5 x (15-to-1)29,11,13
+P(both exhausted)     1e+08 |   1.13 min  23    1.04e+05      9750       3.81e+08       3.81e+08 | (15-to-1)13,5,5 x (15-to-1)29,11,13

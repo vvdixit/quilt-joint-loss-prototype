@@ -1,0 +1,36 @@
+# MLAE (importance-sampled) RMSE % [95% bootstrap]; IQAE RMSE % for cross-check with quantum_is25.txt
+MLCI adb-base 16384 E[L] (USD) | 0.14 [0.13,0.14] | IQAE 0.37
+MLCI adb-base 16384 P(both pay) | 0.52 [0.48,0.55] | IQAE 0.43
+MLCI adb-base 16384 P(L>80m) | 0.52 [0.48,0.55] | IQAE 1.85
+MLCI adb-base 16384 E[(L-80m)+] (USD) | 0.78 [0.73,0.83] | IQAE 1.31
+MLCI adb-base 16384 P(both exhausted) | 7.74 [7.29,8.20] | IQAE 5.55
+MLCI adb-independent 16384 E[L] (USD) | 0.13 [0.12,0.14] | IQAE 0.46
+MLCI adb-independent 16384 P(both pay) | 0.63 [0.59,0.67] | IQAE 0.52
+MLCI adb-independent 16384 P(L>80m) | 0.72 [0.67,0.77] | IQAE 0.63
+MLCI adb-independent 16384 E[(L-80m)+] (USD) | 0.99 [0.92,1.05] | IQAE 1.17
+MLCI adb-independent 16384 P(both exhausted) | 22.33 [20.88,23.74] | IQAE 17.05
+MLCI adb-common-shock 16384 E[L] (USD) | 0.13 [0.13,0.14] | IQAE 0.11
+MLCI adb-common-shock 16384 P(both pay) | 0.47 [0.44,0.51] | IQAE 0.46
+MLCI adb-common-shock 16384 P(L>80m) | 0.47 [0.44,0.49] | IQAE 0.71
+MLCI adb-common-shock 16384 E[(L-80m)+] (USD) | 0.62 [0.57,0.67] | IQAE 0.52
+MLCI adb-common-shock 16384 P(both exhausted) | 6.74 [6.31,7.16] | IQAE 5.14
+MLCI adb-rain-stress 16384 E[L] (USD) | 0.13 [0.12,0.14] | IQAE 0.22
+MLCI adb-rain-stress 16384 P(both pay) | 0.50 [0.41,0.60] | IQAE 0.72
+MLCI adb-rain-stress 16384 P(L>80m) | 0.52 [0.49,0.55] | IQAE 0.44
+MLCI adb-rain-stress 16384 E[(L-80m)+] (USD) | 0.75 [0.71,0.79] | IQAE 0.60
+MLCI adb-rain-stress 16384 P(both exhausted) | 7.45 [6.30,8.81] | IQAE 4.67
+MLCI adb-rain-cover 16384 E[L] (USD) | 0.13 [0.12,0.14] | IQAE 0.12
+MLCI adb-rain-cover 16384 P(both pay) | 0.42 [0.39,0.45] | IQAE 0.43
+MLCI adb-rain-cover 16384 P(L>80m) | 0.70 [0.65,0.74] | IQAE 0.67
+MLCI adb-rain-cover 16384 E[(L-80m)+] (USD) | 1.09 [0.93,1.33] | IQAE 0.93
+MLCI adb-rain-cover 16384 P(both exhausted) | 8.08 [7.55,8.60] | IQAE 6.21
+MLCI adb-base 4096 E[L] (USD) | 0.48 [0.45,0.51] | IQAE 0.76
+MLCI adb-base 4096 P(both pay) | 1.89 [1.78,2.00] | IQAE 1.91
+MLCI adb-base 4096 P(L>80m) | 2.12 [1.98,2.27] | IQAE 2.37
+MLCI adb-base 4096 E[(L-80m)+] (USD) | 2.91 [2.72,3.09] | IQAE 2.97
+MLCI adb-base 4096 P(both exhausted) | 30.65 [28.77,32.45] | IQAE 21.56
+MLCI adb-base 65536 E[L] (USD) | 0.05 [0.05,0.06] | IQAE 0.14
+MLCI adb-base 65536 P(both pay) | 0.15 [0.14,0.16] | IQAE 0.11
+MLCI adb-base 65536 P(L>80m) | 0.14 [0.13,0.15] | IQAE 0.42
+MLCI adb-base 65536 E[(L-80m)+] (USD) | 0.19 [0.18,0.20] | IQAE 0.72
+MLCI adb-base 65536 P(both exhausted) | 2.03 [1.90,2.15] | IQAE 2.52

@@ -1,0 +1,46 @@
+R = 500 repeats on both sides; RMSE % [95% bootstrap interval]; verdict from non-overlapping intervals
+
+=== A. All 25 benchmark cells at 16,384 queries / paths, schedule >= 64 shots per k ===
+  adb-base          E[L] (USD)          a 6.290e-02 | QAE    0.5% [  0.4,   0.5] (k<= 32) | best sobol          0.2% [  0.2,   0.2] | ratio  0.48 LOSS
+  adb-base          P(both pay)         a 4.414e-02 | QAE    0.6% [  0.5,   0.6] (k<= 32) | best sobol          1.7% [  1.6,   1.8] | ratio  2.99 WIN 
+  adb-base          P(L>80m)            a 1.205e-02 | QAE    1.1% [  1.0,   1.1] (k<= 32) | best importance     2.6% [  2.5,   2.8] | ratio  2.49 WIN 
+  adb-base          E[(L-80m)+] (USD)   a 3.529e-03 | QAE    2.1% [  1.9,   2.2] (k<= 32) | best importance     2.9% [  2.8,   3.1] | ratio  1.43 WIN 
+  adb-base          P(both exhausted)   a 3.163e-05 | QAE   20.6% [ 19.3,  21.9] (k<= 32) | best importance    26.9% [ 25.2,  28.8] | ratio  1.30 WIN 
+  adb-independent   E[L] (USD)          a 6.290e-02 | QAE    0.5% [  0.4,   0.5] (k<= 32) | best sobol          0.2% [  0.2,   0.2] | ratio  0.47 LOSS
+  adb-independent   P(both pay)         a 2.716e-02 | QAE    0.8% [  0.7,   0.9] (k<= 32) | best importance     2.4% [  2.3,   2.6] | ratio  3.08 WIN 
+  adb-independent   P(L>80m)            a 7.186e-03 | QAE    1.5% [  1.4,   1.6] (k<= 32) | best importance     2.7% [  2.5,   2.9] | ratio  1.84 WIN 
+  adb-independent   E[(L-80m)+] (USD)   a 2.141e-03 | QAE    7.3% [  6.6,   7.9] (k<= 32) | best importance     3.0% [  2.8,   3.1] | ratio  0.41 LOSS
+  adb-independent   P(both exhausted)   a 3.924e-06 | QAE   57.8% [ 53.8,  62.0] (k<= 32) | best importance    47.6% [ 43.1,  52.2] | ratio  0.82 LOSS
+  adb-common-shock  E[L] (USD)          a 6.290e-02 | QAE    0.4% [  0.4,   0.5] (k<= 32) | best sobol          0.2% [  0.2,   0.2] | ratio  0.51 LOSS
+  adb-common-shock  P(both pay)         a 5.053e-02 | QAE    0.5% [  0.5,   0.5] (k<= 32) | best sobol          1.5% [  1.4,   1.6] | ratio  3.00 WIN 
+  adb-common-shock  P(L>80m)            a 1.607e-02 | QAE    1.0% [  0.9,   1.0] (k<= 32) | best importance     2.4% [  2.2,   2.6] | ratio  2.51 WIN 
+  adb-common-shock  E[(L-80m)+] (USD)   a 4.813e-03 | QAE    2.3% [  1.8,   2.8] (k<= 32) | best importance     2.6% [  2.4,   2.8] | ratio  1.14 tie 
+  adb-common-shock  P(both exhausted)   a 4.400e-05 | QAE   17.4% [ 16.3,  18.6] (k<= 32) | best importance    25.2% [ 23.7,  26.6] | ratio  1.44 WIN 
+  adb-rain-stress   E[L] (USD)          a 6.982e-02 | QAE    0.7% [  0.7,   0.8] (k<= 32) | best sobol          0.2% [  0.2,   0.2] | ratio  0.28 LOSS
+  adb-rain-stress   P(both pay)         a 7.046e-02 | QAE    0.6% [  0.5,   0.7] (k<= 32) | best sobol          1.3% [  1.2,   1.4] | ratio  2.33 WIN 
+  adb-rain-stress   P(L>80m)            a 1.322e-02 | QAE    1.0% [  1.0,   1.1] (k<= 32) | best importance     2.6% [  2.4,   2.8] | ratio  2.50 WIN 
+  adb-rain-stress   E[(L-80m)+] (USD)   a 3.829e-03 | QAE    1.8% [  1.7,   1.9] (k<= 32) | best importance     2.9% [  2.7,   3.1] | ratio  1.57 WIN 
+  adb-rain-stress   P(both exhausted)   a 6.925e-05 | QAE   14.5% [ 13.6,  15.4] (k<= 32) | best importance    18.8% [ 17.5,  20.1] | ratio  1.30 WIN 
+  adb-rain-cover    E[L] (USD)          a 6.231e-02 | QAE    0.5% [  0.4,   0.5] (k<= 32) | best sobol          0.2% [  0.2,   0.2] | ratio  0.47 LOSS
+  adb-rain-cover    P(both pay)         a 4.414e-02 | QAE    0.6% [  0.5,   0.6] (k<= 32) | best sobol          1.7% [  1.6,   1.8] | ratio  3.07 WIN 
+  adb-rain-cover    P(L>80m)            a 6.997e-03 | QAE    1.4% [  1.3,   1.5] (k<= 32) | best importance     3.3% [  3.0,   3.5] | ratio  2.36 WIN 
+  adb-rain-cover    E[(L-80m)+] (USD)   a 2.137e-03 | QAE    7.2% [  6.5,   7.9] (k<= 32) | best importance     3.4% [  3.2,   3.6] | ratio  0.47 LOSS
+  adb-rain-cover    P(both exhausted)   a 3.163e-05 | QAE   20.3% [ 19.1,  21.5] (k<= 32) | best importance    25.9% [ 24.0,  28.0] | ratio  1.28 WIN 
+  tally: {'WIN ': 16, 'tie ': 1, 'LOSS': 8}
+
+=== B. Base scenario, three budgets, schedule sensitivity (>= 16 / 32 / 64 shots per k) ===
+    4096 E[L] (USD)          best sobol          0.7% [  0.6,  0.7] | S16:    0.9% [  0.9,  1.0] LOSS | S32:    1.3% [  1.2,  1.4] LOSS | S64:    1.8% [  1.7,  1.9] LOSS
+    4096 P(both pay)         best stratified     3.7% [  3.5,  4.0] | S16:    3.9% [  2.2,  5.3] tie  | S32:    1.7% [  1.6,  1.8] WIN  | S64:    2.2% [  2.0,  2.3] WIN 
+    4096 P(L>80m)            best importance     5.2% [  4.9,  5.5] | S16:    9.1% [  7.3, 10.9] LOSS | S32:    5.1% [  3.6,  6.7] tie  | S64:    4.0% [  3.8,  4.3] WIN 
+    4096 E[(L-80m)+] (USD)   best importance     6.0% [  5.6,  6.4] | S16:    6.2% [  4.1,  8.2] tie  | S32:    5.8% [  5.4,  6.1] tie  | S64:    7.8% [  7.3,  8.2] LOSS
+    4096 P(both exhausted)   best importance    51.8% [ 46.0, 58.6] | S16:   42.0% [ 39.0, 44.9] WIN  | S32:   61.2% [ 57.0, 65.6] tie  | S64:   84.0% [ 78.2, 89.9] LOSS
+   16384 E[L] (USD)          best sobol          0.2% [  0.2,  0.2] | S16:    1.2% [  0.2,  1.9] LOSS | S32:    0.4% [  0.3,  0.4] LOSS | S64:    0.4% [  0.4,  0.5] LOSS
+   16384 P(both pay)         best sobol          1.7% [  1.6,  1.8] | S16:    4.1% [  1.9,  5.7] LOSS | S32:    0.4% [  0.4,  0.4] WIN  | S64:    0.5% [  0.5,  0.6] WIN 
+   16384 P(L>80m)            best importance     2.6% [  2.5,  2.8] | S16:    3.1% [  0.3,  4.7] tie  | S32:    2.0% [  0.8,  3.2] tie  | S64:    1.1% [  1.0,  1.1] WIN 
+   16384 E[(L-80m)+] (USD)   best importance     2.9% [  2.8,  3.1] | S16:    6.2% [  3.9,  8.3] LOSS | S32:    2.3% [  2.0,  2.6] WIN  | S64:    2.0% [  1.9,  2.1] WIN 
+   16384 P(both exhausted)   best importance    26.9% [ 25.0, 28.8] | S16:   19.1% [ 17.6, 20.7] WIN  | S32:   15.1% [ 14.2, 16.1] WIN  | S64:   21.7% [ 20.4, 23.0] WIN 
+   65536 E[L] (USD)          best sobol          0.1% [  0.1,  0.1] | S16:    0.3% [  0.1,  0.5] LOSS | S32:    0.1% [  0.1,  0.1] LOSS | S64:    0.1% [  0.1,  0.1] LOSS
+   65536 P(both pay)         best sobol          0.6% [  0.6,  0.6] | S16:    3.6% [  1.8,  5.2] LOSS | S32:    1.8% [  0.1,  3.2] tie  | S64:    0.1% [  0.1,  0.1] WIN 
+   65536 P(L>80m)            best importance     1.3% [  1.2,  1.4] | S16:    3.5% [  1.8,  5.0] LOSS | S32:    0.3% [  0.3,  0.4] WIN  | S64:    0.2% [  0.2,  0.2] WIN 
+   65536 E[(L-80m)+] (USD)   best importance     1.5% [  1.4,  1.6] | S16:    5.8% [  3.2,  8.1] LOSS | S32:    1.1% [  0.6,  1.6] tie  | S64:    0.9% [  0.5,  1.2] WIN 
+   65536 P(both exhausted)   best importance    13.8% [ 13.0, 14.7] | S16:   17.1% [ 15.5, 18.6] LOSS | S32:   13.6% [ 12.0, 15.0] tie  | S64:    9.8% [  8.4, 11.1] WIN 

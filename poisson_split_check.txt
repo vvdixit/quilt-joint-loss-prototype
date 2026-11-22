@@ -1,0 +1,13 @@
+   graph  c  sev |        M=2        M=8       M=32      M=128   (relative difference, split vs Poisson)
+triangle  2 unit |   6.65e-02   1.25e-02   2.92e-03   7.20e-04
+triangle  3 unit |   5.22e-01   1.25e-01   3.08e-02   7.68e-03
+triangle  4 unit |   8.23e-01   2.68e-01   7.05e-02   1.78e-02
+triangle  4  ADB |   3.19e-02   5.72e-03   1.31e-03   3.20e-04
+  square  2 unit |   4.39e-02   1.65e-02   4.32e-03   1.09e-03
+  square  3 unit |   6.22e-01   1.71e-01   4.39e-02   1.10e-02
+  square  4 unit |   9.34e-01   3.91e-01   1.09e-01   2.81e-02
+  square  4  ADB |   7.22e-02   1.55e-02   3.72e-03   9.21e-04
+      K4  2 unit |   3.71e-02   7.10e-03   1.68e-03   4.14e-04
+      K4  3 unit |   2.91e-01   7.83e-02   1.98e-02   4.96e-03
+      K4  4 unit |   7.03e-01   2.21e-01   5.83e-02   1.48e-02
+      K4  4  ADB |   3.36e-04   1.20e-03   3.67e-04   9.59e-05

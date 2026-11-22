@@ -1,0 +1,6 @@
+
+regional events (and the pool-wide year) only, no all-pairs terms: exact bound vs compressed bond
+  n=  10: regional exact bound 12500, compressed (1e-13) 35, 0.43 s, P(>=2 both perils) 1.507e-02;  + pool-wide year: bond 70, 1.38 s, P(>=2 both perils) 1.532e-02
+  n=  30: regional exact bound 12500, compressed (1e-13) 35, 4.14 s, P(>=2 both perils) 5.853e-02;  + pool-wide year: bond 62, 8.74 s, P(>=2 both perils) 5.934e-02
+  n= 100: regional exact bound 12500, compressed (1e-13) 35, 40.52 s, P(>=2 both perils) 2.437e-01;  + pool-wide year: bond 36, 53.59 s, P(>=2 both perils) 2.389e-01
+  n= 300: regional exact bound 12500, compressed (1e-13) 35, 434.93 s, P(>=2 both perils) 6.936e-01;  + pool-wide year: bond 36, 477.58 s, P(>=2 both perils) 6.826e-01

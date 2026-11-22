@@ -1,0 +1,5 @@
+# Circuit scripts only (qiskit_circuit.py, quantum_per_query.py, full_depth_circuits.py, run_demo.py section 3, which is skipped without them)
+qiskit==2.6.2
+qiskit-aer==0.18.2
+# Amazon Braket test only (braket_local_test.py; local simulators, no AWS account needed)
+amazon-braket-sdk==1.128.1

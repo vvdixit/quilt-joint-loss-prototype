@@ -1,0 +1,9 @@
+c=2: 0/4000 random severity laws give a non-log-concave F;  example: none
+c=3: 83/4000 random severity laws give a non-log-concave F;  example: w=[0.772 0.017 0.211], own rate 0.1, F=[0.021  0.2318 0.4609 1.     1.     1.    ]
+c=4: 77/4000 random severity laws give a non-log-concave F;  example: w=[0.74  0.022 0.184 0.054], own rate 0.1, F=[0.0069 0.09   0.4387 0.6335 1.     1.     1.    ]
+constructed: mostly unit steps, 1% four-step, rare own events: F = [0.     0.01   0.0199 0.0307 1.     1.     1.    ]  log-concave: False
+w = [1, 0, 0, 0]  log-concave for own rates 0.001-1: True
+w = [0.4, 0.14, 0.16, 0.3]  log-concave for own rates 0.001-1: True
+w = [0.5, 0.5, 0, 0]  log-concave for own rates 0.001-1: True
+w = [0.25, 0.25, 0.25, 0.25]  log-concave for own rates 0.001-1: True
+w = [0, 0, 0, 1]  log-concave for own rates 0.001-1: True

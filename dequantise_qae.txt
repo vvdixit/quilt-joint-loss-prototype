@@ -1,0 +1,162 @@
+================================================================================================
+dequantise_qae.py -- exact classical evaluation of QAE credit-risk benchmarks
+numpy 2.5.4, scipy 1.18.1, python 3.12.2; threads forced to 1 (OMP/VECLIB/OPENBLAS)
+Tail bound used for analytic shortcuts / truncation: 1e-20 per node and side (Bernstein)
+================================================================================================
+
+[E] Egger, Garcia Gutierrez, Cahue Mestre & Woerner, arXiv:1907.03044
+Model (paper Table 1; grid from the Qiskit Finance tutorial which implements it):
+  K=2, lambda=(1,2), p0=(0.15,0.25), rho=(0.10,0.05), n_Z=2 qubits, z_max=2 (grid -2,-2/3,2/3,2),
+  n_S=2, alpha=95%; p_k(z) loaded through the first-order (linear) rotation angle.
+  rotation offset/slope per asset (rad, z in N(0,1) units): 0.75920/-0.21273, 1.03437/-0.16761
+  (a) circuit-model loss pmf P(L=0..3) = 0.647928, 0.104187, 0.206974, 0.040910
+                                     E[L]  VaR95  P[L<=VaR]  CVaR(L>VaR)       ES95 | VaR99.9     ES99.9
+  reported (tutorial, statevector)   0.6409      2     0.9591       3.0000          - |
+  (a) circuit grid, linear rot.    0.6409      2     0.9591       3.0000     2.8182 |       3     3.0000
+  (a') same grid, exact p(z)       0.6491      2     0.9575       3.0000     2.8498 |       3     3.0000
+  (b) continuous, GH-96            0.6500      2     0.9571       3.0000     2.8574 |       3     3.0000
+  exact E[L] of the continuous model = sum lambda_k p0_k = 0.6500 (GH-96 gives 0.650000000000)
+  E[L] objective qubit, c_approx=0.25: P1 = 0.3906, post-processed = 0.6639  [tutorial: 0.3906 / 0.6640] -> +0.0231 bias from the sin^2 linearisation
+  CVaR objective, c_approx=0.25, normalised by QAE P[L<=2]=0.9600: CVaR_est = 3.3155
+  CVaR objective, c_approx=0.25, normalised by QAE P[L<=2]=0.9593: CVaR_est = 3.2929
+    [tutorial: 3.3021 (statevector of encoded circuit, normalised by its bisection estimate 0.960 printed to 3 dp), 3.3836 (IQAE); exact 3.0000]
+  Reported QAE (tutorial v0.1-0.3, IQAE eps=0.01, alpha=0.05): E[L]=0.6733 CI[0.6587,0.6878]; P[L<=2]=0.9593 CI[0.9582,0.9604]; VaR=2.
+  NOTE later tutorial versions print 'exact' E[L]=0.6396/P=0.9570 (stable/0.3) and 0.6641/0.9521 (main):
+       these come from a shot-based Sampler, i.e. they are noisy estimates, not exact values.
+  Paper's qubit count: A on n_Z+K+n_S+1 = 7 qubits; +1 ancilla +m=4 evaluation qubits = 12; 2^4=16 samples.
+  Paper Sec.V check (K=2^20, n_Z=10, n_S=30, m=10): T-depth(A) = 603 (paper ~600); total n_S(2^(m+1)-1)T_A = 3.703e+07 (paper ~37e6); A-calls = 61410
+  Paper Eq.(6)/(7) at m=10, alpha=99.9%: error bound = 2.034e-04 = 0.020 %-points (paper states 0.06 %-points)
+  time for all [E] evaluations: 0.018 s
+
+[T] Tang et al., arXiv:2008.04110 (CDO tranches)
+Model (Tables 1-2): K=4, lambda=(2,2,1,2), p0=(0.3,0.1,0.2,0.1), gamma=(0.05,0.15,0.10,0.05) used as rho
+  in p(z)=F((F^-1(p0)-sqrt(gamma) z)/sqrt(1-gamma)); n_z=4 qubits on [-3,3] (16 points), n_s=3;
+  tranches [0,1],[1,2],[2,7]; linear-rotation p(z) (verified: their Fig.A5b angle 1.66975-0.3472x is
+  reproduced: n_z=2,[-3,3] -> offset 1.66976, slope/step -0.3472).
+  NIG: stated params (alpha=1.6771,beta=0.75,mu=-0.6,delta=1.2) give mean/var/skew/exkurt = -0.000/1.000/1.000/3.000
+       but their Fig.3b bars (0.007..0.188..0.001) are reproduced only by scipy norminvgauss(a=1.6771,
+       b=-0.75, loc=0.6, scale=1.2), i.e. raw (alpha,beta) passed as scipy (a,b) and mirrored: mean/var/skew/exkurt = 0.000/1.200/-1.095/3.600
+       loaded grid weights: 0.007 0.011 0.017 0.027 0.043 0.068 0.105 0.152 0.188 0.175 0.114 0.056 0.023 0.009 0.004 0.001
+                                               E[L]   Equity     Mezz   Senior | spreads E/N
+  reported IQAE (eps=0.002, alpha=0.05)           -    0.520    0.417    0.238 | 52.0%, 41.7%, 4.76%
+  reported matrix Gauss (c->0,Fig.A12a)           -   ~0.520   ~0.416   0.2301 |
+  reported 'matrix' NIG                           -    ~0.52    ~0.42   0.2233 |
+  (a) Gaussian, circuit grid, linear rot.    1.1740   0.5204   0.4173   0.2364 | 52.0%, 41.7%, 4.73%
+  (a') Gaussian, same grid, exact p(z)       1.1991   0.5275   0.4234   0.2483 | 52.7%, 42.3%, 4.97%
+  (b) Gaussian continuous, GH-96             1.2000   0.5275   0.4235   0.2490 | 52.7%, 42.4%, 4.98%
+  (a) NIG as loaded, Phi link, linear        1.1474   0.5110   0.4095   0.2269 | 51.1%, 40.9%, 4.54%
+  (a) NIG as loaded, NIG link, linear        1.1551   0.5208   0.4154   0.2189 | 52.1%, 41.5%, 4.38%
+  (b) NIG stated, Phi link, continuous       1.1969   0.5301   0.4245   0.2424 | 53.0%, 42.4%, 4.85%
+  (b) NIG stated, NIG link, continuous       1.2323   0.5311   0.4287   0.2725 | 53.1%, 42.9%, 5.45%
+  (b) NIG as loaded, Phi link, continuous    1.2094   0.5233   0.4217   0.2644 | 52.3%, 42.2%, 5.29%
+  (b) NIG as loaded, NIG link, continuous    1.2233   0.5360   0.4294   0.2579 | 53.6%, 42.9%, 5.16%
+  Tranche objective encoding (Qiskit c_approx convention) applied to (a) Gaussian circuit pmf:
+    c_approx=0.0001 -> equity 0.5204, mezz 0.4173, senior 0.2364
+    c_approx=0.01   -> equity 0.5204, mezz 0.4173, senior 0.2365
+    c_approx=0.1    -> equity 0.5203, mezz 0.4176, senior 0.2454
+    c_approx=0.5    -> equity 0.5183, mezz 0.4255, senior 0.4538
+    [their Fig.A12a: senior ~0.230 flat for c<=0.05, ~0.24 at c=0.1, ~0.45 at c=0.5; equity/mezz ~0.52/0.42]
+  IQAE error on the amplitude eps maps to tranche-loss error eps*2N/(pi*c): eps=0.002, c=0.1 -> +-0.0127 (equity/mezz, N=1), +-0.0637 (senior, N=5).
+  Qubits (our count from their operators, not stated in paper): n_z+n_x+(2n_s-1)+comparator+objective = 15
+  time for all [T] evaluations: 0.325 s
+
+[D] Dri, Giusto, Aita & Montrucchio, arXiv:2212.07125 (two-factor model, non-integer LGD)
+Model (Table 1): K=2, LGD=(1000.5, 2000.5), p0=(0.15,0.25), rho=(0.10,0.05), alpha_k=(0.35,0.20),(0.10,0.25);
+  R=2 factors, n_z=2 qubits each; theta_k = offset_k + slope_k*sum_i alpha_ki z_i (multiple-rotations variant);
+  z_max inferred from their Fig.6 circuit: U3 angles 0.993, 1.152 (Fig.6: 0.993, 1.15) with z_max=2;
+  per-bit controlled-rotation angles (bit0) = 0.0993, 0.0567, 0.0223, 0.0559  (Fig.6 half-angles x2: 0.0993, 0.0567, 0.0224, 0.0559)
+                                          E[L]     P[0] P[<=1000.5] P[<=2000.5]    VaR95 CVaR(L>V)      ES95
+  reported (read off Figs.4-5)            ~630   ~0.651   ~0.755   ~0.966   2000.5         -         -
+  (a) circuit grid 4x4, linear rot.    628.204   0.6510   0.7553      0.9657      2000.5    3001.0    2687.7
+  (a') same grid, exact p(z)           629.284   0.6503   0.7551      0.9654      2000.5    3001.0    2692.0
+  (b) continuous, tensor GH 48x48      629.405   0.6503   0.7551      0.9654      2000.5    3001.0    2692.8
+  continuous E[L] analytic = sum LGD_k Phi(Phi^-1(p0_k)/sqrt(1-rho_k+rho_k|alpha_k|^2)) = 629.405437
+  Reported QAE: IQAE eps=0.002, 99% confidence, ~50,000 quantum samples; 9 qubits (= R n_z + 2K + 1).
+  time for all [D] evaluations: 0.112 s
+
+================================================================================================
+SCALING: heterogeneous portfolios, same targets, single thread
+================================================================================================
+Portfolio (seed 2026): p0 ~ logU[0.002,0.05], rho ~ U[0.05,0.30], LGD lambda ~ U{1,2} loss units
+Targets: E[L]; VaR, ES (and Qiskit CVaR=E[L|L>VaR]) at 95% and 99.9%; Tang tranches at the same fractions
+of total LGD as their [0,1],[1,2],[2,7]-of-7 structure, i.e. [0,1/7],[1/7,2/7],[2/7,1] x sum(lambda).
+(a) circuit model: Tang encoding n_z=4 qubits on [-3,3] (16 points), exact p(z_i) at the grid points.
+(b) continuous model: composite 8-pt Gauss-Legendre in z on [-8.5,8.5], panel width <= kappa * s(z)/|m'(z)|
+    (s = conditional sd, m' = d E[L|z]/dz) wherever the conditional bulk overlaps a target level, <=0.25
+    elsewhere; nodes whose conditional loss is (Bernstein, 1e-20) entirely below/above all target levels are
+    integrated analytically.  Gauss-Hermite with fixed n is NOT adequate at large K: P(L<=x|z) becomes a
+    near-step in z of width ~ s/m' ~ K^-1/2, finer than the GH node spacing in the tail (shown in column GH96).
+  K=10     done: grid 0.00s, continuous 0.03s (544 nodes, 544 recursed, 8.70e+04 cell-updates); refined (1088 nodes): max rel diff ES/tranches 6.3e-13, VaRs unchanged: True   [elapsed 1s]
+  K=100    done: grid 0.00s, continuous 0.15s (544 nodes, 544 recursed, 5.42e+06 cell-updates); refined (1088 nodes): max rel diff ES/tranches 2.1e-11, VaRs unchanged: True   [elapsed 1s]
+  K=1000   done: grid 0.12s, continuous 1.83s (568 nodes, 467 recursed, 8.58e+07 cell-updates); refined (1128 nodes): max rel diff ES/tranches 8.9e-14, VaRs unchanged: True   [elapsed 6s]
+  K=10000  done: grid 3.06s, continuous 59.43s (768 nodes, 334 recursed, 7.59e+09 cell-updates); refined (1528 nodes): max rel diff ES/tranches 5.7e-11, VaRs unchanged: True   [elapsed 184s]
+
+Table S1. Exact values (loss units).  (a) = Tang 16-point circuit grid; (b) = continuous model.
+     K      |       E[L]    VaR95  VaR99.9        ES95      ES99.9 |    VaR99.9 GH-96 |    tranche ELs (E/M/S)
+    10  (a) |     0.1994        2        5      2.3428      5.4038 |                  | 0.1839 / 0.0143 / 0.0012
+    10  (b) |     0.2011        2        5      2.3610      5.5559 |                5 | 0.1848 / 0.0149 / 0.0014
+   100  (a) |     1.9931        8       24     11.8438     26.8652 |                  | 1.9851 / 0.0080 / 1.0855e-06
+   100  (b) |     2.0104        8       26     12.1336     31.3008 |               26 | 1.9956 / 0.0145 / 3.3495e-04
+  1000  (a) |    22.0533       72      206    104.5890    220.0622 |                  | 22.0467 / 0.0066 / <1e-15
+  1000  (b) |    22.2119       72      225    107.3231    271.0594 |              224 | 22.1554 / 0.0558 / 6.2113e-04
+ 10000  (a) |   223.4564      786     2141   1063.2612   2187.0190 |                  | 223.4130 / 0.0435 / <1e-15
+ 10000  (b) |   225.0947      725     2290   1087.9313   2763.4154 |             2253 | 224.4488 / 0.6382 / 0.0077
+  '<1e-15': every grid node's conditional loss lies below the attachment point to the 1e-20 Bernstein bound.
+  (b) E[L] equals sum lambda_k p0_k to rel. 6.7e-16 (largest K).
+
+Table S2. Single-thread wall-clock vs the papers' quantum resources at the same K
+     K |   t(a) s   t(b) s |     Egger qb  Egger qb log |  Tang qb |   Dri qb Dri brk | E A-calls m10 E A-calls 1e-6   T Q-calls   D samples
+    10 |     0.00     0.03 |           36           126 |       23 |       25   2^10 |   8.188e+03   2.097e+06   4.712e+03   2.000e+05
+   100 |     0.00     0.15 |          130          1120 |      121 |      205  2^100 |   1.638e+04   4.194e+06   4.712e+03   4.000e+05
+  1000 |     0.12     1.83 |         1033         11023 |     1027 |     2005 2^1000 |   2.252e+04   5.767e+06   4.712e+03   5.500e+05
+ 10000 |     3.06    59.43 |        10036        110026 |    10033 |    20005 2^10000 |   2.866e+04   7.340e+06   4.712e+03   7.000e+05
+  Egger qb    = n_Z+K+n_S+1+m+1 with n_Z=10, m=10 (their Sec.V); 'log' adds the n_Z(K-1) Z-copies of App.C
+               needed for their O(log K)-depth loading (adder/comparator ancillas not counted).
+  Tang qb     = n_z+K+(2n_s-1)+comparator+objective (n_z=4) - our count from their operator description.
+  Dri qb      = R n_z + 2K + 1 (R=2, n_z=2; their O(2K) width, =9 at K=2); 'brk' = number of loss values
+               (breakpoints) the LinearAmplitudeFunction must encode without the sum register: O(2^K) gates.
+  E A-calls   = n_S (2^(m+1)-1): Egger's own count for VaR (bisection over n_S bits), m=10 (paper's setting);
+               '1e-6' uses their Eq.(6) at alpha=99.9% to reach additive CDF error 1e-6 -> m=18.
+  T Q-calls   = standard pi/eps per tranche, eps=0.002 (their IQAE setting), x3 tranches; Tang give no query
+               counts.  The tranche-loss error is eps*2N/(pi c), i.e. it grows linearly with tranche notional N.
+  D samples   = their ~50,000 quantum samples per CDF evaluation (eps=0.002, 99%) x n_S bisection steps
+               (lattice losses; for real-valued LGDs up to K steps).
+  None of these counts includes the circuit depth per oracle call, which grows with K (Egger: depth O(n_Z K)
+  or O(log K) with the ancilla copies; Dri: O(2^K)).
+
+Table S3. Dri multi-factor model, heterogeneous unit-norm loadings alpha_k (seeded), R factors.
+  (a) circuit grid: n_z=2 qubits per factor, z_max=2 -> 4^R nodes, exact p(z) at nodes;
+  (b) continuous: tensor-product Gauss-Hermite with 6 nodes per factor (6^R nodes, weights<1e-16 pruned).
+  Each cell: E[L] / VaR99.9 / ES99.9 and wall-clock; cells predicted to exceed the budget are skipped.
+  Caveat: fixed tensor GH is accurate for small K only; at large K the step problem above applies per
+  factor direction, so (b) values there are indicative (timing is the point).
+  measured cost rate ~7.8 ns per (name x loss-unit x node) cell update
+     K   R   nodes | (a) grid 4^R: E[L] / VaR99.9 / ES99.9 [s] | (b) GH 6^R: E[L] / VaR99.9 / ES99.9 [s] 
+    10   2   16/36 | 0.1490 / 4 / 4.1449 [0.00]               | 0.1514 / 4 / 4.1798 [0.00]              
+    10   3  64/216 | 0.1492 / 4 / 4.1679 [0.00]               | 0.1514 / 4 / 4.1994 [0.00]              
+    10   4 256/1296 | 0.1492 / 4 / 4.1532 [0.00]               | 0.1514 / 4 / 4.1799 [0.01]              
+    10   5 1024/7776 | 0.1493 / 4 / 4.1638 [0.01]               | 0.1514 / 4 / 4.1888 [0.08]              
+    10   6 4096/46656 | 0.1493 / 4 / 4.1496 [0.05]               | 0.1514 / 4 / 4.1705 [0.41]              
+    10   7 16384/279936 | 0.1493 / 4 / 4.1471 [0.20]               | skipped (pred. 2e-01 s)                 
+    10   8 65536/1679616 | 0.1493 / 4 / 4.1521 [0.81]               | skipped (pred. 9e-01 s)                 
+   100   2   16/36 | 2.1579 / 20 / 22.6833 [0.01]             | 2.2010 / 22 / 26.6744 [0.00]            
+   100   3  64/216 | 2.1588 / 19 / 22.3808 [0.00]             | 2.2010 / 21 / 25.0893 [0.01]            
+   100   4 256/1296 | 2.1598 / 20 / 22.9514 [0.01]             | 2.2010 / 21 / 25.0778 [0.05]            
+   100   5 1024/7776 | 2.1604 / 20 / 23.0273 [0.06]             | 2.2010 / 21 / 24.8944 [0.43]            
+   100   6 4096/46656 | 2.1608 / 20 / 23.2566 [0.30]             | 2.2010 / 21 / 24.9506 [3.20]            
+   100   7 16384/279936 | 2.1611 / 20 / 23.1105 [1.63]             | skipped (pred. 8e+00 s)                 
+   100   8 65536/1679616 | 2.1614 / 20 / 23.2045 [4.56]             | skipped (pred. 5e+01 s)                 
+  1000   2   16/36 | 22.5616 / 175 / 183.8062 [0.17]          | 23.0037 / 184 / 235.7286 [0.23]         
+  1000   3  64/216 | 22.5724 / 161 / 190.9651 [0.18]          | 23.0037 / 200 / 230.8925 [0.41]         
+  1000   4 256/1296 | 22.5809 / 164 / 201.5012 [0.39]          | 23.0037 / 196 / 226.1180 [1.68]         
+  1000   5 1024/7776 | 22.5857 / 167 / 203.7687 [1.67]          | 23.0037 / 191 / 223.0539 [13.09]        
+  1000   6 4096/46656 | 22.5890 / 167 / 201.1409 [4.76]          | skipped (pred. 4e+01 s)                 
+  1000   7 16384/279936 | skipped (pred. 1e+01 s)                  | skipped (pred. 2e+02 s)                 
+  1000     stops here (both quadratures predicted > 12 s per cell)
+ 10000   2   16/36 | 218.8619 / 1634 / 1659.9052 [2.31]       | 223.2674 / 1746 / 2254.5576 [6.00]      
+ 10000   3  64/216 | 218.9805 / 1475 / 1794.9417 [4.62]       | 223.2672 / 2029 / 2274.7563 [17.91]     
+ 10000   4 256/1296 | skipped (pred. 1e+01 s)                  | skipped (pred. 7e+01 s)                 
+ 10000     stops here (both quadratures predicted > 12 s per cell)
+
+Total wall-clock: 249.6 s
+wrote ./dequantise_qae.txt

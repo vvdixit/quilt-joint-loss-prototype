@@ -1,0 +1,1 @@
+735 districts; 285 flood events 1985-2021 (36 years); districts per event: median 24, 10% 5, 90% 97, max 324; events with <= 3 districts: 8%, with 0: 5

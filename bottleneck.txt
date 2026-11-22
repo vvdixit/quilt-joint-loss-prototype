@@ -1,0 +1,14 @@
+
+Budget N=16,384 paths, 30 repeats — relative RMSE vs exact (lower = better)
+method                      E[L] (USD)         P(both pay)            P(L>80m)   E[(L-80m)+] (USD)   P(both exhausted)
+monte_carlo                       1.5%                4.8%                5.4%                6.1%               97.5%
+sobol                             0.3%                1.9%                4.8%                4.3%              147.7%
+stratified                        0.5%                2.1%                3.1%                5.1%               70.2%
+importance                        0.8%                2.6%                2.5%                2.5%               26.5%
+
+Budget N=131,072 paths, 30 repeats — relative RMSE vs exact (lower = better)
+method                      E[L] (USD)         P(both pay)            P(L>80m)   E[(L-80m)+] (USD)   P(both exhausted)
+monte_carlo                       0.6%                1.3%                2.0%                2.6%               49.7%
+sobol                             0.0%                0.4%                0.8%                0.9%               34.6%
+stratified                        0.2%                0.5%                1.1%                1.7%               26.0%
+importance                        0.3%                0.7%                0.8%                0.8%                7.3%

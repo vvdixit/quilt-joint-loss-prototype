@@ -1,0 +1,16 @@
+1. validation: one-pass gradients vs central finite differences of exact passes (marginals fixed), 4 random pools
+   coast strong 10 (chain): max relative difference over sampled shocks 1.0e-09
+   coast weak 30 (chain): max relative difference over sampled shocks 9.7e-09
+   grid strong 4x4 (tree count): max relative difference over sampled shocks 7.2e-10
+   india weak 36 (tree count): max relative difference over sampled shocks 1.1e-08
+
+2. every shock's TVaR elasticity (mu_e dTVaR/dmu_e / TVaR, marginals fixed): one exact pass vs finite differences vs likelihood ratio
+   coast strong 100: 197 shocks; gradient pass 0.73 s (plain pass 0.44 s; finite differences ~172 s); TVaR 1927.5m; elasticities median 0.0003, sum 0.094, top three 0.0024, 0.0023, 0.0023 (shocks (43, 44, 45), (44, 45, 46), (58, 59, 60)) | likelihood ratio, 2e5 draws: 2.27 s, rel. RMSE median 2.15 -> 10% on the median shock in ~1051 s
+   coast strong 300: 597 shocks; gradient pass 6.24 s (plain pass 4.23 s; finite differences ~5056 s); TVaR 3875.3m; elasticities median 0.0001, sum 0.072, top three 0.0013, 0.0009, 0.0007 (shocks (247, 248, 249), (248, 249, 250), (248, 249)) | likelihood ratio, 2e5 draws: 7.64 s, rel. RMSE median 5.08 -> 10% on the median shock in ~19693 s
+   india strong 36: 67 shocks; gradient pass 0.75 s (plain pass 0.31 s; finite differences ~42 s); TVaR 743.9m; elasticities median 0.0005, sum 0.055, top three 0.0045, 0.0043, 0.0042 (shocks (11, 13), (0, 17), (15, 35)) | likelihood ratio, 2e5 draws: 1.20 s, rel. RMSE median 1.49 -> 10% on the median shock in ~267 s
+   grid strong 6x6: 60 shocks; gradient pass 6.84 s (plain pass 6.18 s; finite differences ~741 s); TVaR 767.6m; elasticities median 0.0009, sum 0.080, top three 0.0098, 0.0043, 0.0036 (shocks (34, 35), (18, 24), (12, 13)) | likelihood ratio, 2e5 draws: 0.85 s, rel. RMSE median 1.15 -> 10% on the median shock in ~113 s
+
+3. the allocation Jacobian dA_i/dmu_e (every region x every shock, marginals fixed) by central differences of exact passes
+   coast strong 30: 30 x 57 Jacobian in 9.7 s (114 exact passes; VaR moved in 0 of them); elasticity of a region's allocation to the shocks that hit it: median +0.345, to all other shocks: median -0.165; largest single |elasticity| 0.292; TVaR elasticity to all shock rates together +0.125
+   coast strong 100: 100 x 197 Jacobian in 216.9 s (394 exact passes; VaR moved in 0 of them); elasticity of a region's allocation to the shocks that hit it: median +0.252, to all other shocks: median -0.118; largest single |elasticity| 0.252; TVaR elasticity to all shock rates together +0.094
+   india strong 36: 36 x 67 Jacobian in 32.2 s (134 exact passes; VaR moved in 0 of them); elasticity of a region's allocation to the shocks that hit it: median +0.162, to all other shocks: median -0.071; largest single |elasticity| 0.165; TVaR elasticity to all shock rates together +0.055

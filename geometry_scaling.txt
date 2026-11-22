@@ -1,0 +1,28 @@
+check: elimination vs Paper 1's exact MPS for the chain (window 3, mu = C_PAIR/3)
+  n=  10: max |elimination - MPS| over the exhaustion-count distribution = 1.1e-16
+  n=  30: max |elimination - MPS| over the exhaustion-count distribution = 1.7e-16
+  n= 100: max |elimination - MPS| over the exhaustion-count distribution = 4.4e-16
+
+geometry     n  largest factor width (bits)  time (s)  P(>=3 exhausted)
+   chain    10        1.25e+02          7.0      0.00         5.170e-03
+   chain    30        1.25e+02          7.0      0.01         8.313e-02
+   chain   100        1.25e+02          7.0      0.02         6.545e-01
+   chain   300        1.25e+02          7.0      0.06         9.974e-01
+   chain  1000        1.25e+02          7.0      0.21         1.000e+00
+    grid     4        5.00e+00          2.3      0.00         3.623e-04
+    grid     9        6.25e+02          9.3      0.00         3.862e-03
+    grid    16        6.25e+02          9.3      0.01         1.784e-02
+    grid    25        1.56e+04         13.9      0.02         5.461e-02
+    grid    36        3.91e+05         18.6      0.29         1.240e-01
+    grid    49        3.91e+07         25.2   (beyond 2e+07 entries: not run)
+    grid    64        9.77e+08         29.9   (beyond 2e+07 entries: not run)
+  random     6        3.12e+03         11.6      0.01         1.496e-03
+  random     8        7.81e+04         16.3      0.02         3.084e-03
+  random    10        7.81e+04         16.3      0.03         5.463e-03
+  random    12        3.91e+05         18.6      0.22         8.751e-03
+  random    14        1.95e+06         20.9      0.53         1.294e-02
+  random    16        1.95e+08         27.5   (beyond 2e+07 entries: not run)
+  random    18        1.95e+08         27.5   (beyond 2e+07 entries: not run)
+  random    20        9.77e+08         29.9   (beyond 2e+07 entries: not run)
+  random    24        9.77e+08         29.9   (beyond 2e+07 entries: not run)
+  random    28        2.44e+10         34.5   (beyond 2e+07 entries: not run)

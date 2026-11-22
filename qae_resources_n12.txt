@@ -1,0 +1,26 @@
+fits on n = 6..12: ln a = -0.05 -2.701 n;  ln relvar_IS = -0.06 +0.638 n (x1.89 per country);  us/path = -12.3 +4.83 n
+  n         a    relvar |  IS 1 core IS 1000 cores | QAE plain 1e8 | QAE+IS 1e5 QAE+IS 1e6 QAE+IS 1e8
+  6   8.7e-08   4.3e+01 |    71.7 ms       71.7 us |        50.5 s |   1.65 min     9.88 s    98.8 ms
+  8   3.9e-10   1.5e+02 |     405 ms        405 us |      21.2 min |   5.24 min     31.4 s     314 ms
+ 10   1.8e-12   5.5e+02 |     1.98 s       1.98 ms |        7.75 h |   14.5 min   1.45 min     871 ms
+ 12   8.0e-15   2.0e+03 |        9 s          9 ms |        6.98 d |   39.8 min   3.98 min     2.39 s
+ 14   3.6e-17   7.1e+03 |     39.1 s       39.1 ms |         143 d |     1.73 h   10.4 min     6.23 s  (extrapolated)
+ 16   1.6e-19   2.5e+04 |   2.74 min        164 ms |       7.54 yr |     4.22 h   25.3 min     15.2 s  (extrapolated)
+ 20   3.3e-24   3.2e+05 |   45.5 min        2.73 s |   2.68e+03 yr |     1.01 d     2.41 h   1.45 min  (extrapolated)
+ 25   4.5e-30   7.8e+06 |     23.6 h      1.42 min |   3.75e+06 yr |      8.1 d     19.4 h   11.7 min  (extrapolated)
+ 30   6.1e-36   1.9e+08 |     29.2 d        42 min |   4.87e+09 yr |     60.3 d     6.03 d     1.45 h  (extrapolated)
+ 35   8.3e-42   4.6e+09 |    2.29 yr        20.1 h |   5.98e+12 yr |    1.17 yr     42.6 d     10.2 h  (extrapolated)
+ 40   1.1e-47   1.1e+11 |    64.1 yr        23.4 d |   7.04e+15 yr |    7.88 yr      288 d     2.88 d  (extrapolated)
+ 50   2.1e-59   6.6e+13 | 4.77e+04 yr       47.7 yr |    8.9e+21 yr |     329 yr    32.9 yr      120 d  (extrapolated)
+ 60   3.9e-71   3.9e+16 | 3.39e+07 yr   3.39e+04 yr |   1.03e+28 yr | 1.26e+04 yr 1.26e+03 yr    12.6 yr  (extrapolated)
+ 70   7.1e-83   2.3e+19 | 2.34e+10 yr   2.34e+07 yr |   1.12e+34 yr | 4.51e+05 yr 4.51e+04 yr     451 yr  (extrapolated)
+ 80   1.3e-94   1.3e+22 | 1.58e+13 yr   1.58e+10 yr |   1.16e+40 yr | 1.54e+07 yr 1.54e+06 yr 1.54e+04 yr  (extrapolated)
+
+first n at which QAE on the importance-sampling estimator is faster than classical importance sampling:
+  1e+05 logical T/s vs    1 classical cores: n = 35 (both take ~2.29 yr)
+  1e+05 logical T/s vs 1000 classical cores: n = 60 (both take ~3.39e+04 yr)
+  1e+06 logical T/s vs    1 classical cores: n = 25 (both take ~23.6 h)
+  1e+06 logical T/s vs 1000 classical cores: n = 50 (both take ~47.7 yr)
+  1e+08 logical T/s vs    1 classical cores: n = 8 (both take ~405 ms)
+  1e+08 logical T/s vs 1000 classical cores: n = 35 (both take ~20.1 h)
+plain QAE (no importance sampling) is never faster: its query count grows as a^(-1/2), faster than relvar_IS.

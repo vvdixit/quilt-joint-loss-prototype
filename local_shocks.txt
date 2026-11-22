@@ -1,0 +1,17 @@
+validation n=4: max |MPS - dense| over exhausted-count distribution = 5.9e-17
+validation n=6: max |MPS - dense| over exhausted-count distribution = 5.6e-16
+validation n=7: max |MPS - dense| over exhausted-count distribution = 1.3e-16
+
+window width w=3, mu = C_PAIR/3, exact construction (no truncation)
+    n exact chi  bound chi@1e-15 build (s)  P(all exh.)   P(>=half)  P(>=3 exh.)  cond. configs
+   10        25     25        15      0.00    4.324e-13   3.140e-05    5.170e-03            5^8
+   30        25     25        15      0.04    3.428e-37   5.760e-13    8.313e-02           5^28
+  100        25     25        15      0.11   1.542e-121   1.631e-39    6.545e-01           5^98
+  300        25     25        15      0.61    0.000e+00  7.198e-115    9.974e-01          5^298
+ 1000        25     25        15      4.22    0.000e+00   0.000e+00    1.000e+00          5^998
+
+wider windows, n = 100:
+  w=2: exact chi=5 (bound 5), 0.02 s, P(>=3 exh.)=6.573e-01
+  w=3: exact chi=25 (bound 25), 0.12 s, P(>=3 exh.)=6.545e-01
+  w=4: exact chi=125 (bound 125), 0.73 s, P(>=3 exh.)=6.517e-01
+  w=5: exact chi=625 (bound 625), 11.51 s, P(>=3 exh.)=6.491e-01

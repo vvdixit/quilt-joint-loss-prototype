@@ -1,0 +1,3 @@
+random networks, RCM order, beta = 10; cap 1500
+  n=  8 seed=1 chi=118 chi_steps=135 time=43.8s P(>=n/2)=5.676e-02 P(all)=2.523e-04
+  n=  8 seed=2 chi=190 chi_steps=190 time=127.6s P(>=n/2)=6.035e-02 P(all)=3.192e-04

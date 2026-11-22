@@ -1,0 +1,6 @@
+physical error 0.001, threshold 0.01, failure budget 0.01, routing x2, no T factories
+case                               logical   T total   d   physical
+ADB bond, P(both pay)                   49  4.48e+07  23   1.04e+05
+ADB bond, P(both exhausted)             49  2.18e+09  27   1.43e+05
+Central Asia, P(>=2 exhausted)         373  2.54e+09  29   1.25e+06
+India 36, P(>=10 exhausted)            331  4.03e+09  29   1.11e+06

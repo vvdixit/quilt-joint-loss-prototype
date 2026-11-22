@@ -1,0 +1,43 @@
+R = 500 repeats each; RMSE % [95% bootstrap]; verdict vs best sampler from non-overlapping intervals
+
+=== A. All 25 benchmark cells at 16,384 queries ===
+  adb-base           16384 E[L] (USD)          | IQAE    0.4% [  0.4,  0.4] LOSS (median queries 14144, k max 88) | MLAE-64    0.5% LOSS | best sobol         0.2% [  0.2,  0.2]
+  adb-base           16384 P(both pay)         | IQAE    0.9% [  0.4,  1.4] WIN  (median queries 11392, k max 91) | MLAE-64    0.6% WIN  | best sobol         1.7% [  1.6,  1.8]
+  adb-base           16384 P(L>80m)            | IQAE    2.8% [  0.9,  4.7] tie  (median queries 12544, k max 92) | MLAE-64    1.1% WIN  | best importance    2.6% [  2.5,  2.8]
+  adb-base           16384 E[(L-80m)+] (USD)   | IQAE    1.6% [  1.5,  1.7] WIN  (median queries 13120, k max 99) | MLAE-64    2.0% WIN  | best importance    2.9% [  2.8,  3.1]
+  adb-base           16384 P(both exhausted)   | IQAE   15.5% [ 14.5, 16.4] WIN  (median queries 14400, k max 91) | MLAE-64   19.9% WIN  | best importance   26.9% [ 25.0, 28.8]
+  adb-independent    16384 E[L] (USD)          | IQAE    0.5% [  0.4,  0.8] LOSS (median queries 14272, k max 87) | MLAE-64    0.5% LOSS | best sobol         0.2% [  0.2,  0.2]
+  adb-independent    16384 P(both pay)         | IQAE    0.6% [  0.6,  0.7] WIN  (median queries 13696, k max 96) | MLAE-64    0.7% WIN  | best importance    2.4% [  2.3,  2.6]
+  adb-independent    16384 P(L>80m)            | IQAE    1.1% [  1.0,  1.2] WIN  (median queries 15488, k max 89) | MLAE-64    3.1% tie  | best importance    2.7% [  2.5,  2.9]
+  adb-independent    16384 E[(L-80m)+] (USD)   | IQAE    2.6% [  2.0,  3.4] tie  (median queries 13952, k max 93) | MLAE-64    6.4% LOSS | best importance    3.0% [  2.8,  3.1]
+  adb-independent    16384 P(both exhausted)   | IQAE   71.6% [ 66.7, 76.5] LOSS (median queries 12800, k max 30) | MLAE-64   60.4% LOSS | best importance   47.6% [ 43.4, 52.4]
+  adb-common-shock   16384 E[L] (USD)          | IQAE    0.5% [  0.3,  0.7] LOSS (median queries 14080, k max 89) | MLAE-64    0.5% LOSS | best sobol         0.2% [  0.2,  0.2]
+  adb-common-shock   16384 P(both pay)         | IQAE    0.5% [  0.4,  0.6] WIN  (median queries 12032, k max 95) | MLAE-64    0.5% WIN  | best sobol         1.5% [  1.4,  1.6]
+  adb-common-shock   16384 P(L>80m)            | IQAE    0.9% [  0.8,  1.0] WIN  (median queries 14784, k max 89) | MLAE-64    0.9% WIN  | best importance    2.4% [  2.2,  2.6]
+  adb-common-shock   16384 E[(L-80m)+] (USD)   | IQAE    1.7% [  1.5,  1.9] WIN  (median queries 11648, k max 85) | MLAE-64    1.8% WIN  | best importance    2.6% [  2.4,  2.8]
+  adb-common-shock   16384 P(both exhausted)   | IQAE   13.9% [ 12.6, 15.2] WIN  (median queries 14144, k max 91) | MLAE-64   18.3% WIN  | best importance   25.2% [ 23.7, 26.7]
+  adb-rain-stress    16384 E[L] (USD)          | IQAE    0.5% [  0.3,  0.7] LOSS (median queries 14080, k max 89) | MLAE-64    0.7% LOSS | best sobol         0.2% [  0.2,  0.2]
+  adb-rain-stress    16384 P(both pay)         | IQAE    0.4% [  0.3,  0.6] WIN  (median queries 14080, k max 98) | MLAE-64    0.5% WIN  | best sobol         1.3% [  1.2,  1.4]
+  adb-rain-stress    16384 P(L>80m)            | IQAE    0.9% [  0.9,  1.0] WIN  (median queries 13632, k max 91) | MLAE-64    1.0% WIN  | best importance    2.6% [  2.4,  2.8]
+  adb-rain-stress    16384 E[(L-80m)+] (USD)   | IQAE    1.6% [  1.5,  1.7] WIN  (median queries 12416, k max 85) | MLAE-64    2.0% WIN  | best importance    2.9% [  2.7,  3.0]
+  adb-rain-stress    16384 P(both exhausted)   | IQAE   12.2% [ 11.4, 13.1] WIN  (median queries 12864, k max 96) | MLAE-64   14.4% WIN  | best importance   18.8% [ 17.5, 20.1]
+  adb-rain-cover     16384 E[L] (USD)          | IQAE    0.4% [  0.4,  0.4] LOSS (median queries 14080, k max 88) | MLAE-64    0.5% LOSS | best sobol         0.2% [  0.2,  0.2]
+  adb-rain-cover     16384 P(both pay)         | IQAE    0.5% [  0.4,  0.5] WIN  (median queries 11456, k max 87) | MLAE-64    0.6% WIN  | best sobol         1.7% [  1.6,  1.8]
+  adb-rain-cover     16384 P(L>80m)            | IQAE    3.6% [  1.1,  6.0] tie  (median queries 15360, k max 88) | MLAE-64    1.4% WIN  | best importance    3.3% [  3.1,  3.5]
+  adb-rain-cover     16384 E[(L-80m)+] (USD)   | IQAE    2.9% [  2.3,  3.6] tie  (median queries 13760, k max 93) | MLAE-64    7.5% LOSS | best importance    3.4% [  3.2,  3.6]
+  adb-rain-cover     16384 P(both exhausted)   | IQAE   16.1% [ 15.1, 17.1] WIN  (median queries 14528, k max 92) | MLAE-64   21.1% WIN  | best importance   25.9% [ 24.0, 27.9]
+  tally: {'IQAE': {'WIN ': 15, 'tie ': 4, 'LOSS': 6}, 'MLAE': {'WIN ': 16, 'tie ': 1, 'LOSS': 8}}
+
+=== B. Base scenario, three budgets ===
+  adb-base            4096 E[L] (USD)          | IQAE    1.5% [  1.4,  1.6] LOSS (median queries 2752, k max 22) | MLAE-64    1.8% LOSS | best sobol         0.7% [  0.6,  0.7]
+  adb-base            4096 P(both pay)         | IQAE    1.7% [  1.5,  2.1] WIN  (median queries 3264, k max 21) | MLAE-64    2.2% WIN  | best stratified    3.7% [  3.5,  4.0]
+  adb-base            4096 P(L>80m)            | IQAE    3.9% [  3.6,  4.1] WIN  (median queries 3584, k max 21) | MLAE-64    4.3% WIN  | best importance    5.2% [  4.9,  5.5]
+  adb-base            4096 E[(L-80m)+] (USD)   | IQAE    5.9% [  5.5,  6.3] tie  (median queries 3456, k max 23) | MLAE-64    7.7% LOSS | best importance    6.0% [  5.6,  6.4]
+  adb-base            4096 P(both exhausted)   | IQAE  122.8% [115.0,130.7] LOSS (median queries 3584, k max 23) | MLAE-64   81.3% LOSS | best importance   51.8% [ 45.9, 58.4]
+  adb-base           65536 E[L] (USD)          | IQAE    0.6% [  0.1,  1.0] LOSS (median queries 56000, k max 363) | MLAE-64    0.1% LOSS | best sobol         0.1% [  0.1,  0.1]
+  adb-base           65536 P(both pay)         | IQAE    0.4% [  0.1,  0.6] tie  (median queries 48896, k max 372) | MLAE-64    0.1% WIN  | best sobol         0.6% [  0.6,  0.6]
+  adb-base           65536 P(L>80m)            | IQAE    1.2% [  0.3,  2.0] tie  (median queries 60224, k max 360) | MLAE-64    0.2% WIN  | best importance    1.3% [  1.2,  1.4]
+  adb-base           65536 E[(L-80m)+] (USD)   | IQAE    0.4% [  0.4,  0.5] WIN  (median queries 47168, k max 378) | MLAE-64    0.7% WIN  | best importance    1.5% [  1.4,  1.6]
+  adb-base           65536 P(both exhausted)   | IQAE    4.3% [  4.0,  4.5] WIN  (median queries 46080, k max 396) | MLAE-64    8.8% WIN  | best importance   13.8% [ 12.9, 14.7]
+  tally: {'IQAE': {'WIN ': 4, 'tie ': 3, 'LOSS': 3}, 'MLAE': {'WIN ': 6, 'tie ': 0, 'LOSS': 4}}
+

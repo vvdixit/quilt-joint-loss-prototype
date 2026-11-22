@@ -1,0 +1,9 @@
+stochastic catalogue: 50000 years, 2,738,329 events (rate 54.8/yr, b = 1.19, M_max 8.5); 352,276 with M >= t1
+event-loss table: 0.081 paying events/yr, 224 distinct vectors (158 multi-unit, rate 0.0074/yr), 83 footprints, largest footprint 6 units; units ever paying 32
+saved india_elt.npz (41 s)
+stochastic catalogue: 50000 years, 2,738,329 events (rate 54.8/yr, b = 1.19, M_max 8.5); 89,765 with M >= t1
+event-loss table: 0.020 paying events/yr, 106 distinct vectors (52 multi-unit, rate 0.0018/yr), 48 footprints, largest footprint 5 units; units ever paying 26
+saved india_elt.npz (15 s)
+india_elt_t5.75.npz: t1 5.75; 224 vectors, paying events 0.081/yr, largest footprint 6, wide (>=3) rate 0.0018/yr; width full 30.2 bits, local part 11.6
+india_elt_t6.25.npz: t1 6.25; 106 vectors, paying events 0.020/yr, largest footprint 5, wide (>=3) rate 0.0003/yr; width full 13.9 bits, local part 11.6
+india_elt.npz: t1 5.25; 493 vectors, paying events 0.321/yr, largest footprint 10, wide (>=3) rate 0.0094/yr; width full 58.0 bits, local part 11.6

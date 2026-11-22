@@ -1,0 +1,4 @@
+sigma=1.0 m=6 Q^m=4096 chi=703 time=1307.3s P(>=half)=6.139e-10
+sigma=1.5 m=4 Q^m=256 chi=237 time=3.3s P(>=half)=6.355e-10
+sigma=1.5 m=5 Q^m=1024 chi=451 time=76.2s P(>=half)=8.980e-11
+sigma=1.0 m=7 Q^m=16384 chi=768 time=5441.7s P(>=half)=1.864e-10

@@ -1,0 +1,6 @@
+E[L]                 paths for 1%:  1.05e+04  time    0.00 s
+P(both pay)          paths for 1%:  1.11e+05  time    0.03 s
+P(L>80m)             paths for 1%:  1.11e+05  time    0.03 s
+E[(L-80m)+]          paths for 1%:  1.47e+05  time    0.05 s
+P(both exhausted)    paths for 1%:  1.25e+07  time    3.83 s
+time per path 0.307 us; all five targets to 1% (one run of 1.25e+07 paths): 3.8 s

@@ -1,0 +1,37 @@
+random-network contagion, beta = 1, T = 3; relative RMSE %; quantum emulated at the exact amplitude, 500 repeats (IQAE), 500 (QME)
+
+  n target          a truth  |   budget |  crude MC    CE-IS |  plain QAE (IQAE)  QME on CE-IS | best classical / quantum
+  6 all     8.587e-08 exact  |    16384 |  2666.13%    5.41% |          2849.70%         5.29% | plain QAE  0.002x, QME  1.02x  (CE-IS relvar 48; 12 s)
+  6 all     8.587e-08 exact  |  1048576 |   333.27%    0.68% |           113.01%         0.09% | plain QAE  0.006x, QME  7.55x  (CE-IS relvar 48; 23 s)
+  6 half    2.108e-03 exact  |    16384 |    17.00%    2.22% |             2.22%         1.47% | plain QAE  1.001x, QME  1.51x  (CE-IS relvar 8.07; 8 s)
+  6 half    2.108e-03 exact  |  1048576 |     2.12%    0.28% |             0.06%         0.02% | plain QAE  4.646x, QME 12.68x  (CE-IS relvar 8.07; 16 s)
+  8 all     3.891e-10 exact  |    16384 | 39603.37%   10.45% |        630524.12%        11.74% | plain QAE  0.000x, QME  0.89x  (CE-IS relvar 179; 14 s)
+  8 all     3.891e-10 exact  |  1048576 |  4950.42%    1.31% |            82.14%         0.17% | plain QAE  0.016x, QME  7.49x  (CE-IS relvar 179; 20 s)
+  8 half    3.767e-04 exact  |    16384 |    40.25%    2.70% |             5.06%         1.88% | plain QAE  0.533x, QME  1.44x  (CE-IS relvar 11.9; 6 s)
+  8 half    3.767e-04 exact  |  1048576 |     5.03%    0.34% |             0.56%         0.03% | plain QAE  0.598x, QME 12.22x  (CE-IS relvar 11.9; 10 s)
+ 10 all     1.973e-12 IS     |    16384 | 556222.14%   28.63% |     124394883.83%        25.74% | plain QAE  0.000x, QME  1.11x  (CE-IS relvar 1.34e+03; 9 s)
+ 10 all     1.973e-12 IS     |  1048576 | 69527.77%    3.58% |         15710.06%         0.41% | plain QAE  0.000x, QME  8.67x  (CE-IS relvar 1.34e+03; 16 s)
+ 12 all     1.063e-14 IS     |    16384 | 7577608.48%   78.79% |   23087166980.50%        52.96% | plain QAE  0.000x, QME  1.49x  (CE-IS relvar 1.02e+04; 10 s)
+ 12 all     1.063e-14 IS     |  1048576 | 947201.06%    9.85% |       2921574.39%         0.89% | plain QAE  0.000x, QME 11.09x  (CE-IS relvar 1.02e+04; 17 s)
+
+plain QAE vs best classical: better in 2 of 12 (ratio 3.41e-09-4.65x)
+QME on CE-IS vs best classical: better in 11 of 12 (ratio 0.89-12.68x)
+
+likelihood-ratio oracle (construction estimate): per uniformised step a lookup of the step's log-ratio over n x 5 entries
+(country x event size or no event; ~5n Toffoli), a b-bit add (b Toffoli); at the end exp by a degree-6 polynomial and
+the piece comparisons (~6 b^2 + 4 b Toffoli); compute + uncompute x2; 4 T per Toffoli; b = 32
+  n  6: plain T per Grover step 5.31e+04; extra T per step for w 1.14e+05 (A and A^dagger) -> x3.15
+  n  8: plain T per Grover step 8.2e+04; extra T per step for w 1.21e+05 (A and A^dagger) -> x2.48
+  n 10: plain T per Grover step 1.12e+05; extra T per step for w 1.28e+05 (A and A^dagger) -> x2.14
+  n 12: plain T per Grover step 1.52e+05; extra T per step for w 1.37e+05 (A and A^dagger) -> x1.90
+
+wall-clock to 1% and 10% relative error, P(all exhausted): CE-IS on one core vs QME on CE-IS (queries Q = 2 C sigma Pi / delta,
+iterates Q / 2, T per iterate with the likelihood-ratio oracle) at 1e6 and 1e8 logical T gates per second; fault tolerance assumed
+  n  6 delta   1%: CE-IS   4.8e+05 paths      8.01 s | QME  9.61e+04 queries,  8.04e+03 s at 1e6 T/s,      80.4 s at 1e8 T/s
+  n  6 delta  10%: CE-IS   4.8e+03 paths    0.0801 s | QME  9.61e+03 queries,       804 s at 1e6 T/s,      8.04 s at 1e8 T/s
+  n  8 delta   1%: CE-IS  1.79e+06 paths      44.2 s | QME  1.94e+05 queries,  1.97e+04 s at 1e6 T/s,       197 s at 1e8 T/s
+  n  8 delta  10%: CE-IS  1.79e+04 paths     0.442 s | QME  1.94e+04 queries,  1.97e+03 s at 1e6 T/s,      19.7 s at 1e8 T/s
+  n 10 delta   1%: CE-IS  1.34e+07 paths       527 s | QME  4.64e+05 queries,  5.57e+04 s at 1e6 T/s,       557 s at 1e8 T/s
+  n 10 delta  10%: CE-IS  1.34e+05 paths      5.27 s | QME  4.64e+04 queries,  5.57e+03 s at 1e6 T/s,      55.7 s at 1e8 T/s
+  n 12 delta   1%: CE-IS  1.02e+08 paths  4.49e+03 s | QME  9.73e+05 queries,  1.41e+05 s at 1e6 T/s,  1.41e+03 s at 1e8 T/s
+  n 12 delta  10%: CE-IS  1.02e+06 paths      44.9 s | QME  9.73e+04 queries,  1.41e+04 s at 1e6 T/s,       141 s at 1e8 T/s

@@ -1,0 +1,44 @@
+R = 500; RMSE % [95% bootstrap]; verdict vs best of the brief's four samplers from non-overlapping intervals
+a = plain amplitude; a' = with exact W (quantum_is25); a'' = with the computable bound W' (this file)
+
+=== A. All 25 benchmark cells at 16,384 queries ===
+  adb-base           16384 E[L] (USD)          a 6.29e-02 | a' 4.55e-01 | a'' 2.10e-01 ( 3.34x a, lam 0.2) | IS-IQAE   0.42% [ 0.18, 0.67] tie  | IS-MLAE   0.23% [ 0.22, 0.25] tie  | best sobol        0.22% [ 0.20, 0.23]
+  adb-base           16384 P(both pay)         a 4.41e-02 | a' 5.57e-02 | a'' 4.41e-02 ( 1.00x a, lam 0.0) | IS-IQAE   0.49% [ 0.44, 0.56] WIN  | IS-MLAE   0.57% [ 0.54, 0.60] WIN  | best sobol        1.70% [ 1.59, 1.81]
+  adb-base           16384 P(L>80m)            a 1.20e-02 | a' 4.95e-02 | a'' 2.13e-02 ( 1.76x a, lam 0.2) | IS-IQAE   0.87% [ 0.58, 1.24] WIN  | IS-MLAE   1.60% [ 1.46, 1.74] WIN  | best importance   2.63% [ 2.49, 2.78]
+  adb-base           16384 E[(L-80m)+] (USD)   a 3.53e-03 | a' 2.55e-02 | a'' 1.96e-02 ( 5.55x a, lam 0.2) | IS-IQAE   1.42% [ 0.71, 2.22] WIN  | IS-MLAE   1.66% [ 1.20, 2.08] WIN  | best importance   2.94% [ 2.77, 3.11]
+  adb-base           16384 P(both exhausted)   a 3.16e-05 | a' 2.29e-04 | a'' 1.79e-04 ( 5.64x a, lam 0.2) | IS-IQAE   6.86% [ 6.46, 7.32] WIN  | IS-MLAE   9.06% [ 8.45, 9.66] WIN  | best importance  26.92% [25.03,28.87]
+  adb-independent    16384 E[L] (USD)          a 6.29e-02 | a' 4.55e-01 | a'' 2.10e-01 ( 3.34x a, lam 0.2) | IS-IQAE   0.19% [ 0.17, 0.20] WIN  | IS-MLAE   0.23% [ 0.22, 0.24] tie  | best sobol        0.22% [ 0.20, 0.23]
+  adb-independent    16384 P(both pay)         a 2.72e-02 | a' 3.43e-02 | a'' 2.72e-02 ( 1.00x a, lam 0.0) | IS-IQAE   0.54% [ 0.51, 0.57] WIN  | IS-MLAE   0.83% [ 0.71, 1.00] WIN  | best importance   2.42% [ 2.26, 2.57]
+  adb-independent    16384 P(L>80m)            a 7.19e-03 | a' 2.95e-02 | a'' 1.27e-02 ( 1.76x a, lam 0.2) | IS-IQAE   0.99% [ 0.93, 1.04] WIN  | IS-MLAE   1.08% [ 1.01, 1.15] WIN  | best importance   2.70% [ 2.54, 2.87]
+  adb-independent    16384 E[(L-80m)+] (USD)   a 2.14e-03 | a' 1.55e-02 | a'' 1.19e-02 ( 5.55x a, lam 0.2) | IS-IQAE   1.07% [ 0.95, 1.21] WIN  | IS-MLAE   1.07% [ 1.01, 1.14] WIN  | best importance   2.96% [ 2.77, 3.13]
+  adb-independent    16384 P(both exhausted)   a 3.92e-06 | a' 2.84e-05 | a'' 2.21e-05 ( 5.64x a, lam 0.2) | IS-IQAE  19.76% [18.49,21.02] WIN  | IS-MLAE  25.66% [24.07,27.18] WIN  | best importance  47.60% [43.44,52.52]
+  adb-common-shock   16384 E[L] (USD)          a 6.29e-02 | a' 4.55e-01 | a'' 2.10e-01 ( 3.34x a, lam 0.2) | IS-IQAE   1.90% [ 0.17, 3.29] tie  | IS-MLAE   0.23% [ 0.22, 0.25] tie  | best sobol        0.22% [ 0.21, 0.24]
+  adb-common-shock   16384 P(both pay)         a 5.05e-02 | a' 6.37e-02 | a'' 5.05e-02 ( 1.00x a, lam 0.0) | IS-IQAE   0.44% [ 0.41, 0.47] WIN  | IS-MLAE   0.51% [ 0.47, 0.53] WIN  | best sobol        1.52% [ 1.42, 1.62]
+  adb-common-shock   16384 P(L>80m)            a 1.61e-02 | a' 6.60e-02 | a'' 2.84e-02 ( 1.76x a, lam 0.2) | IS-IQAE   0.52% [ 0.48, 0.57] WIN  | IS-MLAE   0.56% [ 0.52, 0.59] WIN  | best importance   2.41% [ 2.24, 2.58]
+  adb-common-shock   16384 E[(L-80m)+] (USD)   a 4.81e-03 | a' 3.48e-02 | a'' 2.67e-02 ( 5.55x a, lam 0.2) | IS-IQAE   2.10% [ 0.61, 3.48] tie  | IS-MLAE   0.75% [ 0.70, 0.80] WIN  | best importance   2.60% [ 2.42, 2.78]
+  adb-common-shock   16384 P(both exhausted)   a 4.40e-05 | a' 3.18e-04 | a'' 2.48e-04 ( 5.64x a, lam 0.2) | IS-IQAE   5.43% [ 4.84, 6.09] WIN  | IS-MLAE   8.01% [ 7.54, 8.50] WIN  | best importance  25.15% [23.68,26.63]
+  adb-rain-stress    16384 E[L] (USD)          a 6.98e-02 | a' 4.55e-01 | a'' 2.33e-01 ( 3.34x a, lam 0.2) | IS-IQAE   0.89% [ 0.17, 1.52] tie  | IS-MLAE   0.26% [ 0.21, 0.31] tie  | best sobol        0.20% [ 0.19, 0.21]
+  adb-rain-stress    16384 P(both pay)         a 7.05e-02 | a' 8.35e-02 | a'' 7.05e-02 ( 1.00x a, lam 0.0) | IS-IQAE   0.46% [ 0.36, 0.57] WIN  | IS-MLAE   0.56% [ 0.46, 0.65] WIN  | best sobol        1.30% [ 1.22, 1.38]
+  adb-rain-stress    16384 P(L>80m)            a 1.32e-02 | a' 4.92e-02 | a'' 2.33e-02 ( 1.76x a, lam 0.2) | IS-IQAE   0.93% [ 0.63, 1.29] WIN  | IS-MLAE   0.75% [ 0.70, 0.80] WIN  | best importance   2.58% [ 2.41, 2.75]
+  adb-rain-stress    16384 E[(L-80m)+] (USD)   a 3.83e-03 | a' 2.50e-02 | a'' 2.12e-02 ( 5.55x a, lam 0.2) | IS-IQAE   0.67% [ 0.62, 0.71] WIN  | IS-MLAE   1.60% [ 1.48, 1.72] WIN  | best importance   2.87% [ 2.69, 3.05]
+  adb-rain-stress    16384 P(both exhausted)   a 6.92e-05 | a' 4.52e-04 | a'' 3.91e-04 ( 5.64x a, lam 0.2) | IS-IQAE   4.97% [ 4.61, 5.31] WIN  | IS-MLAE   5.94% [ 5.57, 6.36] WIN  | best importance  18.83% [17.54,20.17]
+  adb-rain-cover     16384 E[L] (USD)          a 6.23e-02 | a' 4.54e-01 | a'' 2.08e-01 ( 3.34x a, lam 0.2) | IS-IQAE   0.19% [ 0.18, 0.20] WIN  | IS-MLAE   0.23% [ 0.22, 0.25] tie  | best sobol        0.22% [ 0.21, 0.23]
+  adb-rain-cover     16384 P(both pay)         a 4.41e-02 | a' 7.27e-02 | a'' 4.41e-02 ( 1.00x a, lam 0.0) | IS-IQAE   0.47% [ 0.44, 0.52] WIN  | IS-MLAE   0.58% [ 0.54, 0.62] WIN  | best sobol        1.70% [ 1.59, 1.81]
+  adb-rain-cover     16384 P(L>80m)            a 7.00e-03 | a' 2.82e-02 | a'' 1.23e-02 ( 1.76x a, lam 0.2) | IS-IQAE   1.07% [ 1.00, 1.15] WIN  | IS-MLAE   1.11% [ 1.04, 1.18] WIN  | best importance   3.28% [ 3.05, 3.51]
+  adb-rain-cover     16384 E[(L-80m)+] (USD)   a 2.14e-03 | a' 1.56e-02 | a'' 1.18e-02 ( 5.55x a, lam 0.2) | IS-IQAE   1.70% [ 0.99, 2.55] WIN  | IS-MLAE   1.10% [ 1.03, 1.16] WIN  | best importance   3.40% [ 3.20, 3.62]
+  adb-rain-cover     16384 P(both exhausted)   a 3.16e-05 | a' 2.31e-04 | a'' 1.79e-04 ( 5.64x a, lam 0.2) | IS-IQAE   7.70% [ 6.55, 9.28] WIN  | IS-MLAE   8.90% [ 8.39, 9.42] WIN  | best importance  25.94% [23.98,28.03]
+  tally: {'IS-IQAE': {'WIN ': 21, 'tie ': 4, 'LOSS': 0}, 'IS-MLAE': {'WIN ': 20, 'tie ': 5, 'LOSS': 0}}
+
+=== B. Base scenario, other budgets ===
+  adb-base            4096 E[L] (USD)          a 6.29e-02 | a' 4.55e-01 | a'' 2.10e-01 ( 3.34x a, lam 0.2) | IS-IQAE   0.96% [ 0.90, 1.01] LOSS | IS-MLAE   0.91% [ 0.86, 0.97] LOSS | best sobol        0.69% [ 0.65, 0.74]
+  adb-base            4096 P(both pay)         a 4.41e-02 | a' 5.57e-02 | a'' 4.41e-02 ( 1.00x a, lam 0.0) | IS-IQAE   1.74% [ 1.61, 1.87] WIN  | IS-MLAE   2.22% [ 2.08, 2.37] WIN  | best stratified   3.74% [ 3.50, 3.99]
+  adb-base            4096 P(L>80m)            a 1.20e-02 | a' 4.95e-02 | a'' 2.13e-02 ( 1.76x a, lam 0.2) | IS-IQAE   3.02% [ 2.82, 3.20] WIN  | IS-MLAE   3.08% [ 2.89, 3.27] WIN  | best importance   5.20% [ 4.92, 5.50]
+  adb-base            4096 E[(L-80m)+] (USD)   a 3.53e-03 | a' 2.55e-02 | a'' 1.96e-02 ( 5.55x a, lam 0.2) | IS-IQAE   3.05% [ 2.85, 3.26] WIN  | IS-MLAE   3.26% [ 3.09, 3.43] WIN  | best importance   6.01% [ 5.63, 6.41]
+  adb-base            4096 P(both exhausted)   a 3.16e-05 | a' 2.29e-04 | a'' 1.79e-04 ( 5.64x a, lam 0.2) | IS-IQAE  24.59% [23.02,26.21] WIN  | IS-MLAE  33.97% [31.46,36.41] WIN  | best importance  51.82% [45.90,58.62]
+  adb-base           65536 E[L] (USD)          a 6.29e-02 | a' 4.55e-01 | a'' 2.10e-01 ( 3.34x a, lam 0.2) | IS-IQAE   1.44% [ 0.04, 2.49] tie  | IS-MLAE   0.09% [ 0.07, 0.10] LOSS | best sobol        0.06% [ 0.05, 0.06]
+  adb-base           65536 P(both pay)         a 4.41e-02 | a' 5.57e-02 | a'' 4.41e-02 ( 1.00x a, lam 0.0) | IS-IQAE   0.14% [ 0.11, 0.17] WIN  | IS-MLAE   0.14% [ 0.13, 0.15] WIN  | best sobol        0.59% [ 0.55, 0.63]
+  adb-base           65536 P(L>80m)            a 1.20e-02 | a' 4.95e-02 | a'' 2.13e-02 ( 1.76x a, lam 0.2) | IS-IQAE   0.55% [ 0.16, 0.92] WIN  | IS-MLAE   0.32% [ 0.30, 0.35] WIN  | best importance   1.32% [ 1.24, 1.40]
+  adb-base           65536 E[(L-80m)+] (USD)   a 3.53e-03 | a' 2.55e-02 | a'' 1.96e-02 ( 5.55x a, lam 0.2) | IS-IQAE   0.33% [ 0.17, 0.50] WIN  | IS-MLAE   0.34% [ 0.31, 0.36] WIN  | best importance   1.46% [ 1.36, 1.56]
+  adb-base           65536 P(both exhausted)   a 3.16e-05 | a' 2.29e-04 | a'' 1.79e-04 ( 5.64x a, lam 0.2) | IS-IQAE   1.89% [ 1.55, 2.30] WIN  | IS-MLAE   4.90% [ 3.61, 5.98] WIN  | best importance  13.82% [12.87,14.73]
+  tally: {'IS-IQAE': {'WIN ': 8, 'tie ': 1, 'LOSS': 1}, 'IS-MLAE': {'WIN ': 8, 'tie ': 0, 'LOSS': 2}}
+

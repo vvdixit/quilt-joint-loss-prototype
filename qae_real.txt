@@ -1,0 +1,35 @@
+Plain QAE against exact elimination and plain simulation, relative error 1%, three-year term; QAE times are T gates / logical T throughput, with no error-correction overhead beyond the T count
+
+ADB two-country bond (adb-base), the brief's five targets: exact elimination of every target below in 1.71 ms; plain simulation 0.13 us per term
+  target                                     a | qubits T/iterate  iterates | QAE 1e5 T/s   1e6 T/s   1e8 T/s | simulation terms      time
+  E[L]                                6.29e-02 |     49  2.94e+04  1.25e+03 |    6.14 min    36.9 s    369 ms |         4.60e+04   5.84 ms
+  P(both pay)                         4.41e-02 |     49  2.99e+04  1.50e+03 |    7.45 min    44.7 s    447 ms |         2.17e+05   27.5 ms
+  P(L > USD 80m)                      1.20e-02 |     49  3.15e+04  2.86e+03 |      15 min   1.5 min    902 ms |         8.20e+05    104 ms
+  E[(L - 80m)+]                       3.53e-03 |     49  3.31e+04  5.29e+03 |    29.1 min  2.91 min    1.75 s |         1.43e+06    182 ms
+  P(both exhausted)                   3.16e-05 |     49  3.90e+04  5.59e+04 |      6.06 h  36.3 min    21.8 s |         3.16e+08    40.1 s
+  plain QAE beats plain simulation on a single target only below a = 2e-10 at 1e+05 T/s, 2e-08 at 1e+06 T/s, 2e-04 at 1e+08 T/s
+  all of the above                             |                            |      7.02 h  42.1 min    25.3 s |     one run, all    40.1 s   (exact 1.71 ms)
+
+Central Asian event-set pool (six countries, exact event set), all allocations: exact elimination of every target below in 1.32 s; plain simulation 1.09 us per term
+  106 shock types, 281 incidences, width 18.6 bits; TVaR 138.2m, P(>=2 exhausted) 2.71e-04; simulation P(>=2 exhausted) 2.58e-04
+  target                                     a | qubits T/iterate  iterates | QAE 1e5 T/s   1e6 T/s   1e8 T/s | simulation terms      time
+  P(>= 2 exhausted)                   2.71e-04 |    373  1.33e+05  1.91e+04 |      7.07 h  42.4 min    25.4 s |         3.69e+07    40.3 s
+  VaR99.5 (bisection, 5 steps to 10%)  5.00e-03 |    373  1.19e+05  2.22e+03 |    44.2 min  4.42 min    2.65 s |         1.99e+04   21.7 ms
+  TVaR99.5 tail E[(L - VaR)+]         2.66e-04 |    373  1.33e+05  1.93e+04 |      7.12 h  42.7 min    25.6 s |         5.45e+06    5.94 s
+  allocation, country 1               2.67e-04 |    373  1.33e+05  1.92e+04 |      7.11 h  42.6 min    25.6 s |         1.95e+07    21.2 s
+  allocation, country 2               1.96e-03 |    373  1.28e+05  7.10e+03 |      2.52 h  15.1 min    9.08 s |         3.59e+06    3.91 s
+  allocation, country 3               2.55e-03 |    373  1.27e+05  6.22e+03 |       2.2 h  13.2 min    7.92 s |         2.79e+06    3.04 s
+  allocation, country 4               2.24e-03 |    373  1.28e+05  6.63e+03 |      2.35 h  14.1 min    8.46 s |         3.12e+06     3.4 s
+  allocation, country 5               2.20e-03 |    373  1.28e+05  6.70e+03 |      2.37 h  14.2 min    8.55 s |         3.22e+06    3.52 s
+  allocation, country 6               8.74e-04 |    373  1.30e+05  1.06e+04 |      3.84 h    23 min    13.8 s |         5.79e+06    6.31 s
+  plain QAE beats plain simulation on a single target only below a = 7e-10 at 1e+05 T/s, 7e-08 at 1e+06 T/s, 7e-04 at 1e+08 T/s
+  all of the above                             |                            |      1.47 d    3.53 h  2.12 min |     one run, all    40.3 s   (exact 1.32 s)
+
+India, 36 states, neighbourhood shocks, caps 4: counts of exhausted states: exact elimination of every target below in 8.67 s; plain simulation 2.13 us per term
+  34 shock types, 168 incidences, width 23.2 bits; simulation check P(>=3) 0.1520 (exact 0.1524), P(>=6) 1.05e-02 (exact 1.05e-02)
+  target                                     a | qubits T/iterate  iterates | QAE 1e5 T/s   1e6 T/s   1e8 T/s | simulation terms      time
+  P(>= 3 exhausted)                   1.52e-01 |    331  1.31e+05  8.05e+02 |    17.6 min  1.76 min    1.06 s |         5.56e+04    118 ms
+  P(>= 6 exhausted)                   1.05e-02 |    331  1.44e+05  3.07e+03 |      1.23 h  7.39 min    4.43 s |         9.43e+05    2.01 s
+  P(>= 10 exhausted)                  1.66e-04 |    331  1.65e+05  2.44e+04 |      11.2 h    1.12 h    40.2 s |         6.01e+07  2.14 min
+  plain QAE beats plain simulation on a single target only below a = 3e-09 at 1e+05 T/s, 3e-07 at 1e+06 T/s, 3e-03 at 1e+08 T/s
+  all of the above                             |                            |      12.7 h    1.27 h    45.7 s |     one run, all  2.14 min   (exact 8.67 s)

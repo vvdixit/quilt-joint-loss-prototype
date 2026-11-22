@@ -1,0 +1,35 @@
+validation: MPS uniformisation vs dense expm_multiply, max |diff| over exhausted-count distribution
+  nn   beta=   3 n=6: max|diff|=2.1e-13  P(all) dense 1.260640e-06 mps 1.260640e-06  chi=10
+  nn   beta=  30 n=6: max|diff|=4.0e-13  P(all) dense 3.158196e-02 mps 3.158196e-02  chi=18
+  all  beta=   3 n=6: max|diff|=5.7e-13  P(all) dense 4.911961e-06 mps 4.911961e-06  chi=20
+  all  beta=  30 n=6: max|diff|=1.2e-12  P(all) dense 1.322735e-01 mps 1.322735e-01  chi=39
+  rand beta=   3 n=6: max|diff|=4.4e-14  P(all) dense 4.676662e-06 mps 4.676662e-06  chi=57
+  rand beta=  30 n=6: max|diff|=4.5e-13  P(all) dense 1.167597e-01 mps 1.167597e-01  chi=105
+
+exact dense state, n=8: max cut rank (tau=1e-13) and P(>=3 exhausted)
+ beta   nn rank   nn P(>=3)  all rank  all P(>=3) rand rank rand P(>=3)
+    0         1   1.893e-03         1   1.893e-03         1   1.893e-03
+    1         8   4.045e-03        15   4.569e-03        83   4.542e-03
+    3        10   1.164e-02        24   1.555e-02       150   1.516e-02
+   10        14   8.193e-02        41   1.297e-01       300   1.182e-01
+   30        20   3.461e-01        51   4.332e-01       399   4.004e-01
+
+MPS (tau=1e-13): bond dimension of the term state, max over steps, MPO bond, time
+kind  beta    n   chi chi_steps  mpo    K     time  P(>=3 exh.)  E[#exh.]
+  nn     1    8     8        18    4   26     0.2s   4.0450e-03    0.3000
+  nn     1   16    11        19    4   36     0.7s   2.5221e-02    0.6044
+  nn     1   30    15        19    4   48     1.9s   1.0977e-01    1.1370
+  nn     1   50    20        20    4   64     4.5s   2.9653e-01    1.8980
+  nn     3    8    10        24    4   37     0.4s   1.1639e-02    0.3726
+  nn     3   16    14        24    4   53     1.6s   5.4525e-02    0.7615
+  nn     3   30    20        24    4   76     5.3s   1.8854e-01    1.4421
+  nn     3   50    21        23    4  105    12.5s   4.2762e-01    2.4144
+  nn    10    8    15        35    4   64     1.4s   8.1932e-02    0.7245
+  nn    10   16    28        35    4  100     8.4s   2.3955e-01    1.5363
+  nn    10   30    33        33    4  155    26.4s   5.1841e-01    2.9569
+  nn    10   50    35        35    4  226    60.5s   7.8863e-01    4.9864
+ all     1    8    15        15    4   27     0.3s   4.5694e-03    0.3042
+ all     1   16    14        14    4   36     0.7s   2.6189e-02    0.6082
+ all     1   30    13        13    4   49    30.7s   1.1090e-01    1.1403
+ all     3    8    24        24    4   39     0.1s   1.5548e-02    0.3896
+ all     3   16    20        20    4   55     0.9s   6.0750e-02    0.7792

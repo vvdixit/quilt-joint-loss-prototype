@@ -1,0 +1,5 @@
+joint exhaustion, base scenario, lam 0.3: W = 0.138324 (max-product), amplitude mu/W = 2.286881e-04, mu = 3.163305e-05
+all 10^6 paths: every factor in [0.0474, 1] (must lie in [0, 1]); max |product - f w / W| = 2.2e-16
+amplitude from the factorised circuit: 2.286881e-04 (relative difference 2.2e-13)
+reachable running states t_0..t_3: [1, 100, 100, 100]
+direct build: control patterns 20200 -> about 20200 single-qubit rotations and up to 2^14 x 2 + 2^7 x 2 = 33024 CX per application of A (uniformly controlled Ry on 7-qubit indices); rotations at 47 T each: ~9.49e+05 T, against ~3.4e4 T for the arithmetic route (qae_is_cost.txt)

@@ -1,0 +1,11 @@
+
+exact elimination (min-fill order) and compressed MPS (sites ordered by longitude - latitude, cutoff 1e-13)
+                         model |  width    time | P(>=3 exh.) P(>=6 exh.) | MPS bond MPS time  MPS P(>=3) rel. diff
+         pairs, binary payouts |   11.0    0.1s |   7.595e-01   2.255e-01 | 
+ neighbourhood, binary payouts |   10.0    0.2s |   6.865e-01   2.227e-01 | 
+ pairs+triples, binary payouts |   22.0    8.8s |   7.479e-01   2.303e-01 | 
+   independent, binary payouts |                |   7.839e-01   2.105e-01 |
+pairs, caps of 4 quarter steps |   25.5  (exact not run) |                         |     172    52.4s   1.445e-01          
+neighbourhood, caps of 4 quarter steps |   23.2  (exact not run) |                         |     833  3168.3s   1.524e-01          
+pairs+triples, caps of 4 quarter steps |   51.1  (exact not run) |                         |     238   220.9s   1.465e-01          
+independent, caps of 4 quarter steps |                |   1.393e-01   1.681e-03 |

@@ -1,0 +1,6 @@
+1. fatal shocks with the regions' own severity laws: EventPool against complexity.Pool (same model)
+   max absolute difference in loss pmf and allocation weights: 1.8e-15
+2. shock-specific severity laws, partial footprints (hit probabilities < 1): EventPool against the dense generator
+   max absolute difference: 1.6e-12 (truncation tolerance 1e-13 per non-fatal shock type); within the certified bound: True
+3. certified truncation bound at a loose tolerance (1e-4 per shock type)
+   computed pmf never exceeds the true one, and its missing mass is at most the residual (largest ratio 1.00)

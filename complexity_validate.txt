@@ -1,0 +1,10 @@
+1. variable elimination vs dense exp(tG): random pools, caps in {1, 2, 4}, own events, shocks of 1-4 regions
+   max relative difference: {'all': '1.4e-14', 'count': '1.4e-14', 'loss': '1.4e-14'}
+1b. heterogeneous loss units: loss distribution and per-region allocation weights E[L_j 1{L = s}] vs dense
+   max absolute difference: loss 3.3e-16, allocation weights 2.7e-15
+1c. one-pass tw_alloc (generating function + backward pass) vs dense, same kind of pools
+   max absolute difference: loss 3.2e-16, allocation weights 4.0e-15
+2. binary pools, shocks on vertices: P(all exhausted) = prod p_v * Z_hardcore(G, (1-p)/p)
+   max relative difference over 60 random graphs: 8.3e-16
+3. binary pools, pairwise shocks: P(all exhausted) = weighted edge-cover sum
+   max relative difference over 60 random graphs: 7.7e-15

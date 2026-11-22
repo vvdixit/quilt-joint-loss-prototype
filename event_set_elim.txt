@@ -1,0 +1,1 @@
+model A by exact elimination (min-fill): 106 shock types, width 18.6 bits, 1.18 s CPU for the loss distribution and every allocation (+1.16 s for P(>=2 exhausted)) | VaR 122m, TVaR 138.2m, P(>=2 exhausted) 2.71e-04 | allocations 3.7, 27.1, 34.9, 30.5, 29.9, 12.0

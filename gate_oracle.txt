@@ -1,0 +1,11 @@
+Gate-level payout oracle, ADB two-country bond (adb-base): X / CX / CCX circuit, checked on all 100^3 = 1,000,000 valid paths
+target          qubits   CCX    CX    X  depth  2q gates (CCX=6CX) T (7/CCX) T (4/CCX) | indicator ancillas  data |  amplitude a        exact rel. diff
+joint_attach        52   141   192   92    260                1038       987       564 |        ok    clean  same | 4.413777e-02 4.413777e-02   0.0e+00
+loss_exceeds        52   147   225   88    304                1107      1029       588 |        ok    clean  same | 1.204672e-02 1.204672e-02   0.0e+00
+both_exhausted      52   117   192   48    242                 894       819       468 |        ok    clean  same | 3.163305e-05 3.163305e-05   1.6e-15
+
+Loader: 3 annual registers of 8 qubits, real amplitudes, uniformly controlled Ry tree: at most 254 CX each (construction bound).
+Reflection about zero on 24 data qubits: 45 CCX on a clean-ancilla ladder (270 two-qubit gates).
+Grover iterate, joint_attach: oracle 1038 + loaders and inverses 1524 + reflection 270 = 2832 two-qubit gates (upper bound, before any optimisation)
+Grover iterate, loss_exceeds: oracle 1107 + loaders and inverses 1524 + reflection 270 = 2901 two-qubit gates (upper bound, before any optimisation)
+Grover iterate, both_exhausted: oracle 894 + loaders and inverses 1524 + reflection 270 = 2688 two-qubit gates (upper bound, before any optimisation)

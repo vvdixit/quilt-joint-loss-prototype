@@ -1,0 +1,2 @@
+splitting n=6 beta=1 all: exact 8.5865e-08 | estimate 9.1694e-08 (rel.SE 10.1%, z +0.63); 12 levels x 2000 paths; relvar per run 0.20; events per run 4951; events for 10% 1.0e+05 [0s]
+splitting n=8 beta=1 all: exact 3.8915e-10 | estimate 3.8070e-10 (rel.SE 14.8%, z -0.15); 16 levels x 2000 paths; relvar per run 0.44; events per run 7081; events for 10% 3.1e+05 [1s]

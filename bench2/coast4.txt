@@ -1,0 +1,10 @@
+coast4_strong_30_30: n=30, 84 shocks, share 53%; exact 1011.84 s (runs 1011.84; cpu 1004.87 s), width 24.8 bits; VaR 740m TVaR 828.2m
+  plain N= 100000   0.298 s/run (cpu 0.297) | rel. RMSE median 0.0644, p90 0.0971, max 0.1643 | time for 1% (median)    12.34 s
+  strat N=  10000   0.196 s/run (cpu 0.196) | rel. RMSE median 0.0354, p90 0.0534, max 0.0606 | time for 1% (median)     2.44 s
+  is2   N=  10000   0.267 s/run (cpu 0.267) | rel. RMSE median 0.0205, p90 0.0279, max 0.0334 | time for 1% (median)     1.12 s
+  ce    N=  10000   0.472 s/run (cpu 0.472) | rel. RMSE median 0.0143, p90 0.0195, max 0.0259 | time for 1% (median)     0.97 s
+coast4_weak_30_30: n=30, 84 shocks, share 65%; exact 1004.51 s (runs 1004.51; cpu 1001.59 s), width 24.8 bits; VaR 760m TVaR 853.2m
+  plain N= 100000   0.296 s/run (cpu 0.296) | rel. RMSE median 0.0597, p90 0.1001, max 0.1260 | time for 1% (median)    10.53 s
+  strat N=  10000   0.205 s/run (cpu 0.205) | rel. RMSE median 0.0406, p90 0.0704, max 0.0729 | time for 1% (median)     3.38 s
+  is2   N=  10000   0.297 s/run (cpu 0.297) | rel. RMSE median 0.0258, p90 0.0366, max 0.0443 | time for 1% (median)     1.97 s
+  ce    N=  10000   0.528 s/run (cpu 0.528) | rel. RMSE median 0.0171, p90 0.0224, max 0.0276 | time for 1% (median)     1.55 s

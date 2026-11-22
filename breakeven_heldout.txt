@@ -1,0 +1,7 @@
+220 pools, stratified estimator, held out (V and draw cost from the independent pilot, exact cost constant from other geometries):
+  measured / predicted break-even: median 0.64, 10-90% [0.27, 1.12]; within a factor 2: 70%; within 3: 84%; correlation of logs 0.90
+  fit log measured = 0.80 log predicted -1.08
+  coast: c_e from other geometries 6.83e-09; measured/predicted median 0.35, within x2 29%
+  coast4: c_e from other geometries 9.86e-09; measured/predicted median 0.97, within x2 100%
+  grid: c_e from other geometries 1.06e-08; measured/predicted median 0.80, within x2 92%
+  india: c_e from other geometries 8.26e-09; measured/predicted median 0.58, within x2 80%

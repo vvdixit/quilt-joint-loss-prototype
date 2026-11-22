@@ -1,0 +1,16 @@
+(a) E[J | tail], exact, coast strong/weak, one pool per size
+  strong n=30: E[J|tail] 10.5, n/E[J|tail] 2.85, min_i P(X_i>0|tail) 0.105 (0 s)
+  strong n=100: E[J|tail] 25.8, n/E[J|tail] 3.88, min_i P(X_i>0|tail) 0.070 (2 s)
+  strong n=300: E[J|tail] 57.0, n/E[J|tail] 5.26, min_i P(X_i>0|tail) 0.036 (19 s)
+  strong n=1000: E[J|tail] 159.3, n/E[J|tail] 6.28, min_i P(X_i>0|tail) 0.044 (263 s)
+  strong n=3000: E[J|tail] 425.6, n/E[J|tail] 7.05, min_i P(X_i>0|tail) 0.012 (1693 s)
+  weak n=30: E[J|tail] 9.6, n/E[J|tail] 3.14, min_i P(X_i>0|tail) 0.100 (0 s)
+  weak n=100: E[J|tail] 23.9, n/E[J|tail] 4.18, min_i P(X_i>0|tail) 0.058 (2 s)
+  weak n=300: E[J|tail] 54.1, n/E[J|tail] 5.55, min_i P(X_i>0|tail) 0.032 (22 s)
+  weak n=1000: E[J|tail] 154.3, n/E[J|tail] 6.48, min_i P(X_i>0|tail) 0.042 (246 s)
+  weak n=3000: E[J|tail] 416.8, n/E[J|tail] 7.20, min_i P(X_i>0|tail) 0.012 (1477 s)
+(b) coast n = 1000: exact vs best simulation, every share at 1% / 3%
+  strong seed 1000: width 9.3, exact 258 s; best simulation every share 1% 7780 s (ratio 30.19), 3% 2028 s (ratio 7.87); per method 1%: plain 7780, strat 22632, ce 16322590
+  strong seed 1001: width 9.3, exact 165 s; best simulation every share 1% 2922 s (ratio 17.67), 3% 602 s (ratio 3.64); per method 1%: plain 2922, strat 20439, ce 13534507
+  weak seed 1000: width 9.3, exact 131 s; best simulation every share 1% 2948 s (ratio 22.49), 3% 545 s (ratio 4.16); per method 1%: plain 2948, strat 4534, ce 594724
+  weak seed 1001: width 9.3, exact 136 s; best simulation every share 1% 2325 s (ratio 17.04), 3% 375 s (ratio 2.74); per method 1%: plain 4764, strat 2325, ce 138172

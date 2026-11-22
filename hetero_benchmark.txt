@@ -1,0 +1,27 @@
+
+=== coast pool, n = 10 (caps 2-4, units 1-5 x USD 10m, 17 local shocks) ===
+exact elimination: 0.07 s for the loss distribution, 10 allocation weights and P(>=3 exhausted); width 13.9 bits
+  mean loss 51.8m, VaR99.5 350m, TVaR99.5 397.9m, P(>=3 exhausted) 9.118e-03; allocations sum 397.9m, range 2.98-144.02m
+  MC N=   10000 (  0.01 s/run): rel. RMSE VaR 0.026, TVaR 0.0252, allocation median 0.191 / worst 0.338, P(>=3) 0.112  -> terms for 1%: TVaR 6.3e+04, median allocation 3.6e+06, worst allocation 1.1e+07
+  MC N=  100000 (  0.06 s/run): rel. RMSE VaR 0.006, TVaR 0.0075, allocation median 0.062 / worst 0.134, P(>=3) 0.029  -> terms for 1%: TVaR 5.6e+04, median allocation 3.9e+06, worst allocation 1.8e+07
+  MC N= 1000000 (  1.06 s/run): rel. RMSE VaR 0.000, TVaR 0.0027, allocation median 0.021 / worst 0.053, P(>=3) 0.008  -> terms for 1%: TVaR 7.0e+04, median allocation 4.4e+06, worst allocation 2.8e+07
+
+=== coast pool, n = 30 (caps 2-4, units 1-5 x USD 10m, 57 local shocks) ===
+exact elimination: 0.34 s for the loss distribution, 30 allocation weights and P(>=3 exhausted); width 13.9 bits
+  mean loss 206.9m, VaR99.5 660m, TVaR99.5 727.7m, P(>=3 exhausted) 2.504e-01; allocations sum 727.7m, range 2.50-89.71m
+  MC N=   10000 (  0.03 s/run): rel. RMSE VaR 0.017, TVaR 0.0195, allocation median 0.242 / worst 0.427, P(>=3) 0.012  -> terms for 1%: TVaR 3.8e+04, median allocation 5.8e+06, worst allocation 1.8e+07
+  MC N=  100000 (  0.25 s/run): rel. RMSE VaR 0.011, TVaR 0.0068, allocation median 0.080 / worst 0.143, P(>=3) 0.005  -> terms for 1%: TVaR 4.6e+04, median allocation 6.3e+06, worst allocation 2.0e+07
+  MC N= 1000000 (  3.18 s/run): rel. RMSE VaR 0.011, TVaR 0.0024, allocation median 0.022 / worst 0.058, P(>=3) 0.002  -> terms for 1%: TVaR 5.6e+04, median allocation 4.8e+06, worst allocation 3.4e+07
+
+=== coast pool, n = 100 (caps 2-4, units 1-5 x USD 10m, 197 local shocks) ===
+exact elimination: 4.97 s for the loss distribution, 100 allocation weights and P(>=3 exhausted); width 13.9 bits
+  mean loss 850.0m, VaR99.5 1700m, TVaR99.5 1828.4m, P(>=3 exhausted) 9.209e-01; allocations sum 1828.4m, range 1.13-92.50m
+  MC N=   10000 (  0.10 s/run): rel. RMSE VaR 0.009, TVaR 0.0112, allocation median 0.279 / worst 0.732, P(>=3) 0.003  -> terms for 1%: TVaR 1.3e+04, median allocation 7.8e+06, worst allocation 5.4e+07
+  MC N=  100000 (  0.88 s/run): rel. RMSE VaR 0.004, TVaR 0.0048, allocation median 0.091 / worst 0.257, P(>=3) 0.001  -> terms for 1%: TVaR 2.3e+04, median allocation 8.3e+06, worst allocation 6.6e+07
+  MC N= 1000000 ( 14.29 s/run): rel. RMSE VaR 0.004, TVaR 0.0016, allocation median 0.028 / worst 0.067, P(>=3) 0.000  -> terms for 1%: TVaR 2.5e+04, median allocation 7.7e+06, worst allocation 4.5e+07
+
+=== coast pool, n = 300 (caps 2-4, units 1-5 x USD 10m, 597 local shocks) ===
+exact elimination: 70.11 s for the loss distribution, 300 allocation weights and P(>=3 exhausted); width 15.8 bits
+  mean loss 2210.8m, VaR99.5 3540m, TVaR99.5 3721.8m, P(>=3 exhausted) 1.000e+00; allocations sum 3721.8m, range 0.60-59.36m
+  MC N=   10000 (  0.53 s/run): rel. RMSE VaR 0.007, TVaR 0.0086, allocation median 0.338 / worst 0.959, P(>=3) 0.000  -> terms for 1%: TVaR 7.3e+03, median allocation 1.1e+07, worst allocation 9.2e+07
+  MC N=  100000 (  4.46 s/run): rel. RMSE VaR 0.003, TVaR 0.0035, allocation median 0.107 / worst 0.238, P(>=3) 0.000  -> terms for 1%: TVaR 1.2e+04, median allocation 1.1e+07, worst allocation 5.7e+07

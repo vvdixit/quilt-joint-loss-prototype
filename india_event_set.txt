@@ -1,0 +1,5 @@
+36 units, 1186 exposure points (1-124 per unit); catalogue 2902 earthquakes M>=5 1973-2025
+proxy trigger t1 = 5.25: historical attachment frequency, top units: Andaman and Nicobar Islands 5.7%, Uttarākhand 3.8%, Bihār 3.8%, Ladākh 3.8%, Mahārāshtra 1.9%, Jammu and Kashmīr 1.9%, Himāchal Pradesh 1.9%, Uttar Pradesh 1.9%; units with any historical payout: 11
+stochastic catalogue: 50000 years, 2,738,329 events (rate 54.8/yr, b = 1.19, M_max 8.5); 1,380,570 with M >= t1
+event-loss table: 0.321 paying events/yr, 493 distinct vectors (415 multi-unit, rate 0.0325/yr), 142 footprints, largest footprint 10 units; units ever paying 34
+saved india_elt.npz (154 s)

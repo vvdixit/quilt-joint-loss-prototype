@@ -1,0 +1,11 @@
+random networks, seeds 2-4, RCM order, beta = 1; cap 800
+  n=  8 seed=2 max links across a cut=  7 chi=55 chi_steps=56 time=2.9s
+  n=  8 seed=3 max links across a cut=  8 chi=73 chi_steps=73 time=5.0s
+  n=  8 seed=4 max links across a cut=  7 chi=57 chi_steps=58 time=3.0s
+  n= 10 seed=2 max links across a cut=  8 chi=90 chi_steps=92 time=22.8s
+  n= 10 seed=3 max links across a cut=  8 chi=87 chi_steps=95 time=13.6s
+  n= 10 seed=4 max links across a cut= 10 chi=128 chi_steps=128 time=28.9s
+  n= 12 seed=2 max links across a cut=  8 chi=166 chi_steps=167 time=162.8s
+  n= 12 seed=3 max links across a cut=  8 chi=149 chi_steps=159 time=107.4s
+  n= 12 seed=4 max links across a cut=  8 chi=101 chi_steps=118 time=48.8s
+  n= 14 seed=2 max links across a cut= 10 chi=298 chi_steps=298 time=2843.3s

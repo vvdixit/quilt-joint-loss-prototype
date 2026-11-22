@@ -1,0 +1,9 @@
+catalogue: 2103 earthquakes, 39.7 M>=5 events a year, Gutenberg-Richter b = 1.15, M_max 8.0; stochastic catalogue 50000 years, 1984467 events; proxy trigger t1 = 4.95
+event-loss table: 0.180 paying events a year in 129 distinct step vectors; multi-country events 0.0273 a year (106 vectors, 15 footprints)
+annual paying-event rate by country: Tur 0.013, Afg 0.084, Uzb 0.030, Taj 0.045, Kyr 0.031, Kaz 0.008
+  A exact event set       :  106 shock types, sparse 15,625-state generator, 0.02 s | VaR 122m, TVaR 138.2m, P(>=2 exhausted) 2.71e-04 | allocations Tur 3.7, Afg 27.1, Uzb 34.9, Taj 30.5, Kyr 29.9, Kaz 12.0
+  B footprint groups      :   15 shock types, width 16.3 bits, 0.11 s | VaR 105m, TVaR 136.4m, P(>=2 exhausted) 2.85e-04 | allocations Tur 3.8, Afg 27.9, Uzb 33.6, Taj 31.2, Kyr 28.0, Kaz 11.8
+  C one law per country   :   15 shock types, width 16.3 bits, 0.10 s | VaR 105m, TVaR 122.8m, P(>=2 exhausted) 1.17e-04 | allocations Tur 4.8, Afg 33.1, Uzb 24.4, Taj 29.6, Kyr 23.3, Kaz 7.5
+  error of B against A: TVaR -1.3%, P(>=2 exhausted) +5.3%, allocations -6.4% to +3.2%
+  error of C against A: TVaR -11.1%, P(>=2 exhausted) -56.8%, allocations -37.2% to +28.8%
+  check, plain simulation of the event-loss table (2,000,000 terms, 4.3 s): TVaR 138.1m (exact A 138.2m), P(>=2 exhausted) 2.73e-04 +- 1.2e-05 (exact A 2.71e-04)

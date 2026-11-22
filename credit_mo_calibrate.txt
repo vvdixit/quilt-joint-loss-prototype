@@ -1,0 +1,14 @@
+
+calibration to 15 synthetic tranche quotes (5 tranches x 3, 5, 7 years; 1% noise): 228 exact pricings, 58 s
+  market  true   4.00 bp/yr   fitted   4.14 bp/yr   rel. error   3.6%
+  region  true   6.00 bp/yr   fitted   5.94 bp/yr   rel. error   1.1%
+  sector  true  10.00 bp/yr   fitted  10.05 bp/yr   rel. error   0.5%
+  cell    true   8.00 bp/yr   fitted   6.51 bp/yr   rel. error  18.6%
+  residual (sum of squared log errors) 1.62e-03
+noise-free calibration: 275 pricings, 56 s, residual 5.3e-15
+  market  true   4.00  fitted   4.0000 bp/yr  rel. error 2.6e-07
+  region  true   6.00  fitted   6.0000 bp/yr  rel. error 1.0e-07
+  sector  true  10.00  fitted  10.0000 bp/yr  rel. error 8.7e-08
+  cell    true   8.00  fitted   8.0000 bp/yr  rel. error 2.1e-07
+Jacobian singular values (log quotes vs log intensities): [1.8635 0.9782 0.2097 0.1412]
+1%-noise standard errors (relative): [0.044 0.017 0.014 0.07 ]

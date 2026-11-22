@@ -1,0 +1,9 @@
+Kyrgyz share 0.0: F(0..5) = 0.0360 0.3454 0.7447 0.9398 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0360)
+Kyrgyz share 0.1: F(0..5) = 0.0324 0.3407 0.7424 0.9391 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0324)
+Kyrgyz share 0.3: F(0..5) = 0.0251 0.3311 0.7377 0.9376 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0251)
+Kyrgyz share 0.6: F(0..5) = 0.0142 0.3164 0.7305 0.9354 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0142)
+Tajik  share 0.0: F(0..5) = 0.0315 0.2958 0.5943 0.8382 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0315)
+Tajik  share 0.1: F(0..5) = 0.0283 0.2922 0.5913 0.8362 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0283)
+Tajik  share 0.3: F(0..5) = 0.0220 0.2850 0.5854 0.8322 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0220)
+Tajik  share 0.6: F(0..5) = 0.0125 0.2742 0.5765 0.8261 1.0000 1.0000  log-concave on s = 0..12: True  (F(0) = P(own events exhaust) = 0.0125)
+severity law w (Kyrgyz): [0.4077 0.1388 0.1569 0.2965]  log-concave: False

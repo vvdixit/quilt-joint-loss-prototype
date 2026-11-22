@@ -1,0 +1,12 @@
+proxy trigger 4.60; 53 annual records; kappa (bordering-pair share) grid 0..0.27 step 0.01 (largest share keeping every own rate >= 0), flat prior
+MLE kappa 0.23; posterior mean 0.205, sd 0.044, 90% interval [0.12, 0.26]; P(kappa < 0.05) 0.002
+
+3-year 99.5% TVaR (USD m): independence 184.3; plug-in at MLE 215.7; predictive (posterior mixture) 213.2; posterior 5-95% of the plug-in TVaR [203.9, 219.0]
+     country |  indep.  plug-in predictive pred./plug-in |   plug-in over posterior 5-95% | dA/dkappa  sd(kappa)*dA/dk
+Turkmenistan |    23.3     27.7       27.3        -1.4% | [  26.0,   28.3] (   8% of plug-in) |      17.1              0.8
+ Afghanistan |    53.6     53.1       53.0        -0.2% | [  52.9,   53.2] (   1% of plug-in) |       4.9              0.2
+  Uzbekistan |    34.0     45.9       45.2        -1.6% | [  42.0,   46.8] (  11% of plug-in) |      31.8              1.4
+  Tajikistan |    23.2     28.6       28.2        -1.5% | [  26.6,   29.2] (   9% of plug-in) |      18.9              0.8
+  Kyrgyzstan |    34.2     39.0       38.6        -1.1% | [  37.1,   39.6] (   6% of plug-in) |      18.5              0.8
+  Kazakhstan |    16.0     21.4       20.9        -2.0% | [  19.4,   21.9] (  12% of plug-in) |      18.0              0.8
+         sum |   184.3    215.7      213.2

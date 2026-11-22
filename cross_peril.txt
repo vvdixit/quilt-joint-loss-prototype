@@ -1,0 +1,26 @@
+validation against dense exp(TG): max |MPS - dense| over the full joint distribution
+  n=3 ADB pairs                  5.0e-15   chi=10
+  n=3 + cross-peril pairs        1.9e-14   chi=18
+  n=3 + regional events          1.9e-14   chi=20
+  n=3 + pool-wide climate year   1.9e-14   chi=20
+  n=4 ADB pairs                  5.7e-15   chi=15
+  n=4 + cross-peril pairs        5.2e-14   chi=20
+  n=4 + regional events          7.9e-14   chi=81
+  n=4 + pool-wide climate year   8.7e-14   chi=81
+  n=5 ADB pairs                  1.5e-14   chi=16
+  n=5 + cross-peril pairs        8.7e-14   chi=28
+  n=5 + regional events          1.4e-13   chi=124
+  n=5 + pool-wide climate year   1.5e-13   chi=126
+  n=5 regional events only, exact MPO (no truncation): max |diff| 2.9e-17, bond 12500
+
+n = 10 countries (20 units); every unit's marginal is the ADB base case in every row
+                dependence  bond  peak    time  P(>=3 pay) P(>=2 both perils) P(>=1 exhausted)  P(L > 20m n) E[L] (USD m)
+               independent     1     1    0.1s  2.1956e-01         1.9049e-03       1.9678e-02    8.3192e-03       50.318
+                 ADB pairs    32    87   45.0s  2.2952e-01         2.8189e-03       1.9585e-02    9.9495e-03       50.318
+       + cross-peril pairs    49    88  132.6s  2.3453e-01         3.1021e-03       1.9553e-02    1.0356e-02       50.318
+         + regional events   281   282  423.7s  2.4312e-01         1.6295e-02       2.5669e-02    1.7219e-02       50.318
+  + pool-wide climate year   314   314  807.7s  2.4273e-01         1.6547e-02       2.5634e-02    1.7252e-02       50.318
+
+n = 30 countries (60 units); every unit's marginal is the ADB base case in every row
+                dependence  bond  peak    time  P(>=3 pay) P(>=2 both perils) P(>=1 exhausted)  P(L > 20m n) E[L] (USD m)
+               independent     1     1    0.1s  8.9251e-01         1.6869e-02       5.7879e-02    1.7649e-05      150.953

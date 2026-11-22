@@ -1,0 +1,32 @@
+
+=== coast weak 100: shock rates x1.1; exact two passes 1.41 s cpu; change in TVaR +10.5m; |change| per region median 0.093m, largest 0.49m, 56% of regions below the USD 0.1m floor ===
+  strat common N=10000: 0.898 s cpu per pair | RMSE of the change: median 0.2223m | time for the median change to 10%:     514.2 s; every change within max(10%, USD 0.1m):      39.8 s | exact 1.41 s
+  strat indep. N=10000: 0.915 s cpu per pair | RMSE of the change: median 0.8479m | time for the median change to 10%:    7620.3 s; every change within max(10%, USD 0.1m):     565.4 s | exact 1.41 s
+  is2   common N=10000: 1.304 s cpu per pair | RMSE of the change: median 0.0581m | time for the median change to 10%:      51.0 s; every change within max(10%, USD 0.1m):       4.4 s | exact 1.41 s
+  is2   indep. N=10000: 1.343 s cpu per pair | RMSE of the change: median 0.3277m | time for the median change to 10%:    1671.6 s; every change within max(10%, USD 0.1m):     197.6 s | exact 1.41 s
+  ce    common N=10000: 1.644 s cpu per pair | RMSE of the change: median 0.0375m | time for the median change to 10%:      27.5 s; every change within max(10%, USD 0.1m):       3.1 s | exact 1.41 s
+  ce    indep. N=10000: 1.721 s cpu per pair | RMSE of the change: median 0.2554m | time for the median change to 10%:    1300.8 s; every change within max(10%, USD 0.1m):      98.4 s | exact 1.41 s
+
+=== coast strong 100: shock rates x1.1; exact two passes 1.41 s cpu; change in TVaR +17.8m; |change| per region median 0.149m, largest 0.66m, 31% of regions below the USD 0.1m floor ===
+  strat common N=10000: 1.269 s cpu per pair | RMSE of the change: median 0.6453m | time for the median change to 10%:    2387.6 s; every change within max(10%, USD 0.1m):     455.0 s | exact 1.41 s
+  strat indep. N=10000: 1.292 s cpu per pair | RMSE of the change: median 1.6905m | time for the median change to 10%:   16683.5 s; every change within max(10%, USD 0.1m):    3788.3 s | exact 1.41 s
+  is2   common N=10000: 2.041 s cpu per pair | RMSE of the change: median 0.1140m | time for the median change to 10%:     119.9 s; every change within max(10%, USD 0.1m):      33.5 s | exact 1.41 s
+  is2   indep. N=10000: 2.125 s cpu per pair | RMSE of the change: median 0.4969m | time for the median change to 10%:    2371.3 s; every change within max(10%, USD 0.1m):     672.8 s | exact 1.41 s
+  ce    common N=10000: 2.498 s cpu per pair | RMSE of the change: median 0.0802m | time for the median change to 10%:      73.3 s; every change within max(10%, USD 0.1m):      11.9 s | exact 1.41 s
+  ce    indep. N=10000: 2.632 s cpu per pair | RMSE of the change: median 0.4185m | time for the median change to 10%:    2082.8 s; every change within max(10%, USD 0.1m):     484.9 s | exact 1.41 s
+
+=== grid weak 6x6: shock rates x1.1; exact two passes 12.16 s cpu; change in TVaR +3.9m; |change| per region median 0.113m, largest 0.71m, 39% of regions below the USD 0.1m floor ===
+  strat common N=10000: 0.243 s cpu per pair | RMSE of the change: median 0.0775m | time for the median change to 10%:      11.4 s; every change within max(10%, USD 0.1m):       1.7 s | exact 12.16 s
+  strat indep. N=10000: 0.247 s cpu per pair | RMSE of the change: median 0.3664m | time for the median change to 10%:     258.5 s; every change within max(10%, USD 0.1m):      31.7 s | exact 12.16 s
+  is2   common N=10000: 0.357 s cpu per pair | RMSE of the change: median 0.0330m | time for the median change to 10%:       3.0 s; every change within max(10%, USD 0.1m):       0.4 s | exact 12.16 s
+  is2   indep. N=10000: 0.373 s cpu per pair | RMSE of the change: median 0.2245m | time for the median change to 10%:     146.3 s; every change within max(10%, USD 0.1m):      21.9 s | exact 12.16 s
+  ce    common N=10000: 0.647 s cpu per pair | RMSE of the change: median 0.0214m | time for the median change to 10%:       2.5 s; every change within max(10%, USD 0.1m):       0.5 s | exact 12.16 s
+  ce    indep. N=10000: 0.667 s cpu per pair | RMSE of the change: median 0.1805m | time for the median change to 10%:     169.4 s; every change within max(10%, USD 0.1m):      31.7 s | exact 12.16 s
+
+=== grid strong 6x6: shock rates x1.1; exact two passes 12.13 s cpu; change in TVaR +5.6m; |change| per region median 0.163m, largest 0.67m, 19% of regions below the USD 0.1m floor ===
+  strat common N=10000: 0.323 s cpu per pair | RMSE of the change: median 0.1882m | time for the median change to 10%:      43.0 s; every change within max(10%, USD 0.1m):      17.4 s | exact 12.13 s
+  strat indep. N=10000: 0.333 s cpu per pair | RMSE of the change: median 0.8124m | time for the median change to 10%:     825.6 s; every change within max(10%, USD 0.1m):     188.5 s | exact 12.13 s
+  is2   common N=10000: 0.519 s cpu per pair | RMSE of the change: median 0.0658m | time for the median change to 10%:       8.4 s; every change within max(10%, USD 0.1m):       3.3 s | exact 12.13 s
+  is2   indep. N=10000: 0.539 s cpu per pair | RMSE of the change: median 0.3991m | time for the median change to 10%:     322.6 s; every change within max(10%, USD 0.1m):     171.8 s | exact 12.13 s
+  ce    common N=10000: 0.821 s cpu per pair | RMSE of the change: median 0.0367m | time for the median change to 10%:       4.4 s; every change within max(10%, USD 0.1m):       1.2 s | exact 12.13 s
+  ce    indep. N=10000: 0.852 s cpu per pair | RMSE of the change: median 0.3047m | time for the median change to 10%:     297.4 s; every change within max(10%, USD 0.1m):      52.6 s | exact 12.13 s

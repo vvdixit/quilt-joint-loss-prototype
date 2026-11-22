@@ -1,0 +1,36 @@
+validation vs dense conditioning (n=4, Q=3):
+ n   states  exact time  P(all exhausted)  P(>=half exhausted)  MC paths @10%  QAE queries @10%   ratio
+ 2       25       0.01s         1.863e-03            6.566e-02       5.37e+04          3.48e+04       2
+ 3      125       0.02s         1.216e-04            5.633e-03       8.22e+05          1.36e+05       6
+ 4      625       0.20s         7.981e-06            1.033e-02       1.25e+07          5.31e+05      24
+ 5    3,125       1.86s         6.577e-07            1.062e-03       1.52e+08          1.85e+06      82
+  m=1 sigma=0.3: MPS 7.915754e-06  dense 7.787986e-06  rel.diff 1.6e-02  chi_term=12
+  m=2 sigma=0.3: MPS 7.850364e-06  dense 7.593750e-06  rel.diff 3.4e-02  chi_term=13
+  m=3 sigma=0.2: MPS 7.893591e-06  dense 7.719905e-06  rel.diff 2.2e-02  chi_term=8
+
+n=20, Q=4: compressed bond dimension vs number of global latent modes m and dependence strength sigma
+ sigma  m chi_ann chi_term     time  P(all exh.)  QAE q @10%    MC @10%
+  0.10  0       8       11     2.4s    1.539e-21    3.82e+13   6.50e+22
+  0.10  1      14       20     3.1s    1.552e-21    3.81e+13   6.44e+22
+  0.10  2      20       30     8.1s    1.556e-21    3.80e+13   6.43e+22
+  0.10  3      29       40    34.2s    1.546e-21    3.81e+13   6.47e+22
+  0.10  4      37       53   132.5s    1.546e-21    3.82e+13   6.47e+22
+  0.10  6  rates not positive -> skip
+  0.10  8  rates not positive -> skip
+
+  0.20  0       8       11     2.9s    1.539e-21    3.82e+13   6.50e+22
+  0.20  1      15       21     3.2s    1.584e-21    3.77e+13   6.31e+22
+  0.20  2      24       35    16.6s    1.581e-21    3.77e+13   6.32e+22
+  0.20  3  rates not positive -> skip
+  0.20  4  rates not positive -> skip
+  0.20  6  rates not positive -> skip
+  0.20  8  rates not positive -> skip
+
+  0.30  0       8       11     2.4s    1.539e-21    3.82e+13   6.50e+22
+  0.30  1      17       23     4.0s    1.634e-21    3.71e+13   6.12e+22
+  0.30  2  rates not positive -> skip
+  0.30  3  rates not positive -> skip
+  0.30  4  rates not positive -> skip
+  0.30  6  rates not positive -> skip
+  0.30  8  rates not positive -> skip
+

@@ -1,0 +1,8 @@
+(a) E[J | tail], exact, coast strong/weak, one pool per size
+(b) coast n = 1000: exact vs best simulation, every share at 1% / 3%
+  strong seed 1000: width 9.3, exact 132 s; best simulation every share 1% 2163 s (ratio 16.39), 3% 552 s (ratio 4.18); per method 1%: plain 2163, strat 8936, ce 5467812; 90th-percentile region, best: 1% 943 s (ratio 7.14), 3% ratio 1.24
+(a) E[J | tail], exact, coast strong/weak, one pool per size
+(b) coast n = 1000: exact vs best simulation, every share at 1% / 3%
+  strong seed 1001: width 9.3, exact 325 s; best simulation every share 1% 4509 s (ratio 13.89), 3% 898 s (ratio 2.77); per method 1%: plain 4509, strat 19245; 90th-percentile region, best: 1% 2178 s (ratio 6.71), 3% ratio 1.10
+  weak seed 1000: width 9.3, exact 256 s; best simulation every share 1% 4318 s (ratio 16.89), 3% 837 s (ratio 3.27); per method 1%: plain 4318, strat 6965; 90th-percentile region, best: 1% 977 s (ratio 3.82), 3% ratio 0.73
+  weak seed 1001: width 9.3, exact 256 s; best simulation every share 1% 4553 s (ratio 17.76), 3% 946 s (ratio 3.69); per method 1%: plain 6686, strat 4553; 90th-percentile region, best: 1% 1190 s (ratio 4.64), 3% ratio 0.86

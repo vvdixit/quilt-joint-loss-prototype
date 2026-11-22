@@ -1,0 +1,6 @@
+231 units; 8957 vectors (8772 multi-unit, footprint sizes median 9, max 129); paying storms 1.130/yr, multi-unit 0.973/yr; width as listed nan, best nan bits (as built), search 0.0 s
+  tree: skipped for this size
+  too wide for exact; reference by conditional simulation (200,000 draws): TVaR 1423.7m
+  every share within max(1%, USD 0.1m): conditional simulation ~2391.2 s (90th-pct unit 1421.6 s), plain ~185.6 s  [reference sampled]
+  every share within max(3%, USD 0.1m): conditional simulation ~1215.1 s (90th-pct unit 609.8 s), plain ~75.1 s  [reference sampled]
+  every share within max(10%, USD 0.1m): conditional simulation ~505.9 s (90th-pct unit 304.5 s), plain ~37.2 s  [reference sampled]

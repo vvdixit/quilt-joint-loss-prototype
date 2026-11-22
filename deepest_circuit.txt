@@ -1,0 +1,9 @@
+MLAE, >= 64 shots per depth, C = 10.06; deepest circuit = A + k_max iterates
+
+target                       delta iterates M  k_max | 2q gates (all-to-all)   T gates | vs 1e6 operations
+joint attachment (both pay)    10%        479      2 |               4.1e+03   7.5e+04 | fits
+joint attachment (both pay)     1%   4.79e+03     32 |               5.4e+04   9.7e+05 | exceeds
+pool loss > USD 80m            10%        916      4 |               7.8e+03   1.4e+05 | fits
+pool loss > USD 80m             1%   9.16e+03     64 |               1.1e+05     2e+06 | exceeds
+joint exhaustion               10%   1.79e+04    128 |               1.9e+05     5e+06 | exceeds
+joint exhaustion                1%   1.79e+05   1024 |               1.5e+06     4e+07 | exceeds

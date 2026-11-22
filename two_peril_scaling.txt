@@ -1,0 +1,23 @@
+n = 2 check against the brief (base scenario): E[L], P(L > 80m), E[(L - 80m)+]
+  E[L] 1.00635e+07 (brief 1.006e+07); P(L>80m) 0.0120467 (brief 0.01205); E[(L-80m)+] 282355 (brief 282355)
+
+Regional sharing (chain of countries): exact pass, one core
+   n  sites  shocks  10^n states  largest table   time s  E[L] USDm     VaR  TVaR99.5     shares (first 3, USDm)
+   2      4       2          1e2              5     0.01      10.06   105.0     124.0   61.4, 62.6  (sum 124.0)
+   3      6      11          1e3       3.13e+03     0.04      15.38   140.0     159.0   53.0, 52.9, 53.0  (sum 159.0)
+   5     10      25          1e5          5e+03     0.14      25.45   175.0     203.9   33.2, 41.2, 55.3  (sum 203.9)
+  10     20      60         1e10          5e+03     0.59      50.32   245.0     279.0   23.3, 25.2, 32.0  (sum 279.0)
+  20     40     130         1e20          5e+03     4.18     100.64   355.0     398.6   17.2, 17.6, 21.8  (sum 398.6)
+  50    100     340         1e50          5e+03     9.71     251.59   622.5     681.3   12.4, 12.1, 14.6  (sum 681.3)
+ 100    200     690        1e100          5e+03    35.72     503.18  1005.0    1078.6   10.2, 9.6, 11.5  (sum 1078.6)
+
+All-pairs sharing (the brief's pairwise model between every two countries)
+  n   2: largest table          5 states | exact    0.00 s | E[L] 10.06m, TVaR99.5 124.0m
+  n   3: largest table        125 states | exact    0.01 s | E[L] 15.38m, TVaR99.5 146.4m
+  n   4: largest table   3.13e+03 states | exact    0.02 s | E[L] 20.13m, TVaR99.5 158.4m
+  n   5: largest table   1.56e+04 states | exact    0.04 s | E[L] 25.45m, TVaR99.5 176.9m
+  n   6: largest table   1.56e+04 states | exact    0.11 s | E[L] 30.19m, TVaR99.5 192.6m
+  n   8: largest table   1.95e+06 states | exact   12.22 s | E[L] 40.25m, TVaR99.5 221.8m
+  n  10: largest table   4.88e+07 states | exact pass not run (beyond 2^24 states): simulation territory
+  n  12: largest table   2.44e+08 states | exact pass not run (beyond 2^24 states): simulation territory
+  n  16: largest table   1.53e+11 states | exact pass not run (beyond 2^24 states): simulation territory

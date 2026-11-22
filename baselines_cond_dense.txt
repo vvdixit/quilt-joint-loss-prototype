@@ -1,0 +1,12 @@
+method   n   time (s)    P(all exh.)  P(>=half exh.) note
+  cond   2      0.001   1.862642e-03                 m=1 configs=5
+  cond   3      0.002   8.089259e-05                 m=3 configs=125
+  cond   4      0.758   3.133087e-06                 m=6 configs=15,625
+  cond   5    945.068   1.402935e-07                 m=10 configs=9,765,625
+ dense   2      0.013   1.862642e-03    6.565920e-02 states=25
+ dense   3      0.012   8.089259e-05    4.560231e-03 states=125
+ dense   4      0.063   3.133087e-06    7.795528e-03 states=625
+ dense   5      0.169   1.402935e-07    5.521980e-04 states=3,125
+ dense   6      0.597   5.448727e-09    9.620390e-04 states=15,625
+ dense   7      4.137   2.443461e-10    7.082149e-05 states=78,125
+ dense   8     49.019   9.497001e-12    1.240618e-04 states=390,625

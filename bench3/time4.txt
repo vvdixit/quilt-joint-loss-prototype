@@ -1,0 +1,220 @@
+coast_weak_10_19.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.069 s/run; strat 0.034 s/run; is2 0.038 s/run; ce 0.108 s/run
+coast_strong_10_14.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.073 s/run; strat 0.041 s/run; is2 0.047 s/run; ce 0.116 s/run
+coast_strong_10_19.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.069 s/run; strat 0.041 s/run; is2 0.047 s/run; ce 0.118 s/run
+coast_weak_10_14.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.074 s/run; strat 0.036 s/run; is2 0.040 s/run; ce 0.108 s/run
+coast_weak_10_17.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.071 s/run; strat 0.033 s/run; is2 0.036 s/run; ce 0.098 s/run
+coast_strong_10_16.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.067 s/run; strat 0.043 s/run; is2 0.051 s/run; ce 0.112 s/run
+coast_strong_10_17.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.070 s/run; strat 0.038 s/run; is2 0.044 s/run; ce 0.106 s/run
+coast_weak_10_16.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.068 s/run; strat 0.037 s/run; is2 0.042 s/run; ce 0.099 s/run
+coast_weak_10_11.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.070 s/run; strat 0.035 s/run; is2 0.041 s/run; ce 0.106 s/run
+coast_strong_10_11.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.0 bits); plain 0.070 s/run; strat 0.043 s/run; is2 0.051 s/run; ce 0.120 s/run
+coast_strong_10_12.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.069 s/run; strat 0.040 s/run; is2 0.047 s/run; ce 0.115 s/run
+coast_weak_10_13.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.069 s/run; strat 0.034 s/run; is2 0.039 s/run; ce 0.102 s/run
+coast_weak_10_12.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.070 s/run; strat 0.035 s/run; is2 0.039 s/run; ce 0.112 s/run
+coast_strong_10_13.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.068 s/run; strat 0.040 s/run; is2 0.048 s/run; ce 0.111 s/run
+coast_weak_10_15.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.074 s/run; strat 0.036 s/run; is2 0.041 s/run; ce 0.111 s/run
+coast_strong_10_18.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.070 s/run; strat 0.042 s/run; is2 0.050 s/run; ce 0.115 s/run
+coast_strong_10_15.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.074 s/run; strat 0.043 s/run; is2 0.051 s/run; ce 0.124 s/run
+coast_weak_10_18.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.071 s/run; strat 0.035 s/run; is2 0.040 s/run; ce 0.103 s/run
+coast_strong_10_10.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.064 s/run; strat 0.039 s/run; is2 0.045 s/run; ce 0.105 s/run
+coast_weak_10_10.json: exact 0.03 s (order search 0.01 s, by position, 11.6 -> 9.3 bits); plain 0.064 s/run; strat 0.034 s/run; is2 0.037 s/run; ce 0.097 s/run
+coast_strong_30_37.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.233 s/run; strat 0.130 s/run; is2 0.193 s/run; ce 0.372 s/run
+coast_weak_30_36.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.240 s/run; strat 0.099 s/run; is2 0.139 s/run; ce 0.303 s/run
+coast_weak_30_37.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.233 s/run; strat 0.096 s/run; is2 0.130 s/run; ce 0.297 s/run
+coast_strong_30_36.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.242 s/run; strat 0.138 s/run; is2 0.215 s/run; ce 0.385 s/run
+coast_weak_30_30.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.240 s/run; strat 0.104 s/run; is2 0.147 s/run; ce 0.304 s/run
+coast_strong_30_31.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.228 s/run; strat 0.150 s/run; is2 0.228 s/run; ce 0.433 s/run
+coast_strong_30_30.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.239 s/run; strat 0.147 s/run; is2 0.224 s/run; ce 0.401 s/run
+coast_weak_30_31.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.235 s/run; strat 0.112 s/run; is2 0.151 s/run; ce 0.340 s/run
+coast_weak_30_32.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.250 s/run; strat 0.111 s/run; is2 0.155 s/run; ce 0.331 s/run
+coast_strong_30_33.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.250 s/run; strat 0.164 s/run; is2 0.256 s/run; ce 0.436 s/run
+coast_strong_30_32.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.248 s/run; strat 0.160 s/run; is2 0.242 s/run; ce 0.428 s/run
+coast_weak_30_33.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.252 s/run; strat 0.115 s/run; is2 0.163 s/run; ce 0.336 s/run
+coast_weak_30_38.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.248 s/run; strat 0.101 s/run; is2 0.141 s/run; ce 0.304 s/run
+coast_strong_30_35.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.248 s/run; strat 0.160 s/run; is2 0.252 s/run; ce 0.439 s/run
+coast_weak_30_34.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.241 s/run; strat 0.109 s/run; is2 0.151 s/run; ce 0.339 s/run
+coast_strong_30_39.json: exact 0.17 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.249 s/run; strat 0.166 s/run; is2 0.263 s/run; ce 0.470 s/run
+coast_strong_30_38.json: exact 0.10 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.249 s/run; strat 0.140 s/run; is2 0.211 s/run; ce 0.394 s/run
+coast_weak_30_35.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.247 s/run; strat 0.116 s/run; is2 0.166 s/run; ce 0.355 s/run
+coast_strong_30_34.json: exact 0.16 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.240 s/run; strat 0.151 s/run; is2 0.230 s/run; ce 0.428 s/run
+coast_weak_30_39.json: exact 0.17 s (order search 0.03 s, by position, 11.6 -> 9.3 bits); plain 0.250 s/run; strat 0.119 s/run; is2 0.169 s/run; ce 0.347 s/run
+grid_weak_4x4_3.json: exact 0.05 s (order search 0.01 s, region min-fill, 12.2 -> 11.4 bits); plain 0.111 s/run; strat 0.046 s/run; is2 0.061 s/run; ce 0.160 s/run
+grid_strong_4x4_3.json: exact 0.05 s (order search 0.01 s, region min-fill, 12.2 -> 11.4 bits); plain 0.111 s/run; strat 0.058 s/run; is2 0.082 s/run; ce 0.187 s/run
+coast_weak_100_109.json: exact 0.76 s (order search 0.14 s, by position, 11.6 -> 9.3 bits); plain 0.824 s/run; strat 0.405 s/run; is2 0.573 s/run; ce 0.743 s/run
+coast_strong_100_103.json: exact 0.75 s (order search 0.14 s, by position, 11.6 -> 9.3 bits); plain 0.792 s/run; strat 0.595 s/run; is2 0.951 s/run; ce 1.142 s/run
+coast_weak_100_105.json: exact 0.75 s (order search 0.14 s, by position, 11.6 -> 9.3 bits); plain 0.838 s/run; strat 0.422 s/run; is2 0.624 s/run; ce 0.777 s/run
+coast_weak_100_104.json: exact 0.78 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.828 s/run; strat 0.431 s/run; is2 0.629 s/run; ce 0.789 s/run
+coast_strong_100_102.json: exact 0.77 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.823 s/run; strat 0.560 s/run; is2 0.874 s/run; ce 1.125 s/run
+coast_weak_100_108.json: exact 0.75 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.862 s/run; strat 0.435 s/run; is2 0.632 s/run; ce 0.793 s/run
+coast_strong_100_105.json: exact 0.75 s (order search 0.14 s, by position, 11.6 -> 9.3 bits); plain 0.810 s/run; strat 0.588 s/run; is2 0.957 s/run; ce 1.195 s/run
+coast_weak_100_103.json: exact 0.75 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.799 s/run; strat 0.417 s/run; is2 0.594 s/run; ce 0.763 s/run
+coast_strong_100_109.json: exact 0.76 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.802 s/run; strat 0.567 s/run; is2 0.899 s/run; ce 1.135 s/run
+coast_strong_100_108.json: exact 0.75 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.797 s/run; strat 0.604 s/run; is2 0.983 s/run; ce 1.201 s/run
+coast_weak_100_102.json: exact 0.77 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.831 s/run; strat 0.416 s/run; is2 0.605 s/run; ce 0.778 s/run
+coast_strong_100_104.json: exact 0.78 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.815 s/run; strat 0.599 s/run; is2 0.967 s/run; ce 1.216 s/run
+coast_weak_100_101.json: exact 0.77 s (order search 0.14 s, by position, 11.6 -> 9.3 bits); plain 0.869 s/run; strat 0.414 s/run; is2 0.577 s/run; ce 0.747 s/run
+coast_strong_100_107.json: exact 0.76 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.795 s/run; strat 0.578 s/run; is2 0.937 s/run; ce 1.180 s/run
+coast_strong_100_106.json: exact 0.76 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.794 s/run; strat 0.598 s/run; is2 0.983 s/run; ce 1.179 s/run
+coast_weak_100_100.json: exact 0.78 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.839 s/run; strat 0.436 s/run; is2 0.637 s/run; ce 0.808 s/run
+coast_weak_100_107.json: exact 0.76 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.844 s/run; strat 0.431 s/run; is2 0.604 s/run; ce 0.754 s/run
+coast_strong_100_101.json: exact 0.76 s (order search 0.14 s, by position, 11.6 -> 9.3 bits); plain 0.786 s/run; strat 0.561 s/run; is2 0.872 s/run; ce 1.101 s/run
+coast_strong_100_100.json: exact 0.78 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.838 s/run; strat 0.607 s/run; is2 0.995 s/run; ce 1.239 s/run
+coast_weak_100_106.json: exact 0.76 s (order search 0.15 s, by position, 11.6 -> 9.3 bits); plain 0.805 s/run; strat 0.429 s/run; is2 0.615 s/run; ce 0.789 s/run
+grid_weak_4x4_1.json: exact 0.07 s (order search 0.01 s, as built, 12.5 -> 12.5 bits); plain 0.112 s/run; strat 0.045 s/run; is2 0.055 s/run; ce 0.146 s/run
+grid_strong_4x4_1.json: exact 0.07 s (order search 0.01 s, as built, 12.5 -> 12.5 bits); plain 0.112 s/run; strat 0.053 s/run; is2 0.073 s/run; ce 0.162 s/run
+coast4_strong_30_31.json: exact 0.53 s (order search 0.09 s, by position, 25.7 -> 11.6 bits); plain 0.293 s/run; strat 0.195 s/run; is2 0.269 s/run; ce 0.502 s/run
+coast4_weak_30_35.json: exact 0.58 s (order search 0.09 s, by position, 26.8 -> 11.6 bits); plain 0.312 s/run; strat 0.207 s/run; is2 0.296 s/run; ce 0.529 s/run
+coast4_weak_30_39.json: exact 0.53 s (order search 0.09 s, by position, 26.3 -> 11.6 bits); plain 0.331 s/run; strat 0.218 s/run; is2 0.316 s/run; ce 0.561 s/run
+coast4_weak_30_38.json: exact 0.33 s (order search 0.09 s, by position, 26.8 -> 11.6 bits); plain 0.330 s/run; strat 0.186 s/run; is2 0.267 s/run; ce 0.487 s/run
+coast4_weak_30_34.json: exact 0.54 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.318 s/run; strat 0.209 s/run; is2 0.294 s/run; ce 0.535 s/run
+coast4_strong_30_30.json: exact 0.31 s (order search 0.09 s, by position, 24.8 -> 11.6 bits); plain 0.338 s/run; strat 0.186 s/run; is2 0.251 s/run; ce 0.462 s/run
+coast4_strong_30_37.json: exact 0.33 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.337 s/run; strat 0.171 s/run; is2 0.226 s/run; ce 0.444 s/run
+coast4_weak_30_33.json: exact 0.52 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.328 s/run; strat 0.215 s/run; is2 0.310 s/run; ce 0.553 s/run
+coast4_weak_30_32.json: exact 0.58 s (order search 0.09 s, by position, 27.5 -> 11.6 bits); plain 0.330 s/run; strat 0.206 s/run; is2 0.297 s/run; ce 0.527 s/run
+coast4_strong_30_36.json: exact 0.33 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.326 s/run; strat 0.178 s/run; is2 0.244 s/run; ce 0.444 s/run
+coast4_strong_30_39.json: exact 0.53 s (order search 0.09 s, by position, 26.3 -> 11.6 bits); plain 0.322 s/run; strat 0.205 s/run; is2 0.283 s/run; ce 0.521 s/run
+coast4_weak_30_31.json: exact 0.53 s (order search 0.09 s, by position, 25.7 -> 11.6 bits); plain 0.311 s/run; strat 0.208 s/run; is2 0.296 s/run; ce 0.546 s/run
+coast4_strong_30_35.json: exact 0.58 s (order search 0.09 s, by position, 26.8 -> 11.6 bits); plain 0.327 s/run; strat 0.198 s/run; is2 0.278 s/run; ce 0.489 s/run
+coast4_strong_30_34.json: exact 0.54 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.316 s/run; strat 0.195 s/run; is2 0.263 s/run; ce 0.488 s/run
+coast4_weak_30_30.json: exact 0.31 s (order search 0.09 s, by position, 24.8 -> 11.6 bits); plain 0.321 s/run; strat 0.196 s/run; is2 0.278 s/run; ce 0.497 s/run
+coast4_strong_30_38.json: exact 0.33 s (order search 0.09 s, by position, 26.8 -> 11.6 bits); plain 0.345 s/run; strat 0.178 s/run; is2 0.238 s/run; ce 0.430 s/run
+coast4_weak_30_37.json: exact 0.33 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.336 s/run; strat 0.181 s/run; is2 0.249 s/run; ce 0.466 s/run
+coast4_strong_30_33.json: exact 0.52 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.337 s/run; strat 0.203 s/run; is2 0.277 s/run; ce 0.493 s/run
+coast4_strong_30_32.json: exact 0.58 s (order search 0.09 s, by position, 27.5 -> 11.6 bits); plain 0.342 s/run; strat 0.197 s/run; is2 0.276 s/run; ce 0.501 s/run
+coast4_weak_30_36.json: exact 0.33 s (order search 0.09 s, by position, 25.5 -> 11.6 bits); plain 0.324 s/run; strat 0.189 s/run; is2 0.269 s/run; ce 0.476 s/run
+grid_weak_4x4_5.json: exact 0.06 s (order search 0.01 s, as built, 12.6 -> 12.6 bits); plain 0.106 s/run; strat 0.045 s/run; is2 0.057 s/run; ce 0.147 s/run
+grid_strong_4x4_5.json: exact 0.06 s (order search 0.01 s, as built, 12.6 -> 12.6 bits); plain 0.105 s/run; strat 0.054 s/run; is2 0.074 s/run; ce 0.170 s/run
+grid_strong_4x4_6.json: exact 0.08 s (order search 0.01 s, as built, 13.0 -> 13.0 bits); plain 0.113 s/run; strat 0.055 s/run; is2 0.077 s/run; ce 0.190 s/run
+grid_weak_4x4_6.json: exact 0.08 s (order search 0.01 s, as built, 13.0 -> 13.0 bits); plain 0.115 s/run; strat 0.045 s/run; is2 0.058 s/run; ce 0.164 s/run
+grid_weak_4x4_7.json: exact 0.07 s (order search 0.02 s, tree count, 13.2 -> 12.5 bits); plain 0.104 s/run; strat 0.041 s/run; is2 0.051 s/run; ce 0.160 s/run
+grid_strong_4x4_7.json: exact 0.07 s (order search 0.02 s, tree count, 13.2 -> 12.5 bits); plain 0.103 s/run; strat 0.048 s/run; is2 0.063 s/run; ce 0.174 s/run
+grid_strong_4x4_8.json: exact 0.08 s (order search 0.01 s, as built, 13.3 -> 13.3 bits); plain 0.113 s/run; strat 0.054 s/run; is2 0.074 s/run; ce 0.169 s/run
+grid_weak_4x4_8.json: exact 0.08 s (order search 0.01 s, as built, 13.3 -> 13.3 bits); plain 0.111 s/run; strat 0.045 s/run; is2 0.057 s/run; ce 0.148 s/run
+grid_strong_4x4_2.json: exact 0.07 s (order search 0.01 s, as built, 13.3 -> 13.3 bits); plain 0.114 s/run; strat 0.056 s/run; is2 0.077 s/run; ce 0.182 s/run
+grid_weak_4x4_2.json: exact 0.07 s (order search 0.01 s, as built, 13.3 -> 13.3 bits); plain 0.114 s/run; strat 0.046 s/run; is2 0.059 s/run; ce 0.159 s/run
+coast_strong_300_304.json: exact 6.88 s (order search 0.77 s, by position, 11.6 -> 9.3 bits); plain 2.776 s/run; strat 3.135 s/run; is2 6.045 s/run; ce 8.376 s/run
+coast_weak_300_302.json: exact 7.22 s (order search 0.78 s, by position, 11.6 -> 9.3 bits); plain 2.762 s/run; strat 1.866 s/run; is2 3.789 s/run; ce 3.296 s/run
+coast_strong_300_308.json: exact 6.94 s (order search 0.79 s, by position, 11.6 -> 9.3 bits); plain 2.925 s/run; strat 3.106 s/run; is2 6.017 s/run; ce 5.568 s/run
+coast_strong_300_309.json: exact 9.64 s (order search 4.58 s, chain by position, 11.6 -> 9.3 bits); plain 2.965 s/run; strat 3.009 s/run; is2 5.765 s/run; ce 5.413 s/run
+coast_weak_300_303.json: exact 8.88 s (order search 0.92 s, by position, 11.6 -> 9.3 bits); plain 2.801 s/run; strat 1.897 s/run; is2 7.422 s/run; ce 7.048 s/run
+coast_strong_300_305.json: exact 6.95 s (order search 0.78 s, by position, 11.6 -> 9.3 bits); plain 2.819 s/run; strat 9.087 s/run; is2 21.866 s/run; ce 18.049 s/run
+coast_weak_300_308.json: exact 8.20 s (order search 0.90 s, by position, 11.6 -> 9.3 bits); plain 3.010 s/run; strat 7.778 s/run; is2 3.409 s/run; ce 3.243 s/run
+coast_strong_300_302.json: exact 9.51 s (order search 3.20 s, chain by position, 11.6 -> 9.3 bits); plain 2.740 s/run; strat 3.497 s/run; is2 6.152 s/run; ce 5.756 s/run
+coast_weak_300_304.json: exact 9.36 s (order search 3.24 s, chain by position, 11.6 -> 9.3 bits); plain 2.699 s/run; strat 1.845 s/run; is2 3.360 s/run; ce 3.303 s/run
+coast_weak_300_305.json: exact 9.40 s (order search 3.24 s, chain by position, 11.6 -> 9.3 bits); plain 2.784 s/run; strat 2.081 s/run; is2 6.501 s/run; ce 5.643 s/run
+coast_strong_300_303.json: exact 9.49 s (order search 3.25 s, chain by position, 11.6 -> 9.3 bits); plain 2.722 s/run; strat 10.209 s/run; is2 25.907 s/run; ce 25.607 s/run
+coast_weak_300_309.json: exact 9.48 s (order search 3.24 s, chain by position, 11.6 -> 9.3 bits); plain 2.668 s/run; strat 1.821 s/run; is2 3.357 s/run; ce 3.218 s/run
+coast_weak_300_306.json: exact 9.31 s (order search 3.20 s, chain by position, 11.6 -> 9.3 bits); plain 2.683 s/run; strat 2.928 s/run; is2 3.577 s/run; ce 8.721 s/run
+coast_strong_300_300.json: exact 9.52 s (order search 3.29 s, chain by position, 11.6 -> 9.3 bits); plain 2.791 s/run; strat 7.719 s/run; is2 23.700 s/run; ce 19.141 s/run
+coast_strong_300_301.json: exact 9.28 s (order search 3.23 s, chain by position, 11.6 -> 9.3 bits); plain 2.972 s/run; strat 3.137 s/run; is2 6.027 s/run; ce 5.611 s/run
+coast_weak_300_307.json: exact 9.50 s (order search 3.23 s, chain by position, 11.6 -> 9.3 bits); plain 2.823 s/run; strat 3.330 s/run; is2 8.235 s/run; ce 7.550 s/run
+coast_weak_300_300.json: exact 9.38 s (order search 3.24 s, chain by position, 11.6 -> 9.3 bits); plain 2.806 s/run; strat 1.888 s/run; is2 6.063 s/run; ce 3.573 s/run
+coast_strong_300_306.json: exact 9.29 s (order search 3.19 s, chain by position, 11.6 -> 9.3 bits); plain 2.914 s/run; strat 9.471 s/run; is2 17.399 s/run; ce 11.380 s/run
+coast_strong_300_307.json: exact 9.47 s (order search 3.22 s, chain by position, 11.6 -> 9.3 bits); plain 2.795 s/run; strat 5.921 s/run; is2 12.842 s/run; ce 11.369 s/run
+coast_weak_300_301.json: exact 9.33 s (order search 3.22 s, chain by position, 11.6 -> 9.3 bits); plain 2.814 s/run; strat 1.936 s/run; is2 6.749 s/run; ce 8.853 s/run
+grid_weak_4x4_10.json: exact 0.09 s (order search 0.02 s, as built, 13.6 -> 13.6 bits); plain 0.107 s/run; strat 0.041 s/run; is2 0.048 s/run; ce 0.137 s/run
+grid_strong_4x4_10.json: exact 0.09 s (order search 0.02 s, as built, 13.6 -> 13.6 bits); plain 0.109 s/run; strat 0.049 s/run; is2 0.064 s/run; ce 0.154 s/run
+grid_strong_4x4_4.json: exact 0.09 s (order search 0.02 s, tree piece, 13.6 -> 12.9 bits); plain 0.104 s/run; strat 0.049 s/run; is2 0.067 s/run; ce 0.167 s/run
+grid_weak_4x4_9.json: exact 0.10 s (order search 0.02 s, region min-fill, 13.9 -> 13.6 bits); plain 0.114 s/run; strat 0.043 s/run; is2 0.054 s/run; ce 0.154 s/run
+grid_strong_4x4_9.json: exact 0.10 s (order search 0.02 s, region min-fill, 13.9 -> 13.6 bits); plain 0.112 s/run; strat 0.053 s/run; is2 0.073 s/run; ce 0.176 s/run
+grid_weak_4x4_4.json: exact 0.09 s (order search 0.02 s, tree piece, 13.6 -> 12.9 bits); plain 0.106 s/run; strat 0.043 s/run; is2 0.055 s/run; ce 0.152 s/run
+coast4_strong_100_101.json: exact 3.89 s (order search 1.23 s, chain by position, 25.5 -> 11.6 bits); plain 1.041 s/run; strat 0.599 s/run; is2 0.852 s/run; ce 1.171 s/run
+coast4_weak_100_103.json: exact 3.76 s (order search 1.25 s, chain by position, 25.7 -> 11.6 bits); plain 1.047 s/run; strat 0.682 s/run; is2 1.098 s/run; ce 1.478 s/run
+coast4_weak_100_102.json: exact 4.00 s (order search 1.24 s, chain by position, 26.6 -> 11.6 bits); plain 1.049 s/run; strat 0.666 s/run; is2 1.028 s/run; ce 1.394 s/run
+coast4_strong_100_100.json: exact 4.03 s (order search 1.26 s, chain by position, 25.5 -> 11.6 bits); plain 1.116 s/run; strat 0.653 s/run; is2 0.976 s/run; ce 1.325 s/run
+coast4_strong_100_107.json: exact 3.83 s (order search 1.26 s, chain by position, 26.2 -> 11.6 bits); plain 1.167 s/run; strat 0.630 s/run; is2 0.907 s/run; ce 1.253 s/run
+coast4_weak_100_105.json: exact 3.89 s (order search 1.25 s, chain by position, 25.5 -> 11.6 bits); plain 1.145 s/run; strat 0.701 s/run; is2 1.093 s/run; ce 1.433 s/run
+coast4_weak_100_109.json: exact 4.02 s (order search 1.25 s, chain by position, 26.1 -> 11.6 bits); plain 1.042 s/run; strat 0.687 s/run; is2 1.053 s/run; ce 1.417 s/run
+coast4_weak_100_108.json: exact 3.83 s (order search 1.25 s, chain by position, 25.5 -> 11.6 bits); plain 1.066 s/run; strat 0.696 s/run; is2 1.113 s/run; ce 1.465 s/run
+coast4_weak_100_104.json: exact 3.94 s (order search 1.23 s, chain by position, 25.5 -> 11.6 bits); plain 1.121 s/run; strat 0.688 s/run; is2 1.074 s/run; ce 1.425 s/run
+coast4_strong_100_106.json: exact 3.76 s (order search 1.23 s, chain by position, 25.5 -> 11.6 bits); plain 1.188 s/run; strat 0.624 s/run; is2 0.918 s/run; ce 1.255 s/run
+coast4_weak_100_107.json: exact 3.84 s (order search 1.25 s, chain by position, 26.2 -> 11.6 bits); plain 1.083 s/run; strat 0.662 s/run; is2 1.028 s/run; ce 1.372 s/run
+coast4_strong_100_105.json: exact 3.91 s (order search 1.26 s, chain by position, 25.5 -> 11.6 bits); plain 1.091 s/run; strat 0.618 s/run; is2 0.908 s/run; ce 1.251 s/run
+coast4_strong_100_109.json: exact 3.88 s (order search 1.25 s, chain by position, 26.1 -> 11.6 bits); plain 1.037 s/run; strat 0.629 s/run; is2 0.897 s/run; ce 1.242 s/run
+coast4_strong_100_108.json: exact 3.84 s (order search 1.24 s, chain by position, 25.5 -> 11.6 bits); plain 1.015 s/run; strat 0.631 s/run; is2 0.942 s/run; ce 1.279 s/run
+coast4_strong_100_104.json: exact 3.94 s (order search 1.24 s, chain by position, 25.5 -> 11.6 bits); plain 1.002 s/run; strat 0.631 s/run; is2 0.932 s/run; ce 1.263 s/run
+coast4_weak_100_106.json: exact 3.75 s (order search 1.23 s, chain by position, 25.5 -> 11.6 bits); plain 1.129 s/run; strat 0.698 s/run; is2 1.112 s/run; ce 1.461 s/run
+coast4_weak_100_101.json: exact 3.86 s (order search 1.22 s, chain by position, 25.5 -> 11.6 bits); plain 1.165 s/run; strat 0.644 s/run; is2 0.984 s/run; ce 1.304 s/run
+coast4_strong_100_103.json: exact 3.75 s (order search 1.26 s, chain by position, 25.7 -> 11.6 bits); plain 1.139 s/run; strat 0.645 s/run; is2 0.942 s/run; ce 1.299 s/run
+coast4_strong_100_102.json: exact 3.99 s (order search 1.24 s, chain by position, 26.6 -> 11.6 bits); plain 1.125 s/run; strat 0.603 s/run; is2 0.865 s/run; ce 1.221 s/run
+coast4_weak_100_100.json: exact 4.03 s (order search 1.24 s, chain by position, 25.5 -> 11.6 bits); plain 1.178 s/run; strat 0.719 s/run; is2 1.146 s/run; ce 1.491 s/run
+grid_strong_5x5_2.json: exact 0.29 s (order search 0.18 s, chain random 19, 17.8 -> 13.7 bits); plain 0.185 s/run; strat 0.094 s/run; is2 0.144 s/run; ce 0.275 s/run
+grid_weak_5x5_2.json: exact 0.30 s (order search 0.18 s, chain random 19, 17.8 -> 13.7 bits); plain 0.179 s/run; strat 0.070 s/run; is2 0.100 s/run; ce 0.228 s/run
+grid_weak_5x5_5.json: exact 0.18 s (order search 0.05 s, chain as built, 14.1 -> 14.1 bits); plain 0.171 s/run; strat 0.063 s/run; is2 0.084 s/run; ce 0.216 s/run
+grid_strong_5x5_5.json: exact 0.18 s (order search 0.05 s, chain as built, 14.1 -> 14.1 bits); plain 0.172 s/run; strat 0.079 s/run; is2 0.118 s/run; ce 0.256 s/run
+grid_strong_5x5_10.json: exact 0.23 s (order search 0.05 s, tree count, 15.0 -> 14.9 bits); plain 0.187 s/run; strat 0.098 s/run; is2 0.155 s/run; ce 0.279 s/run
+grid_weak_5x5_10.json: exact 0.23 s (order search 0.05 s, tree count, 15.0 -> 14.9 bits); plain 0.181 s/run; strat 0.075 s/run; is2 0.109 s/run; ce 0.234 s/run
+grid_strong_5x5_8.json: exact 0.28 s (order search 0.05 s, chain as built, 15.2 -> 15.2 bits); plain 0.187 s/run; strat 0.083 s/run; is2 0.125 s/run; ce 0.259 s/run
+grid_strong_5x5_4.json: exact 0.48 s (order search 0.05 s, chain as built, 15.2 -> 15.2 bits); plain 0.179 s/run; strat 0.103 s/run; is2 0.161 s/run; ce 0.306 s/run
+grid_weak_5x5_4.json: exact 0.48 s (order search 0.05 s, chain as built, 15.2 -> 15.2 bits); plain 0.184 s/run; strat 0.079 s/run; is2 0.113 s/run; ce 0.247 s/run
+grid_weak_5x5_8.json: exact 0.28 s (order search 0.05 s, chain as built, 15.2 -> 15.2 bits); plain 0.192 s/run; strat 0.066 s/run; is2 0.092 s/run; ce 0.220 s/run
+grid_weak_5x5_1.json: exact 0.22 s (order search 0.05 s, tree count, 15.2 -> 14.8 bits); plain 0.179 s/run; strat 0.071 s/run; is2 0.100 s/run; ce 0.218 s/run
+grid_strong_5x5_1.json: exact 0.22 s (order search 0.05 s, tree count, 15.2 -> 14.8 bits); plain 0.182 s/run; strat 0.094 s/run; is2 0.144 s/run; ce 0.254 s/run
+grid_weak_5x5_7.json: exact 0.33 s (order search 0.18 s, tree count, 18.0 -> 14.5 bits); plain 0.173 s/run; strat 0.067 s/run; is2 0.095 s/run; ce 0.223 s/run
+grid_strong_5x5_7.json: exact 0.33 s (order search 0.18 s, tree count, 18.0 -> 14.5 bits); plain 0.169 s/run; strat 0.087 s/run; is2 0.135 s/run; ce 0.267 s/run
+grid_strong_5x5_6.json: exact 0.72 s (order search 0.18 s, chain random 16, 19.5 -> 15.3 bits); plain 0.177 s/run; strat 0.102 s/run; is2 0.159 s/run; ce 0.306 s/run
+grid_weak_5x5_6.json: exact 0.72 s (order search 0.18 s, chain random 16, 19.5 -> 15.3 bits); plain 0.180 s/run; strat 0.076 s/run; is2 0.107 s/run; ce 0.246 s/run
+grid_weak_5x5_3.json: exact 0.27 s (order search 0.05 s, chain as built, 15.5 -> 15.5 bits); plain 0.180 s/run; strat 0.074 s/run; is2 0.108 s/run; ce 0.228 s/run
+grid_strong_5x5_3.json: exact 0.28 s (order search 0.05 s, chain as built, 15.5 -> 15.5 bits); plain 0.186 s/run; strat 0.096 s/run; is2 0.151 s/run; ce 0.278 s/run
+india_strong_36_8.json: exact 0.27 s (order search 0.09 s, tree count, 23.0 -> 10.9 bits); plain 0.281 s/run; strat 0.117 s/run; is2 0.164 s/run; ce 0.297 s/run
+india_weak_36_8.json: exact 0.27 s (order search 0.09 s, tree count, 23.0 -> 10.9 bits); plain 0.281 s/run; strat 0.131 s/run; is2 0.198 s/run; ce 0.313 s/run
+grid_weak_5x5_9.json: exact 0.96 s (order search 0.19 s, chain random 15, 17.8 -> 16.3 bits); plain 0.172 s/run; strat 0.083 s/run; is2 0.120 s/run; ce 0.255 s/run
+grid_strong_5x5_9.json: exact 0.96 s (order search 0.19 s, chain random 15, 17.8 -> 16.3 bits); plain 0.169 s/run; strat 0.102 s/run; is2 0.163 s/run; ce 0.306 s/run
+india_weak_36_6.json: exact 0.61 s (order search 0.39 s, tree count, 22.3 -> 11.6 bits); plain 0.319 s/run; strat 0.133 s/run; is2 0.196 s/run; ce 0.331 s/run
+india_strong_36_6.json: exact 0.61 s (order search 0.38 s, tree count, 22.3 -> 11.6 bits); plain 0.280 s/run; strat 0.115 s/run; is2 0.165 s/run; ce 0.311 s/run
+grid_weak_6x6_3.json: exact 1.56 s (order search 0.32 s, chain random 2, 19.0 -> 16.8 bits); plain 0.261 s/run; strat 0.113 s/run; is2 0.169 s/run; ce 0.304 s/run
+grid_strong_6x6_3.json: exact 1.54 s (order search 0.32 s, chain random 2, 19.0 -> 16.8 bits); plain 0.258 s/run; strat 0.152 s/run; is2 0.242 s/run; ce 0.369 s/run
+india_strong_36_5.json: exact 0.60 s (order search 0.38 s, tree count, 25.1 -> 13.3 bits); plain 0.277 s/run; strat 0.117 s/run; is2 0.164 s/run; ce 0.307 s/run
+india_weak_36_5.json: exact 0.60 s (order search 0.38 s, tree count, 25.1 -> 13.3 bits); plain 0.277 s/run; strat 0.133 s/run; is2 0.197 s/run; ce 0.340 s/run
+grid_weak_6x6_5.json: exact 2.19 s (order search 0.33 s, chain as built, 17.6 -> 17.6 bits); plain 0.266 s/run; strat 0.122 s/run; is2 0.183 s/run; ce 0.329 s/run
+grid_strong_6x6_5.json: exact 2.13 s (order search 0.33 s, chain as built, 17.6 -> 17.6 bits); plain 0.264 s/run; strat 0.162 s/run; is2 0.266 s/run; ce 0.409 s/run
+india_strong_36_2.json: exact 0.63 s (order search 0.38 s, tree count, 23.5 -> 12.5 bits); plain 0.282 s/run; strat 0.123 s/run; is2 0.174 s/run; ce 0.312 s/run
+india_weak_36_2.json: exact 0.63 s (order search 0.38 s, tree count, 23.5 -> 12.5 bits); plain 0.301 s/run; strat 0.138 s/run; is2 0.204 s/run; ce 0.337 s/run
+grid_strong_6x6_8.json: exact 2.12 s (order search 0.34 s, chain random 2, 20.6 -> 17.8 bits); plain 0.270 s/run; strat 0.161 s/run; is2 0.272 s/run; ce 0.394 s/run
+grid_weak_6x6_8.json: exact 2.14 s (order search 0.34 s, chain random 2, 20.6 -> 17.8 bits); plain 0.277 s/run; strat 0.122 s/run; is2 0.183 s/run; ce 0.314 s/run
+india_strong_36_3.json: exact 0.62 s (order search 0.38 s, tree count, 25.5 -> 13.2 bits); plain 0.297 s/run; strat 0.113 s/run; is2 0.153 s/run; ce 0.290 s/run
+india_weak_36_3.json: exact 0.62 s (order search 0.38 s, tree count, 25.5 -> 13.2 bits); plain 0.297 s/run; strat 0.124 s/run; is2 0.183 s/run; ce 0.312 s/run
+india_weak_36_7.json: exact 0.62 s (order search 0.38 s, tree count, 26.6 -> 12.6 bits); plain 0.300 s/run; strat 0.135 s/run; is2 0.202 s/run; ce 0.338 s/run
+india_strong_36_7.json: exact 0.62 s (order search 0.40 s, tree count, 26.6 -> 12.6 bits); plain 0.312 s/run; strat 0.120 s/run; is2 0.170 s/run; ce 0.309 s/run
+grid_weak_6x6_7.json: exact 2.53 s (order search 0.34 s, chain region min-fill, 21.5 -> 18.0 bits); plain 0.290 s/run; strat 0.116 s/run; is2 0.171 s/run; ce 0.311 s/run
+grid_strong_6x6_7.json: exact 2.45 s (order search 0.35 s, chain region min-fill, 21.5 -> 18.0 bits); plain 0.294 s/run; strat 0.158 s/run; is2 0.252 s/run; ce 0.391 s/run
+grid_strong_6x6_4.json: exact 3.16 s (order search 0.34 s, chain random 2, 19.5 -> 18.5 bits); plain 0.265 s/run; strat 0.169 s/run; is2 0.278 s/run; ce 0.418 s/run
+grid_weak_6x6_4.json: exact 3.17 s (order search 0.35 s, chain random 2, 19.5 -> 18.5 bits); plain 0.309 s/run; strat 0.128 s/run; is2 0.193 s/run; ce 0.332 s/run
+grid_strong_6x6_2.json: exact 1.69 s (order search 0.34 s, tree piece, 18.8 -> 17.5 bits); plain 0.291 s/run; strat 0.167 s/run; is2 0.270 s/run; ce 0.411 s/run
+grid_weak_6x6_2.json: exact 1.70 s (order search 0.34 s, tree piece, 18.8 -> 17.5 bits); plain 0.270 s/run; strat 0.120 s/run; is2 0.184 s/run; ce 0.321 s/run
+grid_weak_6x6_10.json: exact 3.72 s (order search 0.34 s, chain random 19, 22.6 -> 18.5 bits); plain 0.289 s/run; strat 0.111 s/run; is2 0.163 s/run; ce 0.305 s/run
+grid_strong_6x6_10.json: exact 3.66 s (order search 0.34 s, chain random 19, 22.6 -> 18.5 bits); plain 0.281 s/run; strat 0.150 s/run; is2 0.239 s/run; ce 0.381 s/run
+grid_strong_6x6_6.json: exact 2.65 s (order search 0.34 s, tree count, 21.7 -> 18.4 bits); plain 0.294 s/run; strat 0.164 s/run; is2 0.269 s/run; ce 0.416 s/run
+grid_weak_6x6_6.json: exact 2.70 s (order search 0.33 s, tree count, 21.7 -> 18.4 bits); plain 0.312 s/run; strat 0.121 s/run; is2 0.182 s/run; ce 0.328 s/run
+india_weak_36_1.json: exact 0.67 s (order search 0.39 s, tree count, 24.6 -> 13.0 bits); plain 0.301 s/run; strat 0.134 s/run; is2 0.197 s/run; ce 0.330 s/run
+grid_weak_6x6_1.json: exact 6.24 s (order search 0.36 s, chain random 6, 19.9 -> 19.2 bits); plain 0.298 s/run; strat 0.116 s/run; is2 0.172 s/run; ce 0.314 s/run
+grid_strong_6x6_1.json: exact 6.20 s (order search 0.33 s, chain random 6, 19.9 -> 19.2 bits); plain 0.280 s/run; strat 0.156 s/run; is2 0.249 s/run; ce 0.393 s/run
+india_strong_36_1.json: exact 0.67 s (order search 0.39 s, tree count, 24.6 -> 13.0 bits); plain 0.316 s/run; strat 0.117 s/run; is2 0.166 s/run; ce 0.303 s/run
+india_strong_36_9.json: exact 0.69 s (order search 0.39 s, tree count, 25.5 -> 13.3 bits); plain 0.318 s/run; strat 0.122 s/run; is2 0.174 s/run; ce 0.312 s/run
+india_weak_36_9.json: exact 0.69 s (order search 0.39 s, tree count, 25.5 -> 13.3 bits); plain 0.322 s/run; strat 0.143 s/run; is2 0.217 s/run; ce 0.352 s/run
+india_weak_36_10.json: exact 0.64 s (order search 0.38 s, tree count, 27.5 -> 11.6 bits); plain 0.292 s/run; strat 0.121 s/run; is2 0.176 s/run; ce 0.316 s/run
+india_strong_36_10.json: exact 0.64 s (order search 0.38 s, tree count, 27.5 -> 11.6 bits); plain 0.311 s/run; strat 0.111 s/run; is2 0.157 s/run; ce 0.295 s/run
+grid_weak_6x6_9.json: exact 6.27 s (order search 0.33 s, chain random 9, 21.1 -> 19.8 bits); plain 0.281 s/run; strat 0.124 s/run; is2 0.186 s/run; ce 0.332 s/run
+india_strong_36_4.json: exact 0.65 s (order search 0.39 s, tree count, 30.2 -> 11.6 bits); plain 0.320 s/run; strat 0.124 s/run; is2 0.179 s/run; ce 0.311 s/run
+grid_strong_6x6_9.json: exact 6.22 s (order search 0.33 s, chain random 9, 21.1 -> 19.8 bits); plain 0.289 s/run; strat 0.165 s/run; is2 0.269 s/run; ce 0.417 s/run
+india_weak_36_4.json: exact 0.65 s (order search 0.40 s, tree count, 30.2 -> 11.6 bits); plain 0.318 s/run; strat 0.144 s/run; is2 0.214 s/run; ce 0.340 s/run
+grid_weak_7x7_5.json: exact 7.51 s (order search 0.55 s, chain random 14, 21.6 -> 19.9 bits); plain 0.402 s/run; strat 0.171 s/run; is2 0.263 s/run; ce 0.389 s/run
+grid_strong_7x7_5.json: exact 7.57 s (order search 0.53 s, chain random 14, 21.6 -> 19.9 bits); plain 0.411 s/run; strat 0.230 s/run; is2 0.355 s/run; ce 0.479 s/run
+grid_weak_7x7_3.json: exact 11.22 s (order search 0.54 s, chain as built, 20.5 -> 20.5 bits); plain 0.395 s/run; strat 0.166 s/run; is2 0.239 s/run; ce 0.372 s/run
+grid_strong_7x7_3.json: exact 11.19 s (order search 0.54 s, chain as built, 20.5 -> 20.5 bits); plain 0.383 s/run; strat 0.220 s/run; is2 0.342 s/run; ce 0.475 s/run
+grid_strong_7x7_8.json: exact 9.71 s (order search 0.54 s, tree count, 23.1 -> 20.1 bits); plain 0.404 s/run; strat 0.251 s/run; is2 0.403 s/run; ce 0.525 s/run
+grid_weak_7x7_8.json: exact 9.66 s (order search 0.54 s, tree count, 23.1 -> 20.1 bits); plain 0.444 s/run; strat 0.188 s/run; is2 0.288 s/run; ce 0.410 s/run
+grid_strong_7x7_2.json: exact 15.91 s (order search 0.56 s, chain region min-fill, 23.1 -> 21.3 bits); plain 0.438 s/run; strat 0.233 s/run; is2 0.359 s/run; ce 0.490 s/run
+grid_weak_7x7_2.json: exact 15.87 s (order search 0.56 s, chain region min-fill, 23.1 -> 21.3 bits); plain 0.392 s/run; strat 0.173 s/run; is2 0.259 s/run; ce 0.386 s/run
+grid_weak_7x7_9.json: exact 26.41 s (order search 0.55 s, chain random 5, 24.2 -> 21.8 bits); plain 0.388 s/run; strat 0.176 s/run; is2 0.261 s/run; ce 0.375 s/run
+grid_strong_7x7_9.json: exact 26.38 s (order search 0.55 s, chain random 5, 24.2 -> 21.8 bits); plain 0.393 s/run; strat 0.238 s/run; is2 0.373 s/run; ce 0.498 s/run
+grid_strong_7x7_4.json: exact 24.01 s (order search 0.55 s, chain random 1, 24.6 -> 21.9 bits); plain 0.392 s/run; strat 0.228 s/run; is2 0.364 s/run; ce 0.491 s/run
+grid_weak_7x7_4.json: exact 17.16 s (order search 0.32 s, chain random 1, 24.6 -> 21.9 bits); plain 0.249 s/run; strat 0.101 s/run; is2 0.149 s/run; ce 0.224 s/run
+grid_weak_7x7_7.json: exact 18.34 s (order search 0.32 s, chain random 9, 24.4 -> 22.0 bits); plain 0.306 s/run; strat 0.103 s/run; is2 0.151 s/run; ce 0.223 s/run
+grid_strong_7x7_7.json: exact 18.47 s (order search 0.32 s, chain random 9, 24.4 -> 22.0 bits); plain 0.296 s/run; strat 0.142 s/run; is2 0.220 s/run; ce 0.304 s/run
+grid_strong_7x7_6.json: exact 18.85 s (order search 0.33 s, chain as built, 22.2 -> 22.2 bits); plain 0.351 s/run; strat 0.149 s/run; is2 0.216 s/run; ce 0.283 s/run
+grid_weak_7x7_6.json: exact 20.54 s (order search 0.47 s, chain as built, 22.2 -> 22.2 bits); plain 0.319 s/run; strat 0.102 s/run; is2 0.154 s/run; ce 0.224 s/run
+grid_strong_7x7_10.json: exact 32.70 s (order search 0.35 s, chain random 2, 25.3 -> 22.4 bits); plain 0.294 s/run; strat 0.123 s/run; is2 0.190 s/run; ce 0.264 s/run
+grid_weak_7x7_10.json: exact 30.97 s (order search 0.33 s, chain random 2, 25.3 -> 22.4 bits); plain 0.291 s/run; strat 0.093 s/run; is2 0.134 s/run; ce 0.207 s/run
+grid_weak_7x7_1.json: exact 35.54 s (order search 0.43 s, chain random 1, 24.4 -> 22.5 bits); plain 0.285 s/run; strat 0.100 s/run; is2 0.149 s/run; ce 0.225 s/run
+grid_strong_7x7_1.json: exact 35.06 s (order search 0.39 s, chain random 1, 24.4 -> 22.5 bits); plain 0.328 s/run; strat 0.170 s/run; is2 0.279 s/run; ce 0.355 s/run

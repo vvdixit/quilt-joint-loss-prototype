@@ -1,0 +1,7 @@
+220 pools: fit log delta*_plain = 0.70 log sqrt(nV/(PE)) +0.11 (law: slope 1); correlation 0.940
+kappa = delta* / sqrt(nV/(PE)): median 3.02, 10-90% [1.93, 4.15]; one median kappa predicts delta* within a factor 2 in 91% of pools, within 1.5 in 85%
+per-unit costs: simulation 8.05e-08 s per draw per region (10-90% 6.81e-08-1.09e-07); exact 8.26e-09 s per state per point (10-90% 5.58e-09-2.15e-08)
+  kappa, coast: median 2.31 [1.12, 3.45]
+  kappa, coast4: median 4.10 [3.61, 4.55]
+  kappa, grid: median 3.30 [2.21, 5.04]
+  kappa, india: median 3.27 [2.33, 3.87]

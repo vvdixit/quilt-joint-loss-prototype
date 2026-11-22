@@ -1,0 +1,9 @@
+grid 7x7 seed 1 tree count 23.9 piece 23.9
+grid 7x7 seed 2 tree count 25.1 piece 24.3
+grid 7x7 seed 3 tree count 23.7 piece 24.6
+grid 7x7 seed 4 tree count 24.4 piece 27.2
+grid 7x7 seed 5 tree count 21.6 piece 21.6
+india pairs bench tree count 12.9 piece 12.9
+india caps4 pairs tree count 13.9 piece 13.9
+india caps4 pairs+triples tree count 16.3 piece 16.3
+india caps4 neighbourhood tree count 20.9 piece 20.9

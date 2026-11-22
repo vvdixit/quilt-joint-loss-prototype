@@ -1,0 +1,46 @@
+load average at start: (2.3623046875, 3.14794921875, 4.34716796875)
+A. exact baselines, split-rate earthquake chain
+  n=2: Sundt 0.0004s  generic dense 0.0011s
+  n=3: Sundt 0.0021s  generic dense 0.0024s
+  n=4: Sundt 0.0089s  generic dense 0.0053s
+  n=5: Sundt 0.0348s  generic dense 0.0148s
+  n=6: Sundt 0.1321s  generic dense 0.0787s
+  n=7: Sundt 0.5152s  generic dense 0.5357s
+  n=8: Sundt 2.1954s
+  n=9: Sundt 10.8031s
+B. MPS earthquake chain, direct build
+  tol=1e-15 n=2: 0.0002s bond 5
+  tol=1e-15 n=3: 0.0006s bond 5
+  tol=1e-15 n=4: 0.0016s bond 6
+  tol=1e-15 n=5: 0.0038s bond 7
+  tol=1e-15 n=6: 0.0090s bond 8
+  tol=1e-15 n=7: 0.0183s bond 8
+  tol=1e-15 n=8: 0.0287s bond 7
+  tol=1e-15 n=9: 0.0460s bond 8
+  tol=1e-15 n=10: 0.0702s bond 8
+  tol=1e-15 n=12: 0.1279s bond 8
+  tol=1e-15 n=16: 0.3876s bond 8
+  tol=1e-15 n=20: 0.7559s bond 9
+  tol=1e-15 n=30: 2.6103s bond 8
+  tol=1e-15 n=40: 6.6643s bond 7
+  tol=1e-13 n=5: 0.0041s bond 5
+  tol=1e-13 n=10: 0.0520s bond 5
+  tol=1e-13 n=20: 0.6821s bond 6
+  tol=1e-13 n=30: 3.0182s bond 11
+  tol=1e-13 n=40: 9.1152s bond 11
+  tol=1e-13 n=60: 21.0019s bond 8
+C. two-peril split-rate MPS, cutoff 1e-13
+  n=2: 0.0018s
+  n=4: 0.0340s
+  n=6: 0.2949s
+  n=8: 1.1260s
+  n=10: 3.2695s
+  n=12: 7.3961s
+D. local shocks, exact build
+  n=10: build 0.0017s
+  n=30: build 0.0063s
+  n=100: build 0.0230s
+  n=300: build 0.0824s
+  n=1000: build 0.3251s
+  n=3000: build 1.3293s
+load average at end: (4.60498046875, 7.65087890625, 6.83642578125)

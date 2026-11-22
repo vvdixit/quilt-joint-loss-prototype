@@ -1,0 +1,39 @@
+
+n = 10 countries: 99.5% TVaR allocation (USD m); marginals identical in every configuration
+  independent                bond    1     0.0s  VaR   210.0  TVaR  237.80  sum alloc  237.80  standalone sum   739.7
+     country            1       2       5       6       9      10
+     allocation     25.35   22.21   25.35   22.21   25.35   22.21
+     standalone     74.24   73.70   74.24   73.70   74.24   73.70
+     alloc/stand.   0.342   0.301   0.342   0.301   0.342   0.301
+  ADB pairs                  bond   20    17.8s  VaR   220.0  TVaR  246.38  sum alloc  246.38  standalone sum   739.7
+     country            1       2       5       6       9      10
+     allocation     26.26   23.02   26.26   23.02   26.26   23.02
+     standalone     74.24   73.70   74.24   73.70   74.24   73.70
+     alloc/stand.   0.354   0.312   0.354   0.312   0.354   0.312
+  + cross-peril pairs        bond   30    38.5s  VaR   220.0  TVaR  247.88  sum alloc  247.88  standalone sum   739.7
+     country            1       2       5       6       9      10
+     allocation     26.41   23.17   26.41   23.17   26.41   23.17
+     standalone     74.24   73.70   74.24   73.70   74.24   73.70
+     alloc/stand.   0.356   0.314   0.356   0.314   0.356   0.314
+  + regional events          bond  189    88.8s  VaR   245.0  TVaR  279.49  sum alloc  279.49  standalone sum   759.1
+     country            1       2       5       6       9      10
+     allocation     24.18   24.99   31.91   28.56   27.86   21.07
+     standalone     75.11   75.20   76.86   75.94   75.99   74.45
+     alloc/stand.   0.322   0.332   0.415   0.376   0.367   0.283
+  + pool-wide climate year   bond  217   179.5s  VaR   245.0  TVaR  279.62  sum alloc  279.62  standalone sum   759.1
+     country            1       2       5       6       9      10
+     allocation     24.20   25.00   31.92   28.57   27.87   21.09
+     standalone     75.11   75.20   76.86   75.94   75.99   74.45
+     alloc/stand.   0.322   0.333   0.415   0.376   0.367   0.283
+
+n = 30 countries: 99.5% TVaR allocation (USD m); marginals identical in every configuration
+  independent                bond    1     0.1s  VaR   405.0  TVaR  442.04  sum alloc  442.04  standalone sum  2219.1
+     country            1       2      15      16      29      30
+     allocation     15.80   13.67   15.80   13.67   15.80   13.67
+     standalone     74.24   73.70   74.24   73.70   74.24   73.70
+     alloc/stand.   0.213   0.185   0.213   0.185   0.213   0.185
+  regional + climate year    bond   62    18.4s  VaR   445.0  TVaR  492.61  sum alloc  492.61  standalone sum  2287.1
+     country            1       2      15      16      29      30
+     allocation     14.75   14.31   17.76   15.66   16.21   12.80
+     standalone     75.11   75.20   76.86   75.94   75.99   74.45
+     alloc/stand.   0.196   0.190   0.231   0.206   0.213   0.172

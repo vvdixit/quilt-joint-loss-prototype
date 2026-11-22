@@ -1,0 +1,53 @@
+estimator  scenario          target               a          RMSE    iterates   C = RMSE x iterates x sqrt(a)
+IQAE       adb-base          E[(L-80m)+] (USD)    3.529e-03    1.6%      6560     6.24
+IQAE       adb-base          P(L>80m)             1.205e-02    2.8%      6272    19.28
+IQAE       adb-base          P(both exhausted)    3.163e-05   15.5%      7200     6.28
+IQAE       adb-base          P(both pay)          4.414e-02    0.9%      5696    10.77
+IQAE       adb-common-shock  E[(L-80m)+] (USD)    4.813e-03    1.7%      5824     6.87
+IQAE       adb-common-shock  P(L>80m)             1.607e-02    0.9%      7392     8.43
+IQAE       adb-common-shock  P(both exhausted)    4.400e-05   13.9%      7072     6.52
+IQAE       adb-common-shock  P(both pay)          5.053e-02    0.5%      6016     6.76
+IQAE       adb-independent   E[(L-80m)+] (USD)    2.141e-03    2.6%      6976     8.39
+IQAE       adb-independent   P(L>80m)             7.186e-03    1.1%      7744     7.22
+IQAE       adb-independent   P(both exhausted)    3.924e-06   71.6%      6400     9.08
+IQAE       adb-independent   P(both pay)          2.716e-02    0.6%      6848     6.77
+IQAE       adb-rain-cover    E[(L-80m)+] (USD)    2.137e-03    2.9%      6880     9.22
+IQAE       adb-rain-cover    P(L>80m)             6.997e-03    3.6%      7680    23.13
+IQAE       adb-rain-cover    P(both exhausted)    3.163e-05   16.1%      7264     6.58
+IQAE       adb-rain-cover    P(both pay)          4.414e-02    0.5%      5728     6.02
+IQAE       adb-rain-stress   E[(L-80m)+] (USD)    3.829e-03    1.6%      6208     6.15
+IQAE       adb-rain-stress   P(L>80m)             1.322e-02    0.9%      6816     7.05
+IQAE       adb-rain-stress   P(both exhausted)    6.925e-05   12.2%      6432     6.53
+IQAE       adb-rain-stress   P(both pay)          7.046e-02    0.4%      7040     7.47
+MLAE       adb-base          E[(L-80m)+] (USD)    3.529e-03    2.1%      8192    10.22
+MLAE       adb-base          P(L>80m)             1.205e-02    1.1%      8192     9.89
+MLAE       adb-base          P(both exhausted)    3.163e-05   20.6%      8192     9.49
+MLAE       adb-base          P(both pay)          4.414e-02    0.6%      8192    10.33
+MLAE       adb-common-shock  E[(L-80m)+] (USD)    4.813e-03    2.3%      8192    13.07
+MLAE       adb-common-shock  P(L>80m)             1.607e-02    1.0%      8192    10.38
+MLAE       adb-common-shock  P(both exhausted)    4.400e-05   17.4%      8192     9.46
+MLAE       adb-common-shock  P(both pay)          5.053e-02    0.5%      8192     9.21
+MLAE       adb-independent   E[(L-80m)+] (USD)    2.141e-03    7.3%      8192    27.67
+MLAE       adb-independent   P(L>80m)             7.186e-03    1.5%      8192    10.42
+MLAE       adb-independent   P(both exhausted)    3.924e-06   57.8%      8192     9.38
+MLAE       adb-independent   P(both pay)          2.716e-02    0.8%      8192    10.80
+MLAE       adb-rain-cover    E[(L-80m)+] (USD)    2.137e-03    7.2%      8192    27.27
+MLAE       adb-rain-cover    P(L>80m)             6.997e-03    1.4%      8192     9.59
+MLAE       adb-rain-cover    P(both exhausted)    3.163e-05   20.3%      8192     9.35
+MLAE       adb-rain-cover    P(both pay)          4.414e-02    0.6%      8192    10.33
+MLAE       adb-rain-stress   E[(L-80m)+] (USD)    3.829e-03    1.8%      8192     9.12
+MLAE       adb-rain-stress   P(L>80m)             1.322e-02    1.0%      8192     9.42
+MLAE       adb-rain-stress   P(both exhausted)    6.925e-05   14.5%      8192     9.88
+MLAE       adb-rain-stress   P(both pay)          7.046e-02    0.6%      8192    13.05
+median C, MLAE: 10.06  (range 9.12-27.67; ideal pi = 3.14)
+median C, IQAE: 6.96  (range 6.02-23.13; ideal pi = 3.14)
+
+used: C = 6.96 (the better estimator's median), so quantum times x 2.22 and break-even probabilities x 0.204
+
+Table 7 rescaled (qae_real.txt 'all of the above' rows, QAE at 1e5 / 1e6 / 1e8 T/s):
+  break-even a (1e5 / 1e6 / 1e8): 2e-10 / 2e-08 / 2e-04  ->  4e-11 / 4e-09 / 4e-05
+  7 h / 42 min / 25 s  ->  16 h / 1.6 h / 56 s
+  break-even a (1e5 / 1e6 / 1e8): 7e-10 / 7e-08 / 7e-04  ->  1e-10 / 1e-08 / 1e-04
+  1.5 d / 3.5 h / 2.1 min  ->  3.3 d / 7.8 h / 4.7 min
+  break-even a (1e5 / 1e6 / 1e8): 3e-09 / 3e-07 / 3e-03  ->  6e-10 / 6e-08 / 6e-04
+  13 h / 1.3 h / 46 s  ->  1.2 d / 2.8 h / 1.7 min

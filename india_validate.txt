@@ -1,0 +1,13 @@
+southern sub-map: Puducherry, Mahārāshtra, Tamil Nādu, Telangāna, Andhra Pradesh, Karnātaka, Goa, Kerala
+1. exact elimination vs compressed MPS (cutoff 1e-13), southern sub-map, caps of 4
+   pairs         : width 13.9 bits, MPS bond  16; max |exact - MPS| = 1.4e-13; P(>=3) exact 3.556107e-03
+   neighbourhood : width 16.3 bits, MPS bond  59; max |exact - MPS| = 8.2e-14; P(>=3) exact 1.072370e-02
+   pairs+triples : width 27.9 bits, MPS bond  22; max |exact - MPS| = 1.3e-13; P(>=3) exact 4.575537e-03
+
+2. whole of India, neighbourhood shocks, exact elimination with the counter saturated at 3
+   P(>=3 exhausted) exact = 1.524246e-01 (width 23.2 bits, 18 s); MPS gave 1.524e-01
+
+3. whole of India, compressed MPS, caps of 4: P(>= k exhausted)
+   independent   : P(>=3) 1.3926e-01  P(>=6) 1.6810e-03  P(>=10) 3.9638e-07
+   pairs         : P(>=3) 1.4454e-01  P(>=6) 2.4741e-03  P(>=10) 1.4196e-06  (bond 172)
+   pairs+triples : P(>=3) 1.4653e-01  P(>=6) 3.0395e-03  P(>=10) 2.9806e-06  (bond 238)

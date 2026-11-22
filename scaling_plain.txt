@@ -1,0 +1,18 @@
+(a) unconditional fraction of paying regions, coasts
+  strong n=30: mean P(X_i>0) 0.125, 1/p-bar 8.02
+  strong n=100: mean P(X_i>0) 0.135, 1/p-bar 7.38
+  strong n=300: mean P(X_i>0) 0.125, 1/p-bar 8.03
+  strong n=1000: mean P(X_i>0) 0.125, 1/p-bar 8.01
+  strong n=3000: mean P(X_i>0) 0.122, 1/p-bar 8.19
+  weak n=30: mean P(X_i>0) 0.125, 1/p-bar 8.02
+  weak n=100: mean P(X_i>0) 0.135, 1/p-bar 7.38
+  weak n=300: mean P(X_i>0) 0.125, 1/p-bar 8.03
+  weak n=1000: mean P(X_i>0) 0.125, 1/p-bar 8.01
+  weak n=3000: mean P(X_i>0) 0.122, 1/p-bar 8.19
+(b) plain simulation / exact, every share at 1% (bench3, ten pools per cell)
+  strong n=30: plain/exact median 184; plain draws for every share 1.03e+07
+  strong n=100: plain/exact median 196; plain draws for every share 1.87e+07
+  strong n=300: plain/exact median 87; plain draws for every share 2.81e+07
+  weak n=30: plain/exact median 238; plain draws for every share 1.11e+07
+  weak n=100: plain/exact median 228; plain draws for every share 2.08e+07
+  weak n=300: plain/exact median 86; plain draws for every share 2.93e+07

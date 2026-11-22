@@ -1,0 +1,9 @@
+n=10, Y=40 years, 30 replications: exact MLE     rel. RMSE window  31.6%, pool 150.2%; median bias  +3.2%, -40.4%
+n=10, Y=40 years, 30 replications: exact moments rel. RMSE window  83.1%, pool 172.1%; median bias -98.7%, -100.0%
+   (763 s total; 223 likelihood evaluations per MLE fit)
+n=10, Y=200 years, 30 replications: exact MLE     rel. RMSE window  16.2%, pool  90.5%; median bias  +0.3%, +12.8%
+n=10, Y=200 years, 30 replications: exact moments rel. RMSE window  30.7%, pool 118.8%; median bias -11.7%, -19.1%
+   (604 s total; 124 likelihood evaluations per MLE fit)
+n=10, Y=1000 years, 30 replications: exact MLE     rel. RMSE window   6.5%, pool  34.8%; median bias  -0.7%,  +3.7%
+n=10, Y=1000 years, 30 replications: exact moments rel. RMSE window  10.5%, pool  49.2%; median bias  -2.8%,  +0.9%
+   (582 s total; 83 likelihood evaluations per MLE fit)

@@ -1,0 +1,8 @@
+n=8: intermediate bond dimension (per mode, aux index carried) and timing; Fourier vs Mellin-Barnes nodes
+ m          nodes    J         chi_int per mode  chi    time  rel.diff
+ 2  MB h=.25 N=80  162                  [4, 16]   16    6.6s   5.3e-04
+ 2   Fourier J=60  122                  [4, 16]   16    3.5s   8.6e-07
+ 2   Fourier J=80  162                  [4, 16]   16    7.0s   2.9e-06
+ 3  MB h=.25 N=80  162              [4, 16, 64]   57   83.4s   6.9e-04
+ 3   Fourier J=60  122              [4, 16, 64]   58   48.8s   2.6e-06
+ 3   Fourier J=80  162              [4, 16, 64]   57   81.2s   8.1e-08

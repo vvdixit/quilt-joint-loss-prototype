@@ -1,0 +1,7 @@
+t1 6.25: 106 vectors; width 13.9 bits; exact 4.08 s (search 1.02); VaR 52m, TVaR 64.86m; units with allocation >= USD 1m: 12; largest: Ladākh 10.3, Assam 10.0, Jammu and Kashmīr 9.9, Himāchal Pradesh 5.5, Uttarākhand 4.8, Arunāchal Pradesh 4.7
+  plain simulation, every share within max(1%, USD 0.1m): ~23 s (vs exact 4.1 s)
+  plain simulation, every share within max(3%, USD 0.1m): ~8 s (vs exact 4.1 s)
+  plain simulation, every share within max(10%, USD 0.1m): ~3 s (vs exact 4.1 s)
+  conditional MC on multi-unit counts (stratified, 2000 draws/run 0.50 s + setup 0.04 s): every share within max(1.0%, USD 0.1m) ~6.3 s (vs exact 4.1 s)
+  conditional MC on multi-unit counts (stratified, 2000 draws/run 0.50 s + setup 0.04 s): every share within max(0.3%, USD 0.1m) ~6.3 s (vs exact 4.1 s)
+  conditional MC on multi-unit counts (stratified, 2000 draws/run 0.50 s + setup 0.04 s): every share within max(0.1%, USD 0.1m) ~6.3 s (vs exact 4.1 s)

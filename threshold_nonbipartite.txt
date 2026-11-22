@@ -1,0 +1,16 @@
+non-bipartite random 3-regular shock graphs; threshold p = 0.2
+1. integrated autocorrelation time of the number of absent shocks (sweeps), median of 4 graphs
+  m= 24 ( 36 regions): p=0.5:     1.6  p=0.35:     1.9  p=0.25:     2.5  p=0.2:     3.1  p=0.15:     6.8  p=0.1:    16.6  p=0.07:    33.0  p=0.05:    44.1
+  m= 48 ( 72 regions): p=0.5:     1.6  p=0.35:     2.1  p=0.25:     3.3  p=0.2:     3.7  p=0.15:     6.4  p=0.1:    14.0  p=0.07:    27.4  p=0.05:    47.4
+  m= 96 (144 regions): p=0.5:     1.7  p=0.35:     2.1  p=0.25:     3.1  p=0.2:     4.7  p=0.15:     7.1  p=0.1:    21.6  p=0.07:    57.5  p=0.05:    55.6
+  m=192 (288 regions): p=0.5:     1.7  p=0.35:     2.0  p=0.25:     2.8  p=0.2:     4.2  p=0.15:     6.3  p=0.1:    27.0  p=0.07:    33.6  p=0.05:   225.5
+
+2. annealed MCMC estimate of P(all exhausted) at a fixed budget vs exact (5 graphs, m = 48)
+  p= 0.50: rel. error median -2.2%, range [-9.4%, +17.0%]
+  p= 0.35: rel. error median +2.3%, range [-4.7%, +28.1%]
+  p= 0.25: rel. error median -7.4%, range [-14.3%, +27.9%]
+  p= 0.20: rel. error median -6.1%, range [-14.7%, +3.3%]
+  p= 0.15: rel. error median +5.6%, range [-10.6%, +41.7%]
+  p= 0.10: rel. error median +2.2%, range [-20.9%, +21.2%]
+  p= 0.07: rel. error median -6.1%, range [-15.2%, +4.1%]
+  p= 0.05: rel. error median -0.7%, range [-16.9%, +17.0%]

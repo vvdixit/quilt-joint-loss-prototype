@@ -1,0 +1,9 @@
+validation: MPS allocation vs brute force on the dense joint distribution (n = 3, 4)
+  n=3 ADB pairs                  TVaR  133.4463 vs  133.4463m; max |alloc diff| 1.3e-04 USD; sum alloc - TVaR 0.0e+00
+  n=3 + cross-peril pairs        TVaR  134.3968 vs  134.3968m; max |alloc diff| 3.4e-04 USD; sum alloc - TVaR 0.0e+00
+  n=3 + regional events          TVaR  145.8260 vs  145.8260m; max |alloc diff| 4.0e-04 USD; sum alloc - TVaR 0.0e+00
+  n=3 + pool-wide climate year   TVaR  145.8294 vs  145.8294m; max |alloc diff| 4.1e-04 USD; sum alloc - TVaR 3.0e-08
+  n=4 ADB pairs                  TVaR  148.6598 vs  148.6598m; max |alloc diff| 2.1e-04 USD; sum alloc - TVaR 0.0e+00
+  n=4 + cross-peril pairs        TVaR  149.4527 vs  149.4527m; max |alloc diff| 1.2e-03 USD; sum alloc - TVaR -3.0e-08
+  n=4 + regional events          TVaR  164.1148 vs  164.1148m; max |alloc diff| 2.0e-03 USD; sum alloc - TVaR 6.0e-08
+  n=4 + pool-wide climate year   TVaR  164.1246 vs  164.1246m; max |alloc diff| 2.1e-03 USD; sum alloc - TVaR 0.0e+00

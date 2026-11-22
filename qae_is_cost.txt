@@ -1,0 +1,8 @@
+probability targets  : extra per Grover iterate   7588 Toffoli + 80 rotations =    34144 T; about 160 extra logical qubits
+expectation targets  : extra per Grover iterate   8008 Toffoli + 80 rotations =    35824 T; about 180 extra logical qubits
+Reference: the bond's plain iterate costs 2.9-3.9e4 T and 49 logical qubits (qae_real.txt).
+
+weight alone, one application of A: about 22764 two-qubit gates (Toffoli = 6 CX)
+  two-qubit error 1e-03: surviving signal ~ 1.3e-10 at k = 0, 2.1e-30 at k = 1
+  two-qubit error 1e-04: surviving signal ~ 0.1 at k = 0, 0.0011 at k = 1
+  two-qubit error 1e-05: surviving signal ~ 0.8 at k = 0, 0.51 at k = 1

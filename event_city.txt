@@ -1,0 +1,4 @@
+stochastic catalogue 50000 years
+city level: 625 distinct vectors, 531 multi-city, 236 footprints; paying events 0.180/yr; max cities per event 15
+exact event set, min-fill: largest table 2^113.8 (29.9 s planning)
+footprint groups (236): largest table 2^120.7

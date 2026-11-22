@@ -1,0 +1,6 @@
+n=   10 bond 25 build best-of-5 0.0022s
+n=   30 bond 25 build best-of-5 0.0083s  slope 1.23
+n=  100 bond 25 build best-of-5 0.0321s  slope 1.12
+n=  300 bond 25 build best-of-5 0.1114s  slope 1.13
+n= 1000 bond 25 build best-of-5 0.4355s  slope 1.13
+n= 3000 bond 25 build best-of-5 2.5729s  slope 1.62

@@ -1,0 +1,4 @@
+load average at start: (5.1552734375, 5.26953125, 5.6357421875)
+conditioning on shock counts n=2: 0.0002s
+conditioning on shock counts n=3: 0.0019s
+conditioning on shock counts n=4: 0.3894s

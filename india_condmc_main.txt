@@ -1,0 +1,6 @@
+./india_condmc_main.py:13: RuntimeWarning: invalid value encountered in divide
+  f"({float(hy['tv']) / tvR - 1:+.1%}), allocations {np.min(hy['A'] / AR - 1):+.1%} to {np.max(hy['A'] / AR - 1):+.1%} (units >= USD 1m)", flush=True)
+reference (conditional MC, 200,000 draws, 48 s): VaR 192m, TVaR 246.63m; hybrid N<=1: TVaR 225.76m (-8.5%), allocations +nan% to +nan% (units >= USD 1m)
+conditional MC (4000 draws/run, 0.89 s): every share within max(1%, USD 0.1m) ~128 s (reference error ~14% of a run's RMSE)
+conditional MC (4000 draws/run, 0.89 s): every share within max(3%, USD 0.1m) ~59 s (reference error ~14% of a run's RMSE)
+hybrid N<=1 vs reference, units with allocation >= USD 1m (23): -12.9% to -1.2%, median -8.6%

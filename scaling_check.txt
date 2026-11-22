@@ -1,0 +1,28 @@
+(a) plain simulation: observed per-draw relative variance of each allocation vs the bound (1/pi_i - 1)/(1 - alpha)
+pool                            n E[J|tail]  (n/E[J|t]-1)/(1-a) obs. worst region | obs/bound, median    min |  regions with obs >= bound
+coast_strong_10                10      4.78                 218              1901 |              1.14   0.72 |    9 of 10 (within 20%)
+coast_strong_30                30     10.52                 370              1411 |              1.41   0.64 |   27 of 30 (within 20%)
+coast_strong_100              100     25.79                 575              3506 |              1.28   0.68 |   94 of 100 (within 20%)
+coast_strong_300              300     57.00                 853              6226 |              1.27   0.38 |  278 of 300 (within 20%)
+coast_weak_10                  10      4.29                 266              2047 |              1.49   0.84 |   10 of 10 (within 20%)
+coast_weak_30                  30      9.56                 427              2955 |              1.26   0.91 |   30 of 30 (within 20%)
+coast_weak_100                100     23.93                 636              5683 |              1.30   0.54 |   98 of 100 (within 20%)
+coast_weak_300                300     54.05                 910              5010 |              1.21   0.40 |  272 of 300 (within 20%)
+coast4_strong_30               30     11.44                 325              2698 |              1.36   0.86 |   30 of 30 (within 20%)
+coast4_strong_100             100     27.12                 538              2217 |              1.28   0.37 |   97 of 100 (within 20%)
+coast4_weak_30                 30     11.84                 307              1587 |              1.30   0.71 |   29 of 30 (within 20%)
+coast4_weak_100               100     27.92                 516              2274 |              1.23   0.64 |   95 of 100 (within 20%)
+grid_strong_4x4                16      5.97                 336              1722 |              1.32   0.76 |   15 of 16 (within 20%)
+grid_strong_5x5                25      7.82                 440              2021 |              1.25   0.94 |   25 of 25 (within 20%)
+grid_strong_6x6                36     10.17                 508              1516 |              1.40   0.76 |   35 of 36 (within 20%)
+grid_strong_7x7                49     12.91                 559              2366 |              1.32   0.63 |   45 of 49 (within 20%)
+grid_weak_4x4                  16      5.62                 369              1791 |              1.38   1.02 |   15 of 15 (within 20%)
+grid_weak_5x5                  25      7.39                 477              2770 |              1.29   0.81 |   25 of 25 (within 20%)
+grid_weak_6x6                  36      9.63                 548              1984 |              1.26   0.65 |   35 of 36 (within 20%)
+grid_weak_7x7                  49     12.36                 593              5194 |              1.20   0.72 |   48 of 49 (within 20%)
+india_strong_36                36      9.47                 560              1704 |              1.32   0.56 |   34 of 36 (within 20%)
+india_weak_36                  36      9.79                 535              2530 |              1.16   0.53 |   34 of 36 (within 20%)
+
+(b) growth with the number of regions on coasts (bench3, medians over pools): slope of log time against log n
+  coast weak n = [30, 100, 300]: exact time slope 2.24; CPU per cross-entropy draw slope 1.20; draws needed for every share to 1% (best estimator, in cross-entropy draw units) slope 0.81
+  coast strong n = [30, 100, 300]: exact time slope 2.23; CPU per cross-entropy draw slope 1.35; draws needed for every share to 1% (best estimator, in cross-entropy draw units) slope 0.68

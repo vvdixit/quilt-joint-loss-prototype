@@ -1,0 +1,56 @@
+# Note (21 Nov 2026): the 'deepest circuit for +-10%' lines below assume one circuit at the ideal constant pi. The proposal (Table 5,
+# p. 10) uses deepest_circuit.txt instead: our estimator's schedule (maximum likelihood, >= 64 shots per depth, measured constant).
+=== Part 1: full-resolution circuit, transpiled to {cx, rz, sx, x} ===
+loader: max |p - p_annual| on the 8-qubit statevector = 2.0e-13
+
+block                                      | all-to-all: qubits      cx   depth 2q depth | heavy-hex: qubits      cx   depth 2q depth
+loader, one annual register (8 qubits)     |                  8      58     262       57 |                 8      87     298       74
+oracle, joint_attach                       |                 44    1038    1487      721 |                51    2508    2998     1536
+Grover iterate, joint_attach               |                 47    1656    2495     1042 |                52    4488    5041     2300
+    deepest circuit for +-10% (k = 20): about 3.3e+04 cx all-to-all, 9.0e+04 cx heavy-hex
+oracle, loss_exceeds                       |                 49    1107    1669      816 |                53    2659    3322     1688
+Grover iterate, loss_exceeds               |                 52    1725    2677     1137 |                59    4876    5739     2711
+    deepest circuit for +-10% (k = 39): about 6.7e+04 cx all-to-all, 1.9e+05 cx heavy-hex
+oracle, both_exhausted                     |                 41     890    1324      646 |                43    1879    2661     1278
+Grover iterate, both_exhausted             |                 47    1508    2332      967 |                52    4202    4529     2184
+    deepest circuit for +-10% (k = 914): about 1.4e+06 cx all-to-all, 3.8e+06 cx heavy-hex
+(7 s)
+
+=== Part 2: coarse joint-attachment circuit (exact encoding of the target), k = 0..3 ===
+prepared amplitude a = 4.413777e-02; exact joint attachment = 4.413777e-02; rel. diff 4.4e-16
+
+all-to-all: k=0: 8 qubits, 29 cx, 2q depth 20; k=1: 8 qubits, 120 cx, 2q depth 77; k=2: 8 qubits, 211 cx, 2q depth 134; k=3: 8 qubits, 302 cx, 2q depth 191
+  no noise                               P(good) k=0..3: 0.0441 0.3519 0.7596 0.9921  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE   3.9% (bias  +0.5%) | Monte Carlo at equal queries  7.4%
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE   1.6% (bias  +0.1%) | Monte Carlo at equal queries  3.7%
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE   0.8% (bias  -0.0%) | Monte Carlo at equal queries  1.8%
+  2q error 1e-3, 1q 1e-4, readout 5e-3   P(good) k=0..3: 0.0481 0.3362 0.6766 0.8392  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE  29.1% (bias -29.0%) | Monte Carlo at equal queries  7.4% | noise-aware fit: RMSE   7.3% (bias  -2.4%)
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE  29.0% (bias -28.9%) | Monte Carlo at equal queries  3.7% | noise-aware fit: RMSE   4.2% (bias  -2.3%)
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE  28.9% (bias -28.9%) | Monte Carlo at equal queries  1.8% | noise-aware fit: RMSE   2.9% (bias  -2.1%)
+  2q error 3e-3, 1q 3e-4, readout 1e-2   P(good) k=0..3: 0.0551 0.3132 0.5546 0.6294  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE  49.3% (bias -49.2%) | Monte Carlo at equal queries  7.4% | noise-aware fit: RMSE  11.3% (bias  -5.6%)
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE  49.1% (bias -49.1%) | Monte Carlo at equal queries  3.7% | noise-aware fit: RMSE   7.8% (bias  -5.8%)
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE  49.2% (bias -49.1%) | Monte Carlo at equal queries  1.8% | noise-aware fit: RMSE   6.5% (bias  -6.0%)
+  2q error 1e-2, 1q 1e-3, readout 2e-2   P(good) k=0..3: 0.0775 0.2725 0.3516 0.3411  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE  69.7% (bias -69.7%) | Monte Carlo at equal queries  7.4% | noise-aware fit: RMSE  22.2% (bias -16.4%)
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE  69.7% (bias -69.7%) | Monte Carlo at equal queries  3.7% | noise-aware fit: RMSE  20.1% (bias -18.5%)
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE  69.7% (bias -69.7%) | Monte Carlo at equal queries  1.8% | noise-aware fit: RMSE  18.8% (bias -18.4%)
+
+heavy-hex: k=0: 11 qubits, 58 cx, 2q depth 38; k=1: 10 qubits, 269 cx, 2q depth 160; k=2: 12 qubits, 477 cx, 2q depth 325; k=3: 10 qubits, 658 cx, 2q depth 405
+  no noise                               P(good) k=0..3: 0.0441 0.3519 0.7596 0.9921  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE   4.1% (bias  +0.6%) | Monte Carlo at equal queries  7.4%
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE   1.6% (bias  +0.1%) | Monte Carlo at equal queries  3.7%
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE   0.8% (bias  -0.0%) | Monte Carlo at equal queries  1.8%
+  2q error 1e-3, 1q 1e-4, readout 5e-3   P(good) k=0..3: 0.0509 0.3230 0.5985 0.7105  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE  42.4% (bias -42.4%) | Monte Carlo at equal queries  7.4% | noise-aware fit: RMSE   9.2% (bias  -4.9%)
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE  42.4% (bias -42.4%) | Monte Carlo at equal queries  3.7% | noise-aware fit: RMSE   6.4% (bias  -4.4%)
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE  42.4% (bias -42.4%) | Monte Carlo at equal queries  1.8% | noise-aware fit: RMSE   4.4% (bias  -3.9%)
+  2q error 3e-3, 1q 3e-4, readout 1e-2   P(good) k=0..3: 0.0635 0.2889 0.4220 0.4378  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE  63.6% (bias -63.5%) | Monte Carlo at equal queries  7.4% | noise-aware fit: RMSE  17.2% (bias -11.8%)
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE  63.4% (bias -63.4%) | Monte Carlo at equal queries  3.7% | noise-aware fit: RMSE  13.6% (bias -11.6%)
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE  63.5% (bias -63.5%) | Monte Carlo at equal queries  1.8% | noise-aware fit: RMSE  12.0% (bias -11.6%)
+  2q error 1e-2, 1q 1e-3, readout 2e-2   P(good) k=0..3: 0.1043 0.2582 0.2741 0.2638  (ideal 0.0441 0.3519 0.7596 0.9921)
+        250 shots per k (  4000 queries): amplitude-estimation rel. RMSE  74.6% (bias -74.6%) | Monte Carlo at equal queries  7.4% | noise-aware fit: RMSE  45.2% (bias -27.0%)
+       1000 shots per k ( 16000 queries): amplitude-estimation rel. RMSE  74.6% (bias -74.6%) | Monte Carlo at equal queries  3.7% | noise-aware fit: RMSE  29.8% (bias -23.6%)
+       4000 shots per k ( 64000 queries): amplitude-estimation rel. RMSE  74.6% (bias -74.6%) | Monte Carlo at equal queries  1.8% | noise-aware fit: RMSE  23.8% (bias -22.0%)

@@ -1,0 +1,30 @@
+R = 500; N = 16384; RMSE % [95% bootstrap]; best classical chosen per cell after the fact
+
+  adb-base          E[L] (USD)          | best classical   0.22% [ 0.20, 0.23] (brief sobol     ) | IS-MLAE   0.14% WIN  | IS-IQAE   0.37% [ 0.11, 0.58] tie 
+  adb-base          P(both pay)         | best classical   1.70% [ 1.59, 1.81] (brief sobol     ) | IS-MLAE   0.52% WIN  | IS-IQAE   0.43% [ 0.38, 0.49] WIN 
+  adb-base          P(L>80m)            | best classical   2.01% [ 1.89, 2.13] (L^3 lam 0.3     ) | IS-MLAE   0.52% WIN  | IS-IQAE   1.85% [ 0.40, 3.15] tie 
+  adb-base          E[(L-80m)+] (USD)   | best classical   1.42% [ 1.33, 1.52] (L^4 lam 0.5     ) | IS-MLAE   0.78% WIN  | IS-IQAE   1.31% [ 0.61, 2.07] tie 
+  adb-base          P(both exhausted)   | best classical  12.42% [11.69,13.17] (L^6 lam 0.5     ) | IS-MLAE   7.74% WIN  | IS-IQAE   5.55% [ 5.19, 5.91] WIN 
+  adb-independent   E[L] (USD)          | best classical   0.22% [ 0.20, 0.23] (brief sobol     ) | IS-MLAE   0.13% WIN  | IS-IQAE   0.46% [ 0.11, 0.77] tie 
+  adb-independent   P(both pay)         | best classical   2.21% [ 2.09, 2.34] (L^1 lam 0.4     ) | IS-MLAE   0.63% WIN  | IS-IQAE   0.52% [ 0.49, 0.55] WIN 
+  adb-independent   P(L>80m)            | best classical   2.49% [ 2.34, 2.64] (L^2 lam 0.5     ) | IS-MLAE   0.72% WIN  | IS-IQAE   0.63% [ 0.56, 0.71] WIN 
+  adb-independent   E[(L-80m)+] (USD)   | best classical   1.69% [ 1.58, 1.79] (L^3 lam 0.5     ) | IS-MLAE   0.99% WIN  | IS-IQAE   1.17% [ 0.87, 1.58] WIN 
+  adb-independent   P(both exhausted)   | best classical  26.67% [24.89,28.49] (L^6 lam 0.5     ) | IS-MLAE  22.33% WIN  | IS-IQAE  17.05% [15.99,18.12] WIN 
+  adb-common-shock  E[L] (USD)          | best classical   0.22% [ 0.21, 0.24] (brief sobol     ) | IS-MLAE   0.13% WIN  | IS-IQAE   0.11% [ 0.10, 0.13] WIN 
+  adb-common-shock  P(both pay)         | best classical   1.52% [ 1.42, 1.62] (brief sobol     ) | IS-MLAE   0.47% WIN  | IS-IQAE   0.46% [ 0.37, 0.57] WIN 
+  adb-common-shock  P(L>80m)            | best classical   1.82% [ 1.71, 1.92] (L^3 lam 0.5     ) | IS-MLAE   0.47% WIN  | IS-IQAE   0.71% [ 0.39, 1.06] WIN 
+  adb-common-shock  E[(L-80m)+] (USD)   | best classical   1.33% [ 1.25, 1.41] (L^4 lam 0.3     ) | IS-MLAE   0.62% WIN  | IS-IQAE   0.52% [ 0.47, 0.57] WIN 
+  adb-common-shock  P(both exhausted)   | best classical  12.63% [11.77,13.52] (L^6 lam 0.5     ) | IS-MLAE   6.74% WIN  | IS-IQAE   5.14% [ 4.80, 5.48] WIN 
+  adb-rain-stress   E[L] (USD)          | best classical   0.20% [ 0.19, 0.22] (brief sobol     ) | IS-MLAE   0.13% WIN  | IS-IQAE   0.22% [ 0.11, 0.33] tie 
+  adb-rain-stress   P(both pay)         | best classical   1.30% [ 1.22, 1.38] (brief sobol     ) | IS-MLAE   0.50% WIN  | IS-IQAE   0.72% [ 0.35, 1.10] WIN 
+  adb-rain-stress   P(L>80m)            | best classical   1.92% [ 1.79, 2.04] (L^3 lam 0.3     ) | IS-MLAE   0.52% WIN  | IS-IQAE   0.44% [ 0.41, 0.47] WIN 
+  adb-rain-stress   E[(L-80m)+] (USD)   | best classical   1.47% [ 1.38, 1.57] (L^3 lam 0.5     ) | IS-MLAE   0.75% WIN  | IS-IQAE   0.60% [ 0.55, 0.65] WIN 
+  adb-rain-stress   P(both exhausted)   | best classical   8.07% [ 7.59, 8.53] (L^6 lam 0.5     ) | IS-MLAE   7.45% WIN  | IS-IQAE   4.67% [ 4.37, 4.98] WIN 
+  adb-rain-cover    E[L] (USD)          | best classical   0.22% [ 0.20, 0.23] (brief sobol     ) | IS-MLAE   0.13% WIN  | IS-IQAE   0.12% [ 0.11, 0.15] WIN 
+  adb-rain-cover    P(both pay)         | best classical   1.70% [ 1.59, 1.81] (brief sobol     ) | IS-MLAE   0.42% WIN  | IS-IQAE   0.43% [ 0.37, 0.51] WIN 
+  adb-rain-cover    P(L>80m)            | best classical   1.90% [ 1.78, 2.03] (L^3 lam 0.5     ) | IS-MLAE   0.70% WIN  | IS-IQAE   0.67% [ 0.56, 0.82] WIN 
+  adb-rain-cover    E[(L-80m)+] (USD)   | best classical   1.58% [ 1.48, 1.68] (L^4 lam 0.5     ) | IS-MLAE   1.09% WIN  | IS-IQAE   0.93% [ 0.87, 0.98] WIN 
+  adb-rain-cover    P(both exhausted)   | best classical   7.52% [ 7.08, 7.97] (L^4 lam 0.5     ) | IS-MLAE   8.08% LOSS | IS-IQAE   6.21% [ 5.63, 6.87] WIN 
+
+  tally: {'IS-MLAE': {'WIN ': 24, 'tie ': 0, 'LOSS': 1}, 'IS-IQAE': {'WIN ': 20, 'tie ': 5, 'LOSS': 0}}
+  (IS-MLAE verdict compares its point RMSE with the classical interval; its own interval is in quantum_is25 only as a point)

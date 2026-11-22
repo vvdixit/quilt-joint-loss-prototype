@@ -1,0 +1,2 @@
+non-fatal shocks by Poisson marking vs dense exp(tG) of the non-fatal generator, 30 random pools:
+  max absolute difference: {'all': '2.5e-16', 'count': '4.7e-16', 'loss': '2.5e-16', 'alloc': '4.8e-15'}

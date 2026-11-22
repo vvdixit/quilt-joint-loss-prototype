@@ -1,0 +1,14 @@
+Copyright (c) 2026 Vinayak Dixit and Divya Nair (Team Quilt, UNSW Sydney). All rights reserved.
+
+This package is provided to the Asian Development Bank (ADB) and its Challenge partners solely for the evaluation of the
+ADB Quantum Innovation Challenge: Joint-Loss Modelling for Disaster Risk Financing. It may be copied and run for that
+purpose only. Any other use, publication or redistribution, in whole or in part, needs the authors' written permission.
+
+Confidential content: files that use the model parameters and reference values of the Challenge brief (among them
+adb_model.py, adb_check.py, adb_check.txt and the scripts that import adb_model or reproduce the bond) contain material
+covered by the Challenge non-disclosure terms.
+
+Unpublished research: the results in this package support manuscripts in preparation; please do not cite or circulate them
+without the authors' agreement.
+
+Third-party data in data/ remain under their own terms (see README.md, section Data).

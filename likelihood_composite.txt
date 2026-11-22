@@ -1,0 +1,10 @@
+check n=5: pair tables vs full joint, max |diff| 3.3e-16
+n=10, Y=40 years, 30 replications: pairwise, all pairs  rel. RMSE window  32.0%, pool 156.2%; median bias  +4.2%, -85.8%
+n=10, Y=40 years, 30 replications: pairwise, adjacent   rel. RMSE window  50.3%, pool 188.0%; median bias -14.6%,  +5.1%
+   (259 s)
+n=10, Y=200 years, 30 replications: pairwise, all pairs  rel. RMSE window  16.9%, pool  87.4%; median bias  +3.0%, -21.6%
+n=10, Y=200 years, 30 replications: pairwise, adjacent   rel. RMSE window  40.9%, pool 161.9%; median bias  -8.1%, +13.0%
+   (195 s)
+n=10, Y=1000 years, 30 replications: pairwise, all pairs  rel. RMSE window   7.9%, pool  38.2%; median bias  -1.0%,  -1.1%
+n=10, Y=1000 years, 30 replications: pairwise, adjacent   rel. RMSE window  17.5%, pool  71.8%; median bias  +2.1%, -11.7%
+   (146 s)

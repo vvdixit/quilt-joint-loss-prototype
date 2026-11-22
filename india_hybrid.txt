@@ -1,0 +1,5 @@
+36 units; 493 vectors: 222 local (1-2 units), 271 wide (3-10 units, 0.0283 expected per 3-year term); local part width 11.6 bits (search 3.8 s); r_0 = 2.79e-02, r_1 = P(N >= 2) = 3.92e-04
+exact passes: N = 0 3.27 s; N = 1 271 passes 744.7 s; total with search 751.8 s
+hybrid (N <= 1): VaR in [192, 192]m, TVaR 225.76m (certified within +197.50m), allocation bound +5.486m per unit (cap 4 steps)
+largest allocations (USD m): Assam 30.40, Meghālaya 19.12, Jammu and Kashmīr 17.94, Himāchal Pradesh 17.77, Manipur 16.42, Ladākh 16.41, Arunāchal Pradesh 15.57, Nāgāland 13.56, Mizoram 12.46, Uttarākhand 11.19, Tripura 9.16, Punjab 7.01
+plain simulation, 8 x 200,000 terms (2.2 s each): mean of estimates TVaR-share sum 244.56m; max |mean - hybrid| 3.165m; every share within max(1%, USD 0.1m) in ~393 s (worst unit Mizoram); units with allocation >= USD 1m: 23

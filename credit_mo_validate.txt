@@ -1,0 +1,7 @@
+(a) n=12, 9 overlapping groups: max |MPS - enumeration| on the default-count distribution 1.7e-16
+(b) n=125, 14 groups (market, regions, sectors): MPS bond 32, 0.03 s; conditioning on 2^14 configurations 5.3 s; max |diff| 3.3e-16
+(c) n=125, all 44 groups: exact MPS bond 64 (bound 64), 0.13 s, mass 1.000000000000; Monte Carlo 10^6 paths: max |z| over counts with MC mass = 3.30
+    conditioning would need 2^44 = 1.76e+13 configurations
+    T=3y expected tranche loss (% of tranche): 0-3%: 49.438  3-7%:  4.583  7-10%:  1.243  10-15%:  0.689  15-30%:  0.339   | independent: 58.868  1.479  0.000  0.000  0.000
+    T=5y expected tranche loss (% of tranche): 0-3%: 73.785  3-7%: 12.033  7-10%:  3.117  10-15%:  1.239  15-30%:  0.609   | independent: 84.554 11.617  0.020  0.000  0.000
+    T=7y expected tranche loss (% of tranche): 0-3%: 88.506  3-7%: 24.814  7-10%:  5.942  10-15%:  2.006  15-30%:  0.914   | independent: 95.599 31.627  0.495  0.001  0.000

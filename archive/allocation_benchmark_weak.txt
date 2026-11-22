@@ -1,0 +1,41 @@
+
+=== weak pool, n = 10: shocks carry a median 23% of a region's rate; 0.10 shock events per term; 17 shocks ===
+  exact 0.06 s (width 13.9 bits); VaR99.5 350m, TVaR99.5 397.9m; allocations 2.98-144.02m
+  plain N=  100000    0.04 s/run | rel. RMSE median 0.062, p90 0.101, max/TVaR 9.8e-03 | time for 1%: median      1.65 s, p90      4.33 s; for 0.1% of TVaR:      4.07 s
+  plain N= 1000000    0.53 s/run | rel. RMSE median 0.021, p90 0.043, max/TVaR 2.4e-03 | time for 1%: median      2.31 s, p90      9.69 s; for 0.1% of TVaR:      3.15 s
+  strat N=    1000    0.01 s/run | rel. RMSE median 0.010, p90 0.020, max/TVaR 1.6e-03 | time for 1%: median      0.01 s, p90      0.04 s; for 0.1% of TVaR:      0.03 s
+  strat N=   10000    0.06 s/run | rel. RMSE median 0.004, p90 0.007, max/TVaR 4.7e-04 | time for 1%: median      0.01 s, p90      0.03 s; for 0.1% of TVaR:      0.01 s
+  strat N=  100000    0.47 s/run | rel. RMSE median 0.001, p90 0.002, max/TVaR 1.4e-04 | time for 1%: median      0.00 s, p90      0.02 s; for 0.1% of TVaR:      0.01 s
+  is    N=    1000    0.01 s/run | rel. RMSE median 0.009, p90 0.020, max/TVaR 1.2e-03 | time for 1%: median      0.01 s, p90      0.05 s; for 0.1% of TVaR:      0.02 s
+  is    N=   10000    0.07 s/run | rel. RMSE median 0.004, p90 0.007, max/TVaR 5.1e-04 | time for 1%: median      0.01 s, p90      0.03 s; for 0.1% of TVaR:      0.02 s
+  is    N=  100000    0.49 s/run | rel. RMSE median 0.001, p90 0.002, max/TVaR 1.3e-04 | time for 1%: median      0.00 s, p90      0.02 s; for 0.1% of TVaR:      0.01 s
+
+=== weak pool, n = 30: shocks carry a median 28% of a region's rate; 0.49 shock events per term; 57 shocks ===
+  exact 0.23 s (width 13.9 bits); VaR99.5 660m, TVaR99.5 727.7m; allocations 2.50-89.71m
+  plain N=  100000    0.18 s/run | rel. RMSE median 0.080, p90 0.112, max/TVaR 5.1e-03 | time for 1%: median     11.19 s, p90     22.22 s; for 0.1% of TVaR:      4.64 s
+  plain N= 1000000    2.97 s/run | rel. RMSE median 0.022, p90 0.031, max/TVaR 1.6e-03 | time for 1%: median     14.29 s, p90     29.40 s; for 0.1% of TVaR:      8.02 s
+  strat N=    1000    0.04 s/run | rel. RMSE median 0.055, p90 0.085, max/TVaR 4.7e-03 | time for 1%: median      1.29 s, p90      3.09 s; for 0.1% of TVaR:      0.95 s
+  strat N=   10000    0.22 s/run | rel. RMSE median 0.019, p90 0.027, max/TVaR 1.4e-03 | time for 1%: median      0.78 s, p90      1.56 s; for 0.1% of TVaR:      0.41 s
+  strat N=  100000    1.29 s/run | rel. RMSE median 0.006, p90 0.008, max/TVaR 4.8e-04 | time for 1%: median      0.47 s, p90      0.92 s; for 0.1% of TVaR:      0.30 s
+  is    N=    1000    0.05 s/run | rel. RMSE median 0.040, p90 0.067, max/TVaR 3.0e-03 | time for 1%: median      0.82 s, p90      2.25 s; for 0.1% of TVaR:      0.45 s
+  is    N=   10000    0.33 s/run | rel. RMSE median 0.013, p90 0.022, max/TVaR 1.1e-03 | time for 1%: median      0.59 s, p90      1.57 s; for 0.1% of TVaR:      0.40 s
+  is    N=  100000    2.00 s/run | rel. RMSE median 0.004, p90 0.006, max/TVaR 4.9e-04 | time for 1%: median      0.40 s, p90      0.78 s; for 0.1% of TVaR:      0.47 s
+
+=== weak pool, n = 100: shocks carry a median 29% of a region's rate; 1.67 shock events per term; 197 shocks ===
+  exact 4.07 s (width 13.9 bits); VaR99.5 1700m, TVaR99.5 1828.4m; allocations 1.13-92.50m
+  plain N=  100000    0.84 s/run | rel. RMSE median 0.091, p90 0.133, max/TVaR 2.1e-03 | time for 1%: median     69.38 s, p90    148.60 s; for 0.1% of TVaR:      3.66 s
+  plain N= 1000000   15.26 s/run | rel. RMSE median 0.028, p90 0.044, max/TVaR 6.2e-04 | time for 1%: median    118.03 s, p90    298.23 s; for 0.1% of TVaR:      5.92 s
+  strat N=    1000    0.38 s/run | rel. RMSE median 0.111, p90 0.194, max/TVaR 2.7e-03 | time for 1%: median     46.59 s, p90    142.78 s; for 0.1% of TVaR:      2.72 s
+  strat N=   10000    4.64 s/run | rel. RMSE median 0.038, p90 0.062, max/TVaR 1.1e-03 | time for 1%: median     66.18 s, p90    176.22 s; for 0.1% of TVaR:      5.77 s
+  strat N=  100000   41.35 s/run | rel. RMSE median 0.013, p90 0.020, max/TVaR 3.3e-04 | time for 1%: median     68.69 s, p90    165.51 s; for 0.1% of TVaR:      4.59 s
+  is    N=    1000    0.74 s/run | rel. RMSE median 0.051, p90 0.086, max/TVaR 1.4e-03 | time for 1%: median     19.15 s, p90     54.09 s; for 0.1% of TVaR:      1.43 s
+  is    N=   10000    5.04 s/run | rel. RMSE median 0.017, p90 0.025, max/TVaR 4.1e-04 | time for 1%: median     14.74 s, p90     32.28 s; for 0.1% of TVaR:      0.86 s
+  is    N=  100000   43.74 s/run | rel. RMSE median 0.005, p90 0.008, max/TVaR 1.4e-04 | time for 1%: median     12.09 s, p90     27.98 s; for 0.1% of TVaR:      0.82 s
+
+=== weak pool, n = 300: shocks carry a median 31% of a region's rate; 4.84 shock events per term; 597 shocks ===
+  exact 131.30 s (width 15.8 bits); VaR99.5 3540m, TVaR99.5 3721.8m; allocations 0.60-59.36m
+  plain N=  100000    3.35 s/run | rel. RMSE median 0.108, p90 0.165, max/TVaR 1.1e-03 | time for 1%: median    391.12 s, p90    906.59 s; for 0.1% of TVaR:      4.07 s
+  strat N=    1000    3.89 s/run | rel. RMSE median 0.171, p90 0.310, max/TVaR 2.6e-03 | time for 1%: median   1139.24 s, p90   3739.48 s; for 0.1% of TVaR:     26.35 s
+  strat N=   10000   35.29 s/run | rel. RMSE median 0.055, p90 0.096, max/TVaR 6.2e-04 | time for 1%: median   1067.46 s, p90   3277.54 s; for 0.1% of TVaR:     13.78 s
+  is    N=    1000    6.54 s/run | rel. RMSE median 0.057, p90 0.099, max/TVaR 7.8e-04 | time for 1%: median    211.06 s, p90    647.09 s; for 0.1% of TVaR:      3.95 s
+  is    N=   10000   53.39 s/run | rel. RMSE median 0.017, p90 0.030, max/TVaR 2.1e-04 | time for 1%: median    162.24 s, p90    481.74 s; for 0.1% of TVaR:      2.35 s

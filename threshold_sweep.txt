@@ -1,0 +1,17 @@
+rarity threshold: degree 3, lambda_c = 4, p_c = 0.2 (shocks rarer than p_c are past the threshold)
+
+1-2. exact P(all exhausted) and Glauber tunnelling time (sweeps, median over 5 graphs; capped)
+  m= 24 shocks,  36 regions (elimination width  7.0 bits): p=0.5: 11  p=0.35: 10  p=0.25: 27  p=0.2: 156  p=0.15: 84  p=0.1: 692  p=0.07: 1429  p=0.05: 12097
+  m= 48 shocks,  72 regions (elimination width 11.0 bits): p=0.5: 17  p=0.35: 29  p=0.25: 47  p=0.2: 90  p=0.15: 300  p=0.1: 3419  p=0.07: 8597  p=0.05: 20000+
+  m= 96 shocks, 144 regions (elimination width 21.0 bits): p=0.5: 11  p=0.35: 29  p=0.25: 82  p=0.2: 119  p=0.15: 343  p=0.1: 9081  p=0.07: 10000+  p=0.05: 10000+
+  m=192 shocks, 288 regions (elimination width 37.0 bits): p=0.5: 14  p=0.35: 47  p=0.25: 98  p=0.2: 391  p=0.15: 460  p=0.1: 5000+  p=0.07: 5000+  p=0.05: 5000+
+
+3. annealed MCMC estimate of P(all exhausted) at a fixed budget vs exact (5 graphs, m = 48)
+  p= 0.50 (lambda= 1.00): exact P(all) ~ 4.52e-06; estimator rel. error median -3.3%, range [-16.9%, +8.1%]
+  p= 0.35 (lambda= 1.86): exact P(all) ~ 4.81e-10; estimator rel. error median -3.0%, range [-10.0%, +4.2%]
+  p= 0.25 (lambda= 3.00): exact P(all) ~ 6.19e-14; estimator rel. error median -5.5%, range [-18.1%, +24.8%]
+  p= 0.20 (lambda= 4.00): exact P(all) ~ 1.63e-16; estimator rel. error median +28.9%, range [-28.4%, +31.3%]
+  p= 0.15 (lambda= 5.67): exact P(all) ~ 8.71e-20; estimator rel. error median -11.3%, range [-30.3%, +32.0%]
+  p= 0.10 (lambda= 9.00): exact P(all) ~ 3.00e-24; estimator rel. error median +12.2%, range [-27.2%, +41.0%]
+  p= 0.07 (lambda=13.29): exact P(all) ~ 4.61e-28; estimator rel. error median +13.6%, range [-22.6%, +34.8%]
+  p= 0.05 (lambda=19.00): exact P(all) ~ 1.30e-31; estimator rel. error median +12.2%, range [-55.8%, +73.7%]

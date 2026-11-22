@@ -1,0 +1,105 @@
+36 units; 67 bordering pairs (shared boundary segments >= 1)
+  Andaman and Nicobar Islands                    0: 
+  Andhra Pradesh                                 6: Chhattīsgarh, Karnātaka, Odisha, Puducherry, Tamil Nādu, Telangāna
+  Arunāchal Pradesh                              2: Assam, Nāgāland
+  Assam                                          7: Arunāchal Pradesh, Manipur, Meghālaya, Mizoram, Nāgāland, Tripura, West Bengal
+  Bihār                                          3: Jhārkhand, Uttar Pradesh, West Bengal
+  Chandīgarh                                     2: Haryāna, Punjab
+  Chhattīsgarh                                   7: Andhra Pradesh, Jhārkhand, Madhya Pradesh, Mahārāshtra, Odisha, Telangāna, Uttar Pradesh
+  Delhi                                          2: Haryāna, Uttar Pradesh
+  Dādra and Nagar Haveli and Damān and Diu       2: Gujarāt, Mahārāshtra
+  Goa                                            2: Karnātaka, Mahārāshtra
+  Gujarāt                                        4: Dādra and Nagar Haveli and Damān and Diu, Madhya Pradesh, Mahārāshtra, Rājasthān
+  Haryāna                                        6: Chandīgarh, Delhi, Himāchal Pradesh, Punjab, Rājasthān, Uttar Pradesh
+  Himāchal Pradesh                               6: Haryāna, Jammu and Kashmīr, Ladākh, Punjab, Uttar Pradesh, Uttarākhand
+  Jammu and Kashmīr                              3: Himāchal Pradesh, Ladākh, Punjab
+  Jhārkhand                                      5: Bihār, Chhattīsgarh, Odisha, Uttar Pradesh, West Bengal
+  Karnātaka                                      6: Andhra Pradesh, Goa, Kerala, Mahārāshtra, Tamil Nādu, Telangāna
+  Kerala                                         3: Karnātaka, Puducherry, Tamil Nādu
+  Ladākh                                         2: Himāchal Pradesh, Jammu and Kashmīr
+  Lakshadweep                                    0: 
+  Madhya Pradesh                                 5: Chhattīsgarh, Gujarāt, Mahārāshtra, Rājasthān, Uttar Pradesh
+  Mahārāshtra                                    7: Chhattīsgarh, Dādra and Nagar Haveli and Damān and Diu, Goa, Gujarāt, Karnātaka, Madhya Pradesh, Telangāna
+  Manipur                                        3: Assam, Mizoram, Nāgāland
+  Meghālaya                                      1: Assam
+  Mizoram                                        3: Assam, Manipur, Tripura
+  Nāgāland                                       3: Arunāchal Pradesh, Assam, Manipur
+  Odisha                                         4: Andhra Pradesh, Chhattīsgarh, Jhārkhand, West Bengal
+  Puducherry                                     3: Andhra Pradesh, Kerala, Tamil Nādu
+  Punjab                                         5: Chandīgarh, Haryāna, Himāchal Pradesh, Jammu and Kashmīr, Rājasthān
+  Rājasthān                                      5: Gujarāt, Haryāna, Madhya Pradesh, Punjab, Uttar Pradesh
+  Sikkim                                         1: West Bengal
+  Tamil Nādu                                     4: Andhra Pradesh, Karnātaka, Kerala, Puducherry
+  Telangāna                                      4: Andhra Pradesh, Chhattīsgarh, Karnātaka, Mahārāshtra
+  Tripura                                        2: Assam, Mizoram
+  Uttar Pradesh                                  9: Bihār, Chhattīsgarh, Delhi, Haryāna, Himāchal Pradesh, Jhārkhand, Madhya Pradesh, Rājasthān, Uttarākhand
+  Uttarākhand                                    2: Himāchal Pradesh, Uttar Pradesh
+  West Bengal                                    5: Assam, Bihār, Jhārkhand, Odisha, Sikkim
+PAIRS
+Andhra Pradesh|Karnātaka|1497
+Arunāchal Pradesh|Assam|726
+Assam|Manipur|330
+Bihār|Jhārkhand|1203
+Chandīgarh|Haryāna|30
+Chandīgarh|Punjab|73
+Chhattīsgarh|Andhra Pradesh|30
+Chhattīsgarh|Jhārkhand|413
+Chhattīsgarh|Madhya Pradesh|1105
+Chhattīsgarh|Odisha|1405
+Chhattīsgarh|Telangāna|158
+Delhi|Haryāna|183
+Gujarāt|Dādra and Nagar Haveli and Damān and Diu|241
+Gujarāt|Madhya Pradesh|406
+Gujarāt|Rājasthān|810
+Himāchal Pradesh|Haryāna|269
+Himāchal Pradesh|Jammu and Kashmīr|216
+Himāchal Pradesh|Punjab|506
+Jammu and Kashmīr|Punjab|108
+Karnātaka|Goa|197
+Karnātaka|Kerala|552
+Ladākh|Himāchal Pradesh|357
+Ladākh|Jammu and Kashmīr|528
+Mahārāshtra|Chhattīsgarh|578
+Mahārāshtra|Dādra and Nagar Haveli and Damān and Diu|97
+Mahārāshtra|Goa|100
+Mahārāshtra|Gujarāt|903
+Mahārāshtra|Karnātaka|1170
+Mahārāshtra|Madhya Pradesh|1292
+Mahārāshtra|Telangāna|773
+Meghālaya|Assam|1178
+Mizoram|Assam|242
+Mizoram|Manipur|139
+Nāgāland|Arunāchal Pradesh|117
+Nāgāland|Assam|797
+Nāgāland|Manipur|398
+Odisha|Andhra Pradesh|1382
+Odisha|Jhārkhand|716
+Puducherry|Andhra Pradesh|43
+Puducherry|Kerala|48
+Puducherry|Tamil Nādu|646
+Punjab|Haryāna|951
+Rājasthān|Haryāna|1120
+Rājasthān|Madhya Pradesh|2304
+Rājasthān|Punjab|19
+Sikkim|West Bengal|121
+Tamil Nādu|Andhra Pradesh|813
+Tamil Nādu|Karnātaka|579
+Tamil Nādu|Kerala|981
+Telangāna|Andhra Pradesh|750
+Telangāna|Karnātaka|627
+Tripura|Assam|39
+Tripura|Mizoram|129
+Uttar Pradesh|Bihār|961
+Uttar Pradesh|Chhattīsgarh|90
+Uttar Pradesh|Delhi|77
+Uttar Pradesh|Haryāna|518
+Uttar Pradesh|Himāchal Pradesh|2
+Uttar Pradesh|Jhārkhand|84
+Uttar Pradesh|Madhya Pradesh|3834
+Uttar Pradesh|Rājasthān|582
+Uttar Pradesh|Uttarākhand|975
+Uttarākhand|Himāchal Pradesh|413
+West Bengal|Assam|162
+West Bengal|Bihār|671
+West Bengal|Jhārkhand|1445
+West Bengal|Odisha|244

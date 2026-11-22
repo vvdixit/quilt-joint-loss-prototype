@@ -1,0 +1,13 @@
+sharing       n event types logical qubits  Toffoli/iter  rotations/iter    T/iter  QAE 1e6 T/s  QAE 1e8 T/s MC draw us   MC time   IS time   a* 1e6   a* 1e8 a*IS 1e8  exact
+regional      2           2             33           698             164  1.06e+04        104 s        1.0 s       0.31     0.6 s    0.09 s    2e-07    2e-03    4e-05  0.01 s  (sim E[L] 10.0m)
+regional      5          25            179      4.42e+03             636  4.78e+04        471 s        4.7 s       0.55     1.1 s    0.15 s    3e-08    3e-04    5e-06  0.14 s  (sim E[L] 25.3m)
+regional     10          60            405      1.05e+04        1.38e+03  1.07e+05       1055 s       10.5 s       1.14     2.3 s    0.32 s    2e-08    2e-04    5e-06  0.59 s  (sim E[L] 50.1m)
+regional     20         130            856      2.29e+04        2.86e+03  2.27e+05       2235 s       22.3 s       2.26     4.5 s    0.70 s    2e-08    2e-04    5e-06  4.18 s  (sim E[L] 100.7m)
+regional     50         340           2207      6.08e+04         7.3e+03  5.89e+05       5799 s       58.0 s       5.39    10.7 s    1.62 s    2e-08    2e-04    4e-06  9.71 s  (sim E[L] 251.7m)
+regional    100         690           4458      1.26e+05        1.47e+04   1.2e+06      11823 s      118.2 s      12.00    23.9 s    3.52 s    2e-08    2e-04    4e-06  35.72 s  (sim E[L] 503.5m)
+all-pairs     2           2             33           698             164  1.06e+04        104 s        1.0 s       0.42     0.8 s    0.13 s    3e-07    3e-03    8e-05  < 0.1 s  (sim E[L] 10.1m)
+all-pairs     4          12             90      2.04e+03             392  2.67e+04        263 s        2.6 s       0.65     1.3 s    0.14 s    1e-07    1e-03    1e-05  < 0.1 s  (sim E[L] 20.1m)
+all-pairs     8          56            299      6.56e+03        1.04e+03  7.55e+04        743 s        7.4 s       0.84     1.7 s    0.34 s    3e-08    3e-04    1e-05  12 s  (sim E[L] 40.2m)
+all-pairs    16         240           1100      2.28e+04         3.1e+03  2.38e+05       2344 s       23.4 s       1.67     3.3 s    0.67 s    1e-08    1e-04    4e-06  out of reach (> 2^24 states)  (sim E[L] 80.8m)
+all-pairs    32         992           4237      8.33e+04        1.03e+04  8.22e+05       8088 s       80.9 s       3.36     6.7 s    1.36 s    3e-09    3e-05    1e-06  out of reach (> 2^24 states)  (sim E[L] 161.5m)
+all-pairs   100        9900          40414      7.53e+05        8.66e+04  7.12e+06      70049 s      700.5 s      10.73    21.3 s    4.33 s    5e-10    5e-06    2e-07  out of reach (> 2^24 states)  (sim E[L] 503.3m)

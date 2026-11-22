@@ -1,0 +1,25 @@
+n=5, 2 fatal shock types: exact-MPO vs dense max |diff| over exhausted-count distribution = 5.0e-15
+
+  n  m  bound (c+1)^m  exact chi (no compression)  compressed chi (1e-15)    time  P(all exh.)  P(>=n/2 exh.)
+ 10  1              5                           5                       5   0.00s    3.192e-06      3.474e-03
+ 10  2             25                          25                       5   0.00s    3.337e-06      3.651e-03
+ 10  3            125                         125                       5   0.05s    3.517e-06      3.827e-03
+ 10  4            625                         625                      15   3.38s    3.613e-06      3.930e-03
+ 30  1              5                           5                       5   0.01s    3.173e-08      7.027e-04
+ 30  2             25                          25                       5   0.01s    3.334e-08      7.880e-04
+ 30  3            125                         125                       5   0.16s    3.561e-08      8.733e-04
+ 30  4            625                         625                      15  16.66s    3.636e-08      9.158e-04
+ 60  1              5                           5                       5   0.01s    5.055e-09      2.107e-04
+ 60  2             25                          25                       5   0.02s    5.287e-09      2.934e-04
+ 60  3            125                         125                       5   0.32s    5.605e-09      3.765e-04
+ 60  4            625                         625                      15  35.57s    5.681e-09      4.059e-04
+
+not-necessarily-fatal single all-unit shock (each unit hit with prob p), compressed at 1e-13:
+  n= 10 p=1.0: chi=5
+  n= 10 p=0.9: chi=5
+  n= 10 p=0.5: chi=5
+  n= 10 p=0.2: chi=4
+  n= 30 p=1.0: chi=5
+  n= 30 p=0.9: chi=6
+  n= 30 p=0.5: chi=4
+  n= 30 p=0.2: chi=3

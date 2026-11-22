@@ -1,0 +1,49 @@
+exact: E[L] (USD) 1.00635e+07, P(both pay) 0.0441378, P(L>80m) 0.0120467, E[(L-80m)+] (USD) 282355, P(both exhausted) 3.1633e-05
+amplitudes a: 6.2897e-02, 4.4138e-02, 1.2047e-02, 3.5294e-03, 3.1633e-05
+
+=== Circuits (8 qubits, transpiled to cx/rz/sx/x, all-to-all) and statevector check ===
+  E[L] (USD)           loader+payoff A:  248 cx | Grover iterate Q:  663 cx, depth  2078 | max |P(good) - sin^2| k=0..3: 3.9e-14
+  P(both pay)          loader+payoff A:  248 cx | Grover iterate Q:  663 cx, depth  2024 | max |P(good) - sin^2| k=0..3: 1.2e-14
+  P(L>80m)             loader+payoff A:  248 cx | Grover iterate Q:  663 cx, depth  2025 | max |P(good) - sin^2| k=0..3: 3.6e-14
+  E[(L-80m)+] (USD)    loader+payoff A:  248 cx | Grover iterate Q:  663 cx, depth  2096 | max |P(good) - sin^2| k=0..3: 6.4e-14
+  P(both exhausted)    loader+payoff A:  248 cx | Grover iterate Q:  663 cx, depth  2015 | max |P(good) - sin^2| k=0..3: 2.1e-16
+
+=== Noise-free accuracy per query: relative RMSE (lower is better), 200 repeats ===
+target                budget QAE queries  k max     QAE  plain MC   best of brief four  ratio
+E[L] (USD)              4096        4095      8    1.7%      3.1%          0.7%   sobol   0.41
+E[L] (USD)             16384       16359     32    0.5%      1.7%          0.2%   sobol   0.44
+E[L] (USD)             65536       65394    128    0.1%      0.8%          0.1%   sobol   0.84
+P(both pay)             4096        4095      8    2.0%      7.4%          4.1% stratified   2.04
+P(both pay)            16384       16359     32    0.5%      4.2%          1.7%   sobol   3.33
+P(both pay)            65536       65394    128    0.1%      1.9%          0.6%   sobol   4.41
+P(L>80m)                4096        4095      8    4.2%     12.3%          5.3% importance   1.25
+P(L>80m)               16384       16359     32    1.1%      6.9%          2.6% importance   2.39
+P(L>80m)               65536       65394    128    0.2%      3.4%          1.2% importance   6.31
+E[(L-80m)+] (USD)       4096        4095      8    7.7%     15.5%          5.8% importance   0.76
+E[(L-80m)+] (USD)      16384       16359     32    2.1%      8.8%          3.0% importance   1.42
+E[(L-80m)+] (USD)      65536       65394    128    0.5%      4.4%          1.4%   sobol   2.69
+P(both exhausted)       4096        4095      8   86.4%    289.3%         48.9% importance   0.57
+P(both exhausted)      16384       16359     32   20.8%    143.2%         23.4% importance   1.13
+P(both exhausted)      65536       65394    128    8.5%     72.2%         12.1% importance   1.43
+
+=== Noisy runs (Aer density matrix), 16,384-query budget, 100 repeats ===
+  2q 1e-03 readout 5e-03 | E[L] (USD)           | shallow, k <= 2  k max    2: plain MLAE    34.8% | noise-aware   10.5% (bias -9.1%) | ideal 0.5% | 58 s
+  2q 1e-03 readout 5e-03 | E[L] (USD)           | shallow, k <= 4  k max    4: plain MLAE   623.1% | noise-aware   12.7% (bias -11.1%) | ideal 0.5% | 76 s
+  2q 1e-03 readout 5e-03 | P(both pay)          | shallow, k <= 2  k max    2: plain MLAE    15.8% | noise-aware    8.8% (bias -6.0%) | ideal 0.5% | 75 s
+  2q 1e-03 readout 5e-03 | P(both pay)          | shallow, k <= 4  k max    4: plain MLAE   922.2% | noise-aware    9.4% (bias -6.4%) | ideal 0.5% | 72 s
+  2q 1e-03 readout 5e-03 | P(L>80m)             | shallow, k <= 2  k max    2: plain MLAE    91.8% | noise-aware   64.3% (bias -60.9%) | ideal 1.1% | 62 s
+  2q 1e-03 readout 5e-03 | P(L>80m)             | shallow, k <= 4  k max    4: plain MLAE     6.1% | noise-aware   68.7% (bias -65.8%) | ideal 1.1% | 100 s
+  2q 1e-03 readout 5e-03 | E[(L-80m)+] (USD)    | shallow, k <= 2  k max    2: plain MLAE   431.5% | noise-aware   77.3% (bias -67.5%) | ideal 2.1% | 42 s
+  2q 1e-03 readout 5e-03 | E[(L-80m)+] (USD)    | shallow, k <= 4  k max    4: plain MLAE   172.6% | noise-aware   82.2% (bias -75.3%) | ideal 2.1% | 55 s
+  2q 1e-03 readout 5e-03 | P(both exhausted)    | shallow, k <= 2  k max    2: plain MLAE 50481.5% | noise-aware 1574.8% (bias +602.1%) | ideal 20.8% | 38 s
+  2q 1e-03 readout 5e-03 | P(both exhausted)    | shallow, k <= 4  k max    4: plain MLAE 26340.9% | noise-aware 1341.5% (bias +555.7%) | ideal 20.8% | 54 s
+  2q 1e-04 readout 1e-03 | E[L] (USD)           | shallow, k <= 2  k max    2: plain MLAE     9.0% | noise-aware    3.1% (bias -1.0%) | ideal 0.5% | 43 s
+  2q 1e-04 readout 1e-03 | E[L] (USD)           | shallow, k <= 4  k max    4: plain MLAE     3.1% | noise-aware    2.2% (bias -1.6%) | ideal 0.5% | 77 s
+  2q 1e-04 readout 1e-03 | P(both pay)          | shallow, k <= 2  k max    2: plain MLAE     4.8% | noise-aware    2.7% (bias -1.3%) | ideal 0.5% | 46 s
+  2q 1e-04 readout 1e-03 | P(both pay)          | shallow, k <= 4  k max    4: plain MLAE     7.5% | noise-aware    2.7% (bias -1.0%) | ideal 0.5% | 49 s
+  2q 1e-04 readout 1e-03 | P(L>80m)             | shallow, k <= 2  k max    2: plain MLAE    10.4% | noise-aware   11.8% (bias -8.0%) | ideal 1.1% | 34 s
+  2q 1e-04 readout 1e-03 | P(L>80m)             | shallow, k <= 4  k max    4: plain MLAE     8.6% | noise-aware    9.8% (bias -9.2%) | ideal 1.1% | 52 s
+  2q 1e-04 readout 1e-03 | E[(L-80m)+] (USD)    | shallow, k <= 2  k max    2: plain MLAE    53.4% | noise-aware   32.4% (bias -16.4%) | ideal 2.1% | 34 s
+  2q 1e-04 readout 1e-03 | E[(L-80m)+] (USD)    | shallow, k <= 4  k max    4: plain MLAE    21.7% | noise-aware   18.0% (bias -11.7%) | ideal 2.1% | 57 s
+  2q 1e-04 readout 1e-03 | P(both exhausted)    | shallow, k <= 2  k max    2: plain MLAE  6250.7% | noise-aware  790.1% (bias +190.5%) | ideal 20.8% | 33 s
+  2q 1e-04 readout 1e-03 | P(both exhausted)    | shallow, k <= 4  k max    4: plain MLAE  3681.0% | noise-aware  416.0% (bias +45.4%) | ideal 20.8% | 43 s

@@ -1,0 +1,7 @@
+chain n=  3 0.0015s
+chain n=  5 0.0108s
+chain n=  7 0.0493s
+chain n= 10 0.3958s
+two-peril n=  3 0.0072s
+two-peril n=  4 0.0436s
+two-peril n=  6 0.5686s

@@ -1,0 +1,39 @@
+per-country annual attachment frequency at this threshold: Tur 0.019, Afg 0.094, Uzb 0.019, Taj 0.019, Kyr 0.057, Kaz 0.000
+proxy trigger t1 = 4.95; 53 years (1973-2025); payout USD 17.5m per quarter step, cap USD 70m per country-year
+
+As-if historical annual pool payouts (USD m), years with any payout:
+  1974: total   17.5   Kyr 17.5
+  1976: total   17.5   Uzb 17.5
+  1978: total   35.0   Kyr 35.0
+  1985: total   35.0   Afg 17.5, Taj 17.5
+  1992: total   17.5   Kyr 17.5
+  1994: total   17.5   Afg 17.5
+  1998: total   17.5   Afg 17.5
+  2000: total   35.0   Tur 35.0
+  2023: total   70.0   Afg 70.0
+  2025: total   17.5   Afg 17.5
+  mean annual pool payout USD 5.28m; years paying 10/53; largest year USD 70.0m (2023); per country mean: Tur 0.66, Afg 2.64, Uzb 0.33, Taj 0.33, Kyr 1.32, Kaz 0.00
+
+marginals: step mix [0.74  0.173 0.    0.088]; total rates Tur 0.0194, Afg 0.0965, Uzb 0.0189, Taj 0.0189, Kyr 0.0582, Kaz 0.0000
+
+exact likelihood of the 53 annual joint records (shares of the smaller country's event rate):
+  independent              log-lik   -51.461  AIC  102.92  kappa_pairs 0.000  kappa_triples 0.000  kappa_pool 0.000
+  bordering pairs          log-lik   -51.369  AIC  104.74  kappa_pairs 0.057  kappa_triples 0.000  kappa_pool 0.000
+  pairs + triples          log-lik   -51.369  AIC  106.74  kappa_pairs 0.057  kappa_triples 0.000  kappa_pool 0.000
+  pairs + triples + pool   log-lik   -51.369  AIC  108.74  kappa_pairs 0.057  kappa_triples 0.000  kappa_pool 359968.137
+  likelihood ratio, pairs vs independent: 0.18; triples vs pairs: 0.00 (chi2_1 5% point 3.84; boundary: halve p)
+  lowest AIC: independent
+
+event-level check (catalogue not used by the fit): shared events in 53 years predicted 0.0 (pairs) + 0.0 (3+ countries); observed 0 + 0
+
+Pool losses (USD m) under each fitted model:
+                   model | annual: E[L]  P(L>0) P(>=2 pay)  VaR99  TVaR99 | 3-yr: E[L] P(L>=140) VaR99.5 TVaR99.5 P(1+ exh) P(2+ exh)
+             independent |         5.30   0.191     0.0138   70.0    76.2 |      15.72    0.0014   105.0    120.6    0.0571   0.00114
+         bordering pairs |         5.30   0.185     0.0191   70.0    79.3 |      15.72    0.0018   105.0    126.3    0.0569   0.00132
+         pairs + triples |         5.30   0.185     0.0191   70.0    79.3 |      15.72    0.0018   105.0    126.3    0.0569   0.00132
+  pairs + triples + pool |         5.30   0.185     0.0191   70.0    79.3 |      15.72    0.0018   105.0    126.3    0.0569   0.00132
+           as-if history |         5.28   0.189     0.0189
+
+Per-country share of the pool's 3-year 99.5% TVaR (USD m) and standalone 3-year 99.5% TVaR:
+  independent              pool TVaR  120.6; allocation Tur  14.8, Afg  42.5, Uzb  14.4, Taj  14.4, Kyr  34.4, Kaz   0.0 (sum 120.6); standalone Tur  70.0, Afg  70.0, Uzb  70.0, Taj  70.0, Kyr  70.0, Kaz   0.0 (sum 350.0)
+  independent              pool TVaR  120.6; allocation Tur  14.8, Afg  42.5, Uzb  14.4, Taj  14.4, Kyr  34.4, Kaz   0.0 (sum 120.6); standalone Tur  70.0, Afg  70.0, Uzb  70.0, Taj  70.0, Kyr  70.0, Kaz   0.0 (sum 350.0)

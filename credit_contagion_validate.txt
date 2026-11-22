@@ -1,0 +1,2 @@
+validation n=12, beta_sector=3.0, beta_market=0.0: max |MPS - dense| 2.8e-14, bond 8
+validation n=12, beta_sector=3.0, beta_market=2.0: max |MPS - dense| 3.5e-14, bond 14

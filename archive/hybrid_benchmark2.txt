@@ -1,0 +1,24 @@
+
+=== n = 30, 4 long-range shocks (0.073 long-range events per term expected); largest table for full elimination: greedy 1.9e+07 entries (24.2 bits), min-fill 1.0e+06 (19.9 bits) ===
+  full exact     27.1 s (cpu 27.1 s), width 19.9 bits
+  hybrid K=2:     9.6 s (cpu 9.6 s),   15 passes, residual 6.1e-05 | observed: allocation max rel. err 1.3e-02, TVaR rel. err -1.1e-02 | certified bound / share: max 1.3e-01, median 4.9e-02 | VaR bracket [77, 77] (exact 77) | one-sided True, within bound True
+  hybrid K=3:    20.8 s (cpu 20.8 s),   33 passes, residual 1.1e-06 | observed: allocation max rel. err 2.4e-04, TVaR rel. err -2.0e-04 | certified bound / share: max 2.4e-03, median 8.9e-04 | VaR bracket [77, 77] (exact 77) | one-sided True, within bound True
+  hybrid K=4:    37.1 s (cpu 37.1 s),   59 passes, residual 1.6e-08 | observed: allocation max rel. err 3.7e-06, TVaR rel. err -2.9e-06 | certified bound / share: max 3.5e-05, median 1.3e-05 | VaR bracket [77, 77] (exact 77) | one-sided True, within bound True
+  hybrid K=5:    56.8 s (cpu 56.8 s),   90 passes, residual 2.0e-10 | observed: allocation max rel. err 4.7e-08, TVaR rel. err -3.6e-08 | certified bound / share: max 4.3e-07, median 1.6e-07 | VaR bracket [77, 77] (exact 77) | one-sided True, within bound True
+  strat N=10000:   0.17 s/run (cpu 0.17), rel. RMSE median 0.0314, p90 0.0534 | cpu time for 1%: median      1.7 s, p90      4.9 s; for 0.1%: median     169.7 s, p90     489.8 s
+  ce    N=10000:   0.47 s/run (cpu 0.47), rel. RMSE median 0.0141, p90 0.0216 | cpu time for 1%: median      1.2 s, p90      2.5 s; for 0.1%: median      93.9 s, p90     221.2 s
+
+=== n = 30, 8 long-range shocks (0.079 long-range events per term expected); largest table for full elimination: greedy 5.4e+08 entries (29.0 bits), min-fill 2.2e+08 (27.7 bits) ===
+  hybrid K=2:    17.0 s (cpu 15.7 s),   45 passes, residual 7.7e-05 | observed: allocation max rel. err 1.7e-02, TVaR rel. err -1.4e-02 | certified bound / share: max 1.3e-01, median 6.2e-02 | VaR bracket [66, 67] (exact 66) | one-sided True, within bound True
+  hybrid K=3:    56.7 s (cpu 56.7 s),  165 passes, residual 1.5e-06 | observed: allocation max rel. err 3.7e-04, TVaR rel. err -2.8e-04 | certified bound / share: max 2.6e-03, median 1.2e-03 | VaR bracket [66, 66] (exact 66) | one-sided True, within bound True
+  hybrid K=4:   169.1 s (cpu 169.1 s),  493 passes, residual 2.4e-08 | observed: allocation max rel. err 0.0e+00, TVaR rel. err +0.0e+00 | certified bound / share: max 4.2e-05, median 1.9e-05 | VaR bracket [66, 66] (exact 66) | one-sided True, within bound True
+  strat N=10000:   0.16 s/run (cpu 0.16), rel. RMSE median 0.0358, p90 0.0541 | cpu time for 1%: median      2.1 s, p90      4.8 s; for 0.1%: median     210.1 s, p90     478.3 s
+  ce    N=10000:   0.42 s/run (cpu 0.42), rel. RMSE median 0.0135, p90 0.0211 | cpu time for 1%: median      1.0 s, p90      2.1 s; for 0.1%: median      77.1 s, p90     187.1 s
+
+=== n = 60, 4 long-range shocks (0.036 long-range events per term expected); largest table for full elimination: greedy 3.8e+08 entries (28.5 bits), min-fill 1.6e+08 (27.2 bits) ===
+  hybrid K=2:    38.9 s (cpu 38.9 s),   15 passes, residual 7.6e-06 | observed: allocation max rel. err 1.5e-03, TVaR rel. err -1.4e-03 | certified bound / share: max 1.6e-02, median 7.1e-03 | VaR bracket [134, 134] (exact 134) | one-sided True, within bound True
+  hybrid K=3:    90.4 s (cpu 90.4 s),   35 passes, residual 6.8e-08 | observed: allocation max rel. err 1.4e-05, TVaR rel. err -1.3e-05 | certified bound / share: max 1.5e-04, median 6.4e-05 | VaR bracket [134, 134] (exact 134) | one-sided True, within bound True
+  hybrid K=4:   172.9 s (cpu 172.9 s),   67 passes, residual 4.9e-10 | observed: allocation max rel. err 1.1e-07, TVaR rel. err -9.0e-08 | certified bound / share: max 1.1e-06, median 4.6e-07 | VaR bracket [134, 134] (exact 134) | one-sided True, within bound True
+  hybrid K=5:   284.6 s (cpu 283.9 s),  110 passes, residual 2.9e-12 | observed: allocation max rel. err 0.0e+00, TVaR rel. err +0.0e+00 | certified bound / share: max 6.4e-09, median 2.8e-09 | VaR bracket [134, 134] (exact 134) | one-sided True, within bound True
+  strat N=10000:   0.46 s/run (cpu 0.46), rel. RMSE median 0.0631, p90 0.1024 | cpu time for 1%: median     18.3 s, p90     48.3 s; for 0.1%: median    1833.8 s, p90    4834.4 s
+  ce    N=10000:   0.93 s/run (cpu 0.93), rel. RMSE median 0.0173, p90 0.0248 | cpu time for 1%: median      3.3 s, p90      6.2 s; for 0.1%: median     281.1 s, p90     577.0 s

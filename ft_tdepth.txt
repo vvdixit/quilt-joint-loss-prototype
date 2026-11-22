@@ -1,0 +1,16 @@
+oracle Toffoli depth (largest of the three gate-level oracles, compute + copy + uncompute): 123
+
+target                iterates  t_rot T-depth/iter   T layers |       1 instance, 1 / 10 / 27 us |  deepest circuit, 1 / 10 / 27 us
+E[L]                  4.02e+03   47.4    1.228e+04   4.93e+07 |      49 s /   8.2 min /    22 min |    0.39 s /     3.9 s /      10 s
+P(both pay)           4.78e+03   48.2     1.25e+04   5.98e+07 |      60 s /    10 min /    27 min |    0.47 s /     4.7 s /      13 s
+P(L > USD 80m)        9.16e+03   51.5    1.333e+04   1.22e+08 |     2 min /    20 min /    55 min |    0.95 s /     9.5 s /      26 s
+E[(L - 80m)+]         1.69e+04   54.5     1.41e+04   2.38e+08 |     4 min /    40 min /     1.8 h |     1.9 s /      19 s /      50 s
+P(both exhausted)     1.79e+05   66.3    1.708e+04   3.06e+09 |    51 min /     8.5 h /      23 h |      24 s /     4 min /    11 min
+
+all five, one instance (MLAE, C = 10.06; T total 1.13e+10, 45% above the IQAE-constant count of ft_end_to_end.txt):
+   1 us per T layer:  58.9 min; sustained T rate 3.2e+06 T/s
+  10 us per T layer:    9.81 h; sustained T rate 3.2e+05 T/s
+  27 us per T layer:    26.5 h; sustained T rate 1.2e+05 T/s
+about 128 parallel copies (one per group of >= 64 shots) bring the time to the deepest circuit: 23.9 s at 1 us, 3.99 min at 10 us, 10.8 min at 27 us
+qubits with copies: factories serve the total T rate and do not multiply; only data qubits do: at 1e8 T/s, 128 x 1.04e5 = 1.3e7 data
+qubits beside 3.8e8 in factories (ft_end_to_end.txt), about +3%; at 1e5-1e6 T/s one instance (or a few copies) already sustains the rate

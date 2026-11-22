@@ -1,0 +1,8 @@
+
+n = 30 countries (60 units), cutoff 1e-13; every unit's marginal is the ADB base case in every row
+                dependence  bond  peak    time  P(>=3 pay) P(>=2 both perils) P(>=1 exhausted)  P(L > 20m n) E[L] (USD m)
+               independent     1     1    0.0s  8.9251e-01         1.6869e-02       5.7879e-02    1.7649e-05      150.953
+                 ADB pairs    32    70  917.2s  8.7743e-01         1.8860e-02       5.7621e-02    3.2387e-05      150.952
+       + cross-peril pairs    39    70 2867.9s  8.6992e-01         1.9494e-02       5.7530e-02    3.5900e-05      150.952
+         + regional events   211   211 2807.4s  8.2443e-01         6.1001e-02       7.7994e-02    2.1189e-04      150.951
+  + pool-wide climate year   249   249 4918.2s  8.2054e-01         6.1800e-02       7.7734e-02    2.2144e-04      150.951

@@ -1,0 +1,29 @@
+  adb-base          E[L] (USD)          | best classical   0.22% [ 0.20, 0.23] | W' IS-MLAE   0.23% tie  | W' IS-IQAE   0.42% tie 
+  adb-base          P(both pay)         | best classical   1.70% [ 1.59, 1.81] | W' IS-MLAE   0.57% WIN  | W' IS-IQAE   0.49% WIN 
+  adb-base          P(L>80m)            | best classical   2.01% [ 1.89, 2.13] | W' IS-MLAE   1.60% WIN  | W' IS-IQAE   0.87% WIN 
+  adb-base          E[(L-80m)+] (USD)   | best classical   1.42% [ 1.33, 1.52] | W' IS-MLAE   1.66% tie  | W' IS-IQAE   1.42% tie 
+  adb-base          P(both exhausted)   | best classical  12.42% [11.69,13.17] | W' IS-MLAE   9.06% WIN  | W' IS-IQAE   6.86% WIN 
+  adb-independent   E[L] (USD)          | best classical   0.22% [ 0.20, 0.23] | W' IS-MLAE   0.23% tie  | W' IS-IQAE   0.19% tie 
+  adb-independent   P(both pay)         | best classical   2.21% [ 2.09, 2.34] | W' IS-MLAE   0.83% WIN  | W' IS-IQAE   0.54% WIN 
+  adb-independent   P(L>80m)            | best classical   2.49% [ 2.34, 2.64] | W' IS-MLAE   1.08% WIN  | W' IS-IQAE   0.99% WIN 
+  adb-independent   E[(L-80m)+] (USD)   | best classical   1.69% [ 1.58, 1.79] | W' IS-MLAE   1.07% WIN  | W' IS-IQAE   1.07% WIN 
+  adb-independent   P(both exhausted)   | best classical  26.67% [24.89,28.49] | W' IS-MLAE  25.66% tie  | W' IS-IQAE  19.76% WIN 
+  adb-common-shock  E[L] (USD)          | best classical   0.22% [ 0.21, 0.24] | W' IS-MLAE   0.23% tie  | W' IS-IQAE   1.90% tie 
+  adb-common-shock  P(both pay)         | best classical   1.52% [ 1.42, 1.62] | W' IS-MLAE   0.51% WIN  | W' IS-IQAE   0.44% WIN 
+  adb-common-shock  P(L>80m)            | best classical   1.82% [ 1.71, 1.92] | W' IS-MLAE   0.56% WIN  | W' IS-IQAE   0.52% WIN 
+  adb-common-shock  E[(L-80m)+] (USD)   | best classical   1.33% [ 1.25, 1.41] | W' IS-MLAE   0.75% WIN  | W' IS-IQAE   2.10% tie 
+  adb-common-shock  P(both exhausted)   | best classical  12.63% [11.77,13.52] | W' IS-MLAE   8.01% WIN  | W' IS-IQAE   5.43% WIN 
+  adb-rain-stress   E[L] (USD)          | best classical   0.20% [ 0.19, 0.22] | W' IS-MLAE   0.26% tie  | W' IS-IQAE   0.89% tie 
+  adb-rain-stress   P(both pay)         | best classical   1.30% [ 1.22, 1.38] | W' IS-MLAE   0.56% WIN  | W' IS-IQAE   0.46% WIN 
+  adb-rain-stress   P(L>80m)            | best classical   1.92% [ 1.79, 2.04] | W' IS-MLAE   0.75% WIN  | W' IS-IQAE   0.93% WIN 
+  adb-rain-stress   E[(L-80m)+] (USD)   | best classical   1.47% [ 1.38, 1.57] | W' IS-MLAE   1.60% tie  | W' IS-IQAE   0.67% WIN 
+  adb-rain-stress   P(both exhausted)   | best classical   8.07% [ 7.59, 8.53] | W' IS-MLAE   5.94% WIN  | W' IS-IQAE   4.97% WIN 
+  adb-rain-cover    E[L] (USD)          | best classical   0.22% [ 0.20, 0.23] | W' IS-MLAE   0.23% tie  | W' IS-IQAE   0.19% tie 
+  adb-rain-cover    P(both pay)         | best classical   1.70% [ 1.59, 1.81] | W' IS-MLAE   0.58% WIN  | W' IS-IQAE   0.47% WIN 
+  adb-rain-cover    P(L>80m)            | best classical   1.90% [ 1.78, 2.03] | W' IS-MLAE   1.11% WIN  | W' IS-IQAE   1.07% WIN 
+  adb-rain-cover    E[(L-80m)+] (USD)   | best classical   1.58% [ 1.48, 1.68] | W' IS-MLAE   1.10% WIN  | W' IS-IQAE   1.70% tie 
+  adb-rain-cover    P(both exhausted)   | best classical   7.52% [ 7.08, 7.97] | W' IS-MLAE   8.90% LOSS | W' IS-IQAE   7.70% tie 
+
+  W' tally against the stronger baselines (interval rule): {'IS-MLAE': {'WIN ': 16, 'tie ': 8, 'LOSS': 1}, 'IS-IQAE': {'WIN ': 16, 'tie ': 9, 'LOSS': 0}}
+
+  base scenario, other budgets, against the brief's four (from quantum_is25_bound.txt): 4096 E[L] (USD): IQAE LOSS, MLAE LOSS; 4096 P(both pay): IQAE WIN, MLAE WIN; 4096 P(L>80m): IQAE WIN, MLAE WIN; 4096 E[(L-80m)+] (USD): IQAE WIN, MLAE WIN; 4096 P(both exhausted): IQAE WIN, MLAE WIN; 65536 E[L] (USD): IQAE tie, MLAE LOSS; 65536 P(both pay): IQAE WIN, MLAE WIN; 65536 P(L>80m): IQAE WIN, MLAE WIN; 65536 E[(L-80m)+] (USD): IQAE WIN, MLAE WIN; 65536 P(both exhausted): IQAE WIN, MLAE WIN

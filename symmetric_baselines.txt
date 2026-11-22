@@ -1,0 +1,18 @@
+1. exact lumped method (states, time) and the MPS against it
+  n= 4: lumped exact    225 states    0.05 s  P(all) 3.133087e-06  P(>=3) 2.427093e-04
+  n= 5: lumped exact    525 states    0.18 s  P(all) 1.402935e-07  P(>=3) 5.521980e-04
+  n= 6: lumped exact   1225 states    0.54 s  P(all) 5.448727e-09  P(>=3) 9.620390e-04
+  n= 7: lumped exact   2450 states    1.77 s  P(all) 2.443461e-10  P(>=3) 1.605166e-03
+  n= 8: lumped exact   4900 states    3.69 s  P(all) 9.497001e-12  P(>=3) 2.344144e-03
+  n= 9: lumped exact   8820 states    9.27 s  P(all) 4.260643e-13  P(>=3) 3.402223e-03 | MPS 1e-15: rel.err P(all) -2.3e-06, P(>=3) +1.1e-11 | MPS 1e-13: rel.err P(all) -3.6e-04, P(>=3) -2.6e-11
+  n=10: lumped exact  15876 states   19.74 s  P(all) 1.656438e-14  P(>=3) 4.532140e-03 | MPS 1e-15: rel.err P(all) -1.5e-05, P(>=3) +2.0e-11 | MPS 1e-13: rel.err P(all) -1.0e-03, P(>=3) -4.2e-10
+  n=12: lumped exact  44100 states   43.02 s  P(all) 2.889925e-17  P(>=3) 7.632169e-03 | MPS 1e-15: rel.err P(all) -1.8e-04, P(>=3) +3.3e-11 | MPS 1e-13: rel.err P(all) -4.9e-03, P(>=3) -1.3e-09
+  n=14: lumped exact 108900 states  118.47 s  P(all) 5.041730e-20  P(>=3) 1.171865e-02 | MPS 1e-15: rel.err P(all) -8.7e-04, P(>=3) +2.5e-11 | MPS 1e-13: rel.err P(all) -1.4e-02, P(>=3) -3.2e-09
+  n=16: lumped exact 245025 states  451.45 s  P(all) 8.785015e-23  P(>=3) 1.683892e-02 | MPS 1e-15: rel.err P(all) -2.3e-03, P(>=3) -2.2e-10 | MPS 1e-13: rel.err P(all) -3.1e-02, P(>=3) -6.2e-09
+2. multivariate FFT on the extended lattice {0..K}^n (aliasing), one thread
+  K= 8 n=4:       6561 grid points    0.002 s  P(all) 3.089697e-06  rel.err -1.4e-02
+  K= 8 n=5:      59049 grid points    0.016 s  P(all) 1.377883e-07  rel.err -1.8e-02
+  K= 8 n=6:     531441 grid points    0.157 s  P(all) 5.334445e-09  rel.err -2.1e-02
+  K= 8 n=7:    4782969 grid points    1.553 s  P(all) 2.382534e-10  rel.err -2.5e-02
+  K=16 n=4:      83521 grid points    0.020 s  P(all) 3.133078e-06  rel.err -2.9e-06
+  K=16 n=5:    1419857 grid points    0.462 s  P(all) 1.402929e-07  rel.err -4.0e-06

@@ -1,0 +1,10 @@
+window r=2: 29 fatal shocks -> 87 marked; greedy  width   7.0 bits ->   7.0 bits
+window r=2: 29 fatal shocks -> 87 marked; minfill width   7.0 bits ->   7.0 bits
+window r=3: 28 fatal shocks -> 196 marked; greedy  width   7.0 bits ->  11.6 bits
+window r=3: 28 fatal shocks -> 196 marked; minfill width   7.0 bits ->  11.6 bits
+window r=4: 27 fatal shocks -> 405 marked; greedy  width   9.3 bits ->  23.2 bits
+window r=4: 27 fatal shocks -> 405 marked; minfill width   9.3 bits ->  18.6 bits
+window r=5: 26 fatal shocks -> 806 marked; greedy  width  11.6 bits ->  41.8 bits
+window r=5: 26 fatal shocks -> 806 marked; minfill width  11.6 bits ->  23.2 bits
+window r=6: 25 fatal shocks -> 1575 marked; greedy  width  13.9 bits ->  97.5 bits
+window r=6: 25 fatal shocks -> 1575 marked; minfill width  13.9 bits ->  37.2 bits

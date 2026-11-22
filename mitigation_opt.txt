@@ -1,0 +1,10 @@
+coast strong 100: TVaR 1927.5m without mitigation; budget 8.0m of expected own loss removed at most
+  exact gradients, 15 Frank-Wolfe steps: 24.0 s, TVaR 1895.6m (-1.65%); regions funded 13
+  heuristic (largest own expected loss first): TVaR 1900.3m (-1.41%)
+  simulated gradients, N = 200,000 per step: 34.3 s, TVaR 1899.8m (-1.44%); share of the exact optimiser's reduction achieved 87%
+  simulated gradients, N = 1,000,000 per step: 391.4 s, TVaR 1899.0m (-1.48%); share of the exact optimiser's reduction achieved 89%
+india strong 36: TVaR 743.9m without mitigation; budget 2.9m of expected own loss removed at most
+  exact gradients, 15 Frank-Wolfe steps: 443.4 s, TVaR 725.1m (-2.53%); regions funded 3
+  heuristic (largest own expected loss first): TVaR 730.4m (-1.82%)
+  simulated gradients, N = 200,000 per step: 26.8 s, TVaR 725.8m (-2.43%); share of the exact optimiser's reduction achieved 96%
+  simulated gradients, N = 1,000,000 per step: 129.9 s, TVaR 725.1m (-2.53%); share of the exact optimiser's reduction achieved 100%

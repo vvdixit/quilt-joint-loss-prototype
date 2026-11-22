@@ -1,0 +1,21 @@
+earthquake chain, split pairwise rates, direct exp(3G), tau=1e-13, 1 thread
+  n=  5 bond  5    0.01s P(all)=1.403e-07
+  n= 10 bond  5    0.10s P(all)=1.655e-14
+  n= 20 bond  6    1.96s P(all)=2.416e-28
+  n= 30 bond 11    6.79s P(all)=2.579e-42
+  n= 40 bond 11   18.62s P(all)=2.009e-56
+  n= 60 bond  8   49.09s P(all)=6.282e-85
+two perils, split rates (tn_full.build split=True), tau=1e-13, 1 thread
+  n=  2 bond  9    0.00s P(all exh)=3.163e-05 E[L]=10,063,513
+  n=  4 bond 14    0.02s P(all exh)=4.760e-10 E[L]=20,127,027
+  n=  6 bond 16    0.43s P(all exh)=9.038e-15 E[L]=30,190,540
+  n=  8 bond 20    1.74s P(all exh)=1.712e-19 E[L]=40,254,053
+  n= 10 bond 20    5.37s P(all exh)=2.944e-24 E[L]=50,317,566
+  n= 12 bond 22   13.43s P(all exh)=4.476e-29 E[L]=60,381,079
+three regional (window w=3) shock types, exact, 1 thread: build + fixed-threshold target
+  n=  10 bond 25 build  0.002s
+  n=  30 bond 25 build  0.004s
+  n=  60 bond 25 build  0.009s
+  n= 100 bond 25 build  0.013s
+  n= 300 bond 25 build  0.144s
+  n=1000 bond 25 build  0.477s

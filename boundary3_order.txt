@@ -1,0 +1,12 @@
+random network n=8: edges (i <- j) = [(0, 3), (0, 4), (1, 0), (1, 6), (2, 5), (2, 7), (3, 1), (3, 7), (4, 1), (4, 6), (5, 2), (5, 4), (6, 0), (6, 7), (7, 4), (7, 5)]
+ beta  given   RCM best searched max possible  P(>=4 exh.)  P(all exh.)    MC@10%   QAE@10%
+    1     83    42            42          625    3.767e-04    3.891e-10   2.7e+05   7.7e+04
+    3    150    70            70          625    2.576e-03    8.500e-08   3.9e+04   3.0e+04
+   10    300   118           118          625    5.676e-02    2.523e-04   1.8e+03   6.3e+03
+   30    399   162           162          625    3.462e-01    8.669e-02   2.9e+02   2.5e+03
+
+same for nearest-neighbour and pool-wide contagion (given order):
+  nn   beta=   1: rank 8, P(>=4 exh.) 3.024e-04
+  nn   beta=  10: rank 14, P(>=4 exh.) 2.829e-02
+  all  beta=   1: rank 15, P(>=4 exh.) 3.831e-04
+  all  beta=  10: rank 41, P(>=4 exh.) 6.550e-02

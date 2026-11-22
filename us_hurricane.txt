@@ -1,0 +1,6 @@
+231 coastal counties (proxy); 694 HURDAT2 storms 1950-2025 near the coast
+  replicate 0: 1 s
+  replicate 50: 30 s
+  replicate 100: 60 s
+  replicate 150: 90 s
+triggers (kt): 1-in-25 median 64 [29, 98], 1-in-100 median 83; event-loss table: 1.130 paying storms/yr, 8957 vectors (8772 multi-unit), footprint size median 9, 90th pct 25, max 129 (120 s)

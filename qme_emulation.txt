@@ -1,0 +1,25 @@
+Q = 16384 queries; truth = law of 20000 conditional draws; 500 replicates; relative RMSE %
+
+sharing     n target    |  sigma pieces overhead | cond. MC | QME C = 6.96 (measured IQAE)   ratio  break-even Q* | QME C = pi (ideal)             ratio  break-even Q*
+regional    2 VaR99.5   |   1.03      3     2.59 |    0.81% |    0.26%                      3.11x      1.3e+03 |    0.12%                      6.60x          265   (2 s)
+regional    2 VaR99.95  |   0.78      4     4.42 |    0.61% |    0.30%                      2.03x     3.79e+03 |    0.13%                      4.69x          772   (9 s)
+regional    5 VaR99.5   |   2.82      5     4.36 |    2.21% |    1.07%                      2.06x     3.69e+03 |    0.49%                      4.49x          751   (10 s)
+regional    5 VaR99.95  |   3.16      6     5.83 |    2.52% |    1.61%                      1.57x     6.58e+03 |    0.70%                      3.59x     1.34e+03   (23 s)
+regional   10 VaR99.5   |   2.20      6     5.78 |    1.68% |    1.04%                      1.62x     6.47e+03 |    0.50%                      3.39x     1.32e+03   (32 s)
+regional   10 VaR99.95  |   3.49      7     7.54 |    2.79% |    2.27%                      1.23x      1.1e+04 |    1.03%                      2.70x     2.24e+03   (53 s)
+regional   20 VaR99.5   |   2.09      6     6.94 |    1.61% |    1.21%                      1.33x     9.32e+03 |    0.54%                      2.97x      1.9e+03   (63 s)
+regional   20 VaR99.95  |   2.97      7     8.03 |    2.34% |    1.98%                      1.18x     1.25e+04 |    0.87%                      2.69x     2.54e+03   (110 s)
+regional   50 VaR99.5   |   1.91      7     7.87 |    1.48% |    1.27%                      1.17x      1.2e+04 |    0.60%                      2.46x     2.44e+03   (127 s)
+regional   50 VaR99.95  |   2.86      7     8.06 |    2.22% |    1.92%                      1.15x     1.26e+04 |    0.87%                      2.54x     2.56e+03   (208 s)
+regional  100 VaR99.5   |   1.76      7     8.11 |    1.37% |    1.24%                      1.11x     1.27e+04 |    0.55%                      2.50x      2.6e+03   (382 s)
+regional  100 VaR99.95  |   3.26      7     7.92 |    2.45% |    2.01%                      1.22x     1.21e+04 |    0.93%                      2.62x     2.47e+03   (605 s)
+all-pairs   4 VaR99.5   |   0.75      5     3.92 |    0.59% |    0.26%                      2.23x     2.98e+03 |    0.12%                      5.07x          606   (11 s)
+all-pairs   4 VaR99.95  |   1.03      4     3.79 |    0.80% |    0.37%                      2.15x     2.79e+03 |    0.17%                      4.83x          568   (17 s)
+all-pairs   6 VaR99.5   |   0.79      5     5.48 |    0.61% |    0.38%                      1.60x     5.83e+03 |    0.17%                      3.72x     1.19e+03   (14 s)
+all-pairs   6 VaR99.95  |   1.00      6     5.23 |    0.78% |    0.46%                      1.68x      5.3e+03 |    0.19%                      4.04x     1.08e+03   (30 s)
+all-pairs   8 VaR99.5   |   0.70      5     5.32 |    0.55% |    0.32%                      1.70x     5.49e+03 |    0.14%                      3.85x     1.12e+03   (65 s)
+all-pairs   8 VaR99.95  |   0.99      6     5.51 |    0.77% |    0.41%                      1.87x     5.88e+03 |    0.19%                      3.99x      1.2e+03   (77 s)
+
+C = 6.96 (measured IQAE): QME / cond. MC accuracy ratio (>1 = quantum better) median 1.61x, range 1.11-3.11x; {'QME better': 18, 'CMC better': 0}
+C = pi (ideal): QME / cond. MC accuracy ratio (>1 = quantum better) median 3.65x, range 2.46-6.60x; {'QME better': 18, 'CMC better': 0}
+old back-of-envelope (qme_conditional.py, queries counted as iterates): 18x; corrected for 2 queries per iterate: 9x before piece overhead

@@ -1,0 +1,8 @@
+splitting vs pool size, beta = 1, target P(all exhausted); 50 independent runs of 10,000 paths per level
+  n    estimate  rel.SE relvar/run levels   s/run runs@10%    s @10%
+ 10   1.802e-12    6.0%       0.18     20    0.24     18.0      4.24
+ 12   7.113e-15   10.5%       0.55     24    0.32     55.2     17.66
+ 16   1.225e-19   25.4%       3.21     32    0.54    321.4    174.49
+ 20   2.186e-24   51.5%      13.28     40    0.83   1327.7   1104.58
+ 25   6.244e-30   80.7%      32.55     50    0.89   3254.7   2901.15
+ 30   1.146e-37   77.3%      29.85     60    2.28   2984.6   6792.72

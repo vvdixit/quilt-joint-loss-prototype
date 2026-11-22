@@ -1,0 +1,6 @@
+load average at start: (3.62744140625, 4.6982421875, 5.6103515625)
+extended-lattice Sundt n=5 K=8: 0.491s
+extended-lattice Sundt n=5 K=16: 12.922s
+generic dense n=8: 11.099s
+conditioning on shock counts n=5: 344.9s
+load average at end: (16.7158203125, 9.81689453125, 7.39306640625)

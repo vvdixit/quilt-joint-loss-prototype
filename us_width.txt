@@ -1,0 +1,5 @@
+us_elt_b3.npz: 231 counties, 255 vectors; full lattice log2(3^n) = 366.1 bits
+  footprints <= all: 228 multi-county vectors, rate 1.018/yr; width 66.6 bits (46.0 s)
+  footprints <= 20: 204 multi-county vectors, rate 0.912/yr; width 49.1 bits (8.1 s)
+  footprints <= 10: 161 multi-county vectors, rate 0.724/yr; width 26.9 bits (2.7 s)
+  footprints <= 5: 89 multi-county vectors, rate 0.408/yr; width 9.5 bits (0.6 s)

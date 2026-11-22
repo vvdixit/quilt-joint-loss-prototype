@@ -1,0 +1,8 @@
+exact joint attachment a = 4.413777e-02
+Braket circuits: k=0: 8 qubits, 29 CNOT, depth 53; k=1: 8 qubits, 120 CNOT, depth 188; k=2: 8 qubits, 211 CNOT, depth 324; k=3: 8 qubits, 302 CNOT, depth 460
+Braket exact P(both flags) k=0..3: 0.044138 0.351860 0.759582 0.992077 | ideal 0.044138 0.351860 0.759582 0.992077
+noise-free, braket_sv                              250 shots per k (  4000 queries), 20 runs: MLAE rel. RMSE   3.0% (bias  +1.0%) | Monte Carlo  7.4% | 28.3 s
+noise-free, braket_sv                             1000 shots per k ( 16000 queries), 20 runs: MLAE rel. RMSE   1.1% (bias  -0.0%) | Monte Carlo  3.7% | 25.9 s
+2q error 1e-3, 1q 1e-4, readout 5e-3, braket_dm    250 shots per k (  4000 queries), 20 runs: MLAE rel. RMSE  32.1% (bias -31.9%) | noise-aware RMSE   9.7% (bias  -2.8%) | Monte Carlo  7.4% | 141.5 s
+2q error 1e-3, 1q 1e-4, readout 5e-3, braket_dm   1000 shots per k ( 16000 queries), 20 runs: MLAE rel. RMSE  31.7% (bias -31.7%) | noise-aware RMSE   4.2% (bias  -1.7%) | Monte Carlo  3.7% | 103.1 s
+Hardware: replace LocalSimulator with braket.aws.AwsDevice('<device ARN>'); the circuits run unchanged after the device's own compiler.

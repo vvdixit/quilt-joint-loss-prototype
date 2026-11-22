@@ -1,0 +1,5 @@
+India: 36 units, 67 bordering pairs, 34 mutually-bordering triples
+        family  kappa shocks max per unit | MPS bound: straddling (best order) | elimination width    time | P(>=3 exh.)    indep. P(>=6 exh.)    indep.
+         pairs   0.05     67            9 |  11 shocks (lon-lat), bond <= 5^11 |         34.8 bits  (not run)
+ pairs+triples   0.03    101           17 |  20 shocks (lon-lat), bond <= 5^20 |         62.7 bits  (not run)
+ neighbourhood   0.05     34           10 |  12 shocks (lon+lat), bond <= 5^12 |         25.5 bits  (not run)

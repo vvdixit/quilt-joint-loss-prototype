@@ -1,0 +1,6 @@
+India, 36 units, caps of 4 quarter steps, three-year term; exact elimination (min-fill, shocks reordered), counter saturated at 10
+        family shocks |  width  search    time |      P(>=3)      P(>=6)     P(>=10) x indep. |  MPS P(>=3)  MPS P(>=6) MPS P(>=10) MPS rel. err. at 10
+   independent      0 |                         |  1.3926e-01  1.6810e-03  3.9638e-07      1.0 |
+         pairs     67 |   16.3    3.1s    0.2s |  1.4454e-01  2.4741e-03  1.4196e-06      3.6 |  1.4454e-01  2.4741e-03  1.4196e-06             3.3e-08
+ pairs+triples    101 |   23.2   12.9s    6.0s |  1.4653e-01  3.0395e-03  2.9806e-06      7.5 |  1.4653e-01  3.0395e-03  2.9806e-06             2.7e-07
+ neighbourhood     34 |   20.9    4.6s    4.1s |  1.5242e-01  1.0489e-02  1.6626e-04    419.4 |
